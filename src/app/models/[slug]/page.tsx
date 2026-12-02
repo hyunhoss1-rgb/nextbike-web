@@ -3,6 +3,11 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { BIKE_MODELS, getModelBySlug, getRelatedModels } from "@/data/models";
+import { getTable60Regions } from "@/data/regions";
+import {
+  buildUniqueModelContent,
+  getModelDispatchRegions,
+} from "@/lib/model-unique-content";
 import EstimateForm from "@/components/EstimateForm";
 import RegionTableGrid from "@/components/RegionTableGrid";
 import FaqSection from "@/components/FaqSection";
@@ -90,6 +95,8 @@ export default async function ModelDetailPage({ params }: Props) {
 
   const relatedModels = getRelatedModels(model.slug, 6);
   const canonicalUrl = `https://www.xn--299alk823a88b8ztw1bpdu7bh3ec67a.kr/models/${model.slug}`;
+  const unique = buildUniqueModelContent(model);
+  const dispatchRegions = getModelDispatchRegions(model, getTable60Regions(), 12);
 
   return (
     <div className="py-6 sm:py-10 space-y-16">
@@ -100,6 +107,7 @@ export default async function ModelDetailPage({ params }: Props) {
         modelDescription={model.summary}
         modelPriceRange={model.priceRange}
         canonicalUrl={canonicalUrl}
+        customFaq={unique.faqs}
       />
 
       {/* ================= 1. 상단 브레드크럼 & 모델 히어로 ================= */}
@@ -237,19 +245,101 @@ export default async function ModelDetailPage({ params }: Props) {
               <span>100% 안심 안전거래 보증제</span>
             </div>
             <h2 className="text-xl sm:text-2xl font-black text-white tracking-tight break-keep">
-              {model.name} 중고 매입, <span className="text-brand-yellow">상차 전 100% 선입금</span>으로 안전하게
+              {unique.bannerHeadline}
             </h2>
             <p className="text-xs sm:text-sm text-gray-300 leading-relaxed break-keep">
-              사전 합의된 견적에서 부당하게 가격을 깎지 않습니다. 전국 어디든 전문 기사 방문 시, {model.name} 실차 확인 즉시 고객님 계좌로 <strong>100% 전액 송금을 먼저 완료</strong>한 뒤 안전하게 상차합니다.
+              {unique.bannerBody}
             </p>
             <div className="flex flex-wrap items-center justify-center md:justify-start gap-4 text-xs font-bold text-gray-300 pt-1">
-              <span className="flex items-center gap-1.5 text-brand-cyan">✓ 현장 부당 감가 0건 보증</span>
-              <span className="flex items-center gap-1.5 text-brand-cyan">✓ 바이크 상차 전 전액 송금</span>
-              <span className="flex items-center gap-1.5 text-brand-cyan">✓ 전국 전지역 당일 무료 출장</span>
+              <span className="flex items-center gap-1.5 text-brand-cyan">✓ {model.brand} 전문 실차 감정</span>
+              <span className="flex items-center gap-1.5 text-brand-cyan">✓ 상차 전 100% 계좌 송금</span>
+              <span className="flex items-center gap-1.5 text-brand-cyan">✓ 전국 당일 무료 출장</span>
             </div>
           </div>
         </div>
       </section>
+
+      {/* ================= 1.8. 모델별 컨디션 시세 구간 & 브랜드·카테고리 심층 감정 분석 ================= */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+        <div className="rounded-2xl bg-[#0f141a] border border-border/80 p-6 sm:p-8 space-y-6">
+          <div className="border-b border-border/70 pb-4 space-y-1.5">
+            <span className="text-xs font-bold text-brand-cyan uppercase tracking-wider">
+              {model.brand} · {model.category} ({model.displacement}) 전문 감정 분석
+            </span>
+            <h2 className="text-xl sm:text-2xl font-black text-white tracking-tight">
+              {unique.valuationHeadline}
+            </h2>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-4">
+            {unique.conditionTiers.map((tier, idx) => (
+              <div
+                key={idx}
+                className="p-5 rounded-xl bg-surface border border-border space-y-2 flex flex-col justify-between"
+              >
+                <div className="space-y-1.5">
+                  <span className="inline-block text-[11px] font-bold text-brand-cyan bg-brand-cyan/10 px-2.5 py-0.5 rounded-full">
+                    {tier.badge}
+                  </span>
+                  <h3 className="text-sm font-extrabold text-white">{tier.grade}</h3>
+                  <div className="text-lg font-black text-brand-yellow">{tier.rangeText}</div>
+                </div>
+                <p className="text-xs text-gray-400 leading-relaxed pt-2 border-t border-border/50">
+                  {tier.criteria}
+                </p>
+              </div>
+            ))}
+          </div>
+
+          <div className="space-y-3 text-xs sm:text-sm text-gray-300 leading-[1.85] pt-2">
+            {unique.valuationParagraphs.map((para, idx) => (
+              <p key={idx}>{para}</p>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ================= 1.9. 동일 브랜드·동급 기종 실제 매입 사례 ================= */}
+      {unique.matchedCases.length > 0 && (
+        <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-5">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 text-center sm:text-left">
+            <div>
+              <span className="text-xs font-bold text-brand-cyan uppercase tracking-wider block mb-1">
+                {model.brand} · {model.category} 실거래 참고
+              </span>
+              <h2 className="text-xl sm:text-2xl font-black text-white">
+                {model.name} 및 {model.brand} 관련 매입 사례
+              </h2>
+            </div>
+            <Link href="/cases" className="text-xs font-bold text-brand-cyan hover:underline">
+              전체 매입 사례 보기 →
+            </Link>
+          </div>
+          <div className="grid md:grid-cols-3 gap-4">
+            {unique.matchedCases.map((c) => (
+              <div
+                key={c.slug}
+                className="p-5 rounded-xl bg-surface border border-border space-y-2.5 flex flex-col justify-between"
+              >
+                <div className="space-y-1.5">
+                  <div className="flex items-center justify-between text-[11px]">
+                    <span className="font-bold text-brand-cyan">{c.region}</span>
+                    <span className="text-gray-400">{c.year} · {c.mileage}</span>
+                  </div>
+                  <h3 className="text-sm font-extrabold text-white">
+                    {c.brand} {c.model}
+                  </h3>
+                  <p className="text-xs text-gray-400 leading-relaxed">{c.description}</p>
+                </div>
+                <div className="pt-2 border-t border-border/60 flex items-center justify-between text-xs">
+                  <span className="text-gray-400 truncate max-w-[60%]">{c.statusText}</span>
+                  <span className="font-black text-brand-yellow shrink-0">{c.priceRange}</span>
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* ================= 2. 함께 많이 찾는 인기 기종 매입 시세 ================= */}
       {relatedModels.length > 0 && (
@@ -298,16 +388,18 @@ export default async function ModelDetailPage({ params }: Props) {
         </section>
       )}
 
-      {/* ================= 3. 전국 60대 거점 직영 출장망 (빈공간 없는 8열 테이블) ================= */}
+      {/* ================= 3. 주요 권역 직영 출장 거점 (슬림 구성) ================= */}
       <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-border/60 pt-12">
         <RegionTableGrid
+          customRegions={dispatchRegions}
+          hideSearch
           badgeText={`${model.name} 전국 출장 지원`}
           title={
             <>
-              {model.name} 전국 <span className="text-brand-cyan">어디든 당일 출장 매입</span>
+              {model.name} 전국 <span className="text-brand-cyan">주요 거점 당일 출장 매입</span>
             </>
           }
-          subtitle="서울, 경기, 인천은 물론 전국 모든 시·도 전역에서 동일한 최고가 조건으로 당일 무료 출장 방문합니다."
+          subtitle={`${model.brand} ${model.name} 처분 시 서울·경기·인천 및 전국 주요 광역시 어디든 출장비 0원으로 방문합니다.`}
         />
       </section>
 
@@ -345,9 +437,14 @@ export default async function ModelDetailPage({ params }: Props) {
         </div>
       </section>
 
-      {/* ================= 4. FAQ ================= */}
+      {/* ================= 4. 모델 전용 FAQ ================= */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-border/60 pt-12">
-        <FaqSection />
+        <FaqSection
+          items={unique.faqs}
+          badgeText={`${model.name} FAQ`}
+          title={`${model.name} 중고 매입 자주 묻는 질문`}
+          subtitle={`${model.name}(${model.displacement}) 시세 기준, 방치차 출장, 튜닝 가산 및 서류 처리 안내`}
+        />
       </section>
     </div>
   );

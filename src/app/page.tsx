@@ -89,7 +89,7 @@ export default function HomePage() {
               <div>
                 <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-[1.18] break-keep">
                   <span className="block text-2xl sm:text-4xl lg:text-5xl text-gray-200 font-extrabold mb-1">
-                    전국 중고오토바이매입 · 바이크매입
+                    오토바이매입 · 중고바이크매입
                   </span>
                   <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-cyan via-teal-300 to-blue-400">
                     상차 전 100% 당일 선입금 안전거래

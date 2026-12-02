@@ -9,11 +9,13 @@ export interface RegionTableGridProps {
   title?: React.ReactNode;
   subtitle?: string;
   badgeText?: string;
+  customRegions?: Region[];
+  hideSearch?: boolean;
 }
 
 export type RegionLink = Pick<Region, "slug" | "name" | "fullName" | "province" | "subDistricts">;
 
-interface RegionTableGridClientProps extends RegionTableGridProps {
+interface RegionTableGridClientProps extends Omit<RegionTableGridProps, "customRegions"> {
   default60Regions: RegionLink[];
   allMainRegions: RegionLink[];
 }
@@ -24,6 +26,7 @@ export default function RegionTableGridClient({
   title,
   subtitle,
   badgeText = "전국 60대 거점 직영 출장망",
+  hideSearch = false,
 }: RegionTableGridClientProps) {
   const [searchQuery, setSearchQuery] = useState("");
 
@@ -67,28 +70,30 @@ export default function RegionTableGridClient({
         </p>
 
         {/* 빠른 지역 검색바 */}
-        <div className="pt-2 max-w-md mx-auto">
-          <div className="relative">
-            <Search className="w-4 h-4 text-brand-cyan absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
-            <input
-              type="text"
-              value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="지역명 검색 (예: 시흥, 일산, 창원, 해운대...)"
-              className="w-full pl-10 pr-8 py-2.5 rounded-xl bg-surface border border-border focus:border-brand-cyan text-xs sm:text-sm text-white placeholder:text-gray-500 outline-none transition-all shadow-sm"
-            />
-            {searchQuery && (
-              <button
-                type="button"
-                onClick={() => setSearchQuery("")}
-                className="absolute right-2.5 top-1/2 -translate-y-1/2 text-gray-400 hover:text-white"
-                aria-label="검색어 지우기"
-              >
-                <X className="w-4 h-4" />
-              </button>
-            )}
+        {!hideSearch && (
+          <div className="pt-2 max-w-md mx-auto">
+            <div className="relative">
+              <Search className="w-4 h-4 text-brand-cyan absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+              <input
+                type="text"
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+                placeholder="지역명 검색 (예: 시흥, 일산, 창원, 해운대...)"
+                className="w-full pl-10 pr-8 py-2.5 rounded-xl bg-surface border border-border focus:border-brand-cyan text-xs sm:text-sm text-white placeholder:text-gray-500 outline-none transition-all shadow-sm"
+              />
+              {searchQuery && (
+                <button
+                  type="button"
+                  onClick={() => setSearchQuery("")}
+                  className="absolute right-2.5 top-1/2 -translate-y-1/2 text-gray-400 hover:text-white"
+                  aria-label="검색어 지우기"
+                >
+                  <X className="w-4 h-4" />
+                </button>
+              )}
+            </div>
           </div>
-        </div>
+        )}
       </div>
 
       {/* 8열 격자 테두리 테이블 */}

@@ -4,6 +4,10 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { REGIONS, getRegionBySlug, getDongsForCity } from "@/data/regions";
 import { BIKE_MODELS } from "@/data/models";
+import {
+  buildUniqueRegionContent,
+  getLocalNetworkRegions,
+} from "@/lib/region-unique-content";
 import EstimateForm from "@/components/EstimateForm";
 import RegionTableGrid from "@/components/RegionTableGrid";
 import FaqSection from "@/components/FaqSection";
@@ -270,6 +274,9 @@ export default async function RegionPage({ params }: Props) {
     },
   ];
 
+  const unique = buildUniqueRegionContent(region, popularBikeList, parentRegion);
+  const localNetworkRegions = getLocalNetworkRegions(region, REGIONS, 16);
+
   return (
     <div className="py-6 sm:py-10 space-y-16">
       <JsonLd
@@ -277,6 +284,7 @@ export default async function RegionPage({ params }: Props) {
         regionName={region.fullName || region.name}
         canonicalUrl={canonicalUrl}
         breadcrumbItems={breadcrumbItems}
+        customFaq={unique.faqs}
       />
 
       {/* ================= 1. 상단 브레드크럼 & 2열 히어로 레이아웃 (사진 3 완벽 구현) ================= */}
@@ -339,33 +347,17 @@ export default async function RegionPage({ params }: Props) {
 
             {/* 상세 소개글 (지역별 고유 행정구역 및 도로망 반영) */}
             <p className="text-sm sm:text-base text-gray-300 leading-relaxed max-w-2xl mx-auto lg:mx-0">
-              {region.fullName}
-              {region.subDistricts && region.subDistricts.length > 0
-                ? `(${region.subDistricts.slice(0, 5).join("·")} 등)`
-                : ""}{" "}
-              전지역 오토바이매입 및 중고바이크 당일 출장매입 전문!{" "}
-              {region.trafficNote ? `${region.trafficNote} ` : ""}
-              배터리 방전·시동불능·장기 방치 바이크까지 {region.dispatchTime || "당일 신속"} 무상 방문하여 상차 전 100% 당일 선입금과 구청 폐지·명의이전 서류 무료 대행을 보장합니다.
+              {unique.heroIntro}
             </p>
 
-            {/* 4대 체크포인트 (사진 3의 4개 체크 불릿) */}
+            {/* 4대 체크포인트 (지역 특화 체크리스트) */}
             <div className="grid sm:grid-cols-2 gap-2.5 py-1 text-left">
-              <div className="flex items-center gap-2 text-xs sm:text-sm font-semibold text-gray-200">
-                <CheckCircle2 className="w-4 h-4 text-brand-cyan shrink-0" />
-                <span>상차 전 100% 현장 계좌 입금 확인</span>
-              </div>
-              <div className="flex items-center gap-2 text-xs sm:text-sm font-semibold text-gray-200">
-                <CheckCircle2 className="w-4 h-4 text-brand-cyan shrink-0" />
-                <span>사전 합의 견적 부당 감가 0% 보증</span>
-              </div>
-              <div className="flex items-center gap-2 text-xs sm:text-sm font-semibold text-gray-200">
-                <CheckCircle2 className="w-4 h-4 text-brand-cyan shrink-0" />
-                <span>시동 불능·사고차·방치 바이크 전문 인수</span>
-              </div>
-              <div className="flex items-center gap-2 text-xs sm:text-sm font-semibold text-gray-200">
-                <CheckCircle2 className="w-4 h-4 text-brand-cyan shrink-0" />
-                <span>관공서 명의이전 대행 & 출장비 0원 지원</span>
-              </div>
+              {unique.checklist.map((item, idx) => (
+                <div key={idx} className="flex items-center gap-2 text-xs sm:text-sm font-semibold text-gray-200">
+                  <CheckCircle2 className="w-4 h-4 text-brand-cyan shrink-0" />
+                  <span>{item}</span>
+                </div>
+              ))}
             </div>
 
             {/* 3대 CTA 버튼: 전화상담 / 온라인 견적 신청 / 카카오톡 상담 */}
@@ -508,57 +500,101 @@ export default async function RegionPage({ params }: Props) {
               <span>100% 안심 안전거래 보증제</span>
             </div>
             <h2 className="text-xl sm:text-2xl font-black text-white tracking-tight">
-              {region.name} 오토바이·바이크 매입, <span className="text-brand-yellow">상차 전 100% 선입금</span>으로 안전하게
+              {unique.bannerHeadline}
             </h2>
             <p className="text-xs sm:text-sm text-gray-300 leading-relaxed break-keep">
-              바이크를 용달차에 묶어놓고 말을 바꾸거나 가격을 깎는 악덕 감가 상술은 절대 없습니다. 
-              {region.name} 전역 전문 기사 방문 시, 실차 확인 즉시 고객님 계좌로 <strong>100% 전액 송금을 먼저 완료</strong>한 후 안전하게 상차를 진행합니다.
+              {unique.bannerBody}
             </p>
             <div className="flex flex-wrap items-center justify-center md:justify-start gap-4 text-xs font-bold text-gray-300 pt-1">
-              <span className="flex items-center gap-1.5 text-brand-cyan">✓ 현장 부당 감가 0건 보증</span>
-              <span className="flex items-center gap-1.5 text-brand-cyan">✓ 바이크 상차 전 전액 송금</span>
-              <span className="flex items-center gap-1.5 text-brand-cyan">✓ {region.name} 전역 출장비 무료</span>
+              <span className="flex items-center gap-1.5 text-brand-cyan">✓ {region.name} 출장비 0원</span>
+              <span className="flex items-center gap-1.5 text-brand-cyan">✓ {region.dispatchTime || "당일 신속 방문"}</span>
+              <span className="flex items-center gap-1.5 text-brand-cyan">✓ 상차 전 100% 선입금</span>
             </div>
           </div>
         </div>
       </section>
 
-      {/* ================= 2. moto02 스타일: 상세 전문 칼럼 설명글 섹션 ================= */}
-      {region.editorialArticles && region.editorialArticles.length > 0 && (
-        <section className="py-16 bg-[#0f141a] border-y border-border/70">
-          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-            <div className="border-b border-border pb-5 text-center sm:text-left">
-              <div className="inline-flex items-center gap-2 text-xs font-bold text-brand-cyan uppercase tracking-wider mb-2">
-                <FileText className="w-4 h-4" />
-                전문 출장 매입 가이드
+      {/* ================= 2. 지역 고유 실차 감정 & 출장 매입 가이드 섹션 ================= */}
+      <section className="py-16 bg-[#0f141a] border-y border-border/70">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+          <div className="border-b border-border pb-5 text-center sm:text-left">
+            <div className="inline-flex items-center gap-2 text-xs font-bold text-brand-cyan uppercase tracking-wider mb-2">
+              <FileText className="w-4 h-4" />
+              {region.name} 전문 출장 매입 가이드
+            </div>
+            <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
+              {unique.editorialHeading}
+            </h2>
+          </div>
+
+          {/* 지역 고유 해설 본문 (유사문서 방지 최적화) */}
+          <div className="space-y-5 text-sm sm:text-base text-gray-300 leading-[1.9]">
+            {unique.editorialParagraphs.map((para, idx) => (
+              <p key={idx}>{para}</p>
+            ))}
+          </div>
+
+          {/* 3대 지역 특화 카드 */}
+          <div className="grid sm:grid-cols-3 gap-4 pt-6 border-t border-border/60 text-center sm:text-left">
+            {unique.advisoryCards.map((card, idx) => (
+              <div key={idx} className="p-5 rounded-xl bg-surface border border-border space-y-2">
+                <h3 className="text-xs font-bold text-brand-cyan uppercase tracking-wider">
+                  {card.title}
+                </h3>
+                <p className="text-xs text-gray-400 leading-relaxed">
+                  {card.content}
+                </p>
               </div>
-              <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
-                {region.editorialTitle || `${region.name} 오토바이·중고바이크 출장 매입 가이드`}
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ================= 2.5. 지역·인접 권역 최근 실거래 매입 사례 ================= */}
+      {unique.localCases.length > 0 && (
+        <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 text-center sm:text-left">
+            <div>
+              <div className="inline-flex items-center gap-2 text-xs font-bold text-brand-cyan uppercase tracking-wider mb-1.5">
+                <Truck className="w-4 h-4" />
+                <span>{region.province}·{region.name} 권역 매입 사례</span>
+              </div>
+              <h2 className="text-xl sm:text-2xl font-black text-white">
+                {region.name} 및 인접 권역 실제 매입 사례
               </h2>
             </div>
+            <Link
+              href="/cases"
+              className="text-xs font-bold text-brand-cyan hover:underline"
+            >
+              전체 실거래 사례 보기 →
+            </Link>
+          </div>
 
-            {/* 5개 문단의 풍성한 전문 해설 본문 (네이버 검색봇 유사문서 0% 회피) */}
-            <div className="space-y-5 text-sm sm:text-base text-gray-300 leading-[1.9]">
-              {region.editorialArticles.map((para, idx) => (
-                <p key={idx}>{para}</p>
-              ))}
-            </div>
-
-            {/* 3대 지역 특화 카드 (moto02 스타일) */}
-            {region.advisoryCards && region.advisoryCards.length > 0 && (
-              <div className="grid sm:grid-cols-3 gap-4 pt-6 border-t border-border/60 text-center sm:text-left">
-                {region.advisoryCards.map((card, idx) => (
-                  <div key={idx} className="p-5 rounded-xl bg-surface border border-border space-y-2">
-                    <h3 className="text-xs font-bold text-brand-cyan uppercase tracking-wider">
-                      {card.title}
-                    </h3>
-                    <p className="text-xs text-gray-400 leading-relaxed">
-                      {card.content}
-                    </p>
+          <div className="grid md:grid-cols-3 gap-4">
+            {unique.localCases.map((c) => (
+              <div
+                key={c.slug}
+                className="p-5 rounded-xl bg-surface border border-border space-y-2.5 flex flex-col justify-between"
+              >
+                <div className="space-y-2">
+                  <div className="flex items-center justify-between text-[11px]">
+                    <span className="font-bold text-brand-cyan">{c.region}</span>
+                    <span className="text-gray-400">{c.year} · {c.mileage}</span>
                   </div>
-                ))}
+                  <h3 className="text-sm sm:text-base font-extrabold text-white">
+                    {c.brand} {c.model}
+                  </h3>
+                  <p className="text-xs text-gray-400 leading-relaxed">
+                    {c.description}
+                  </p>
+                </div>
+                <div className="pt-2.5 border-t border-border/60 flex items-center justify-between text-xs">
+                  <span className="text-gray-400 truncate max-w-[60%]">{c.statusText}</span>
+                  <span className="font-black text-brand-yellow shrink-0">{c.priceRange}</span>
+                </div>
               </div>
-            )}
+            ))}
           </div>
         </section>
       )}
@@ -660,14 +696,29 @@ export default async function RegionPage({ params }: Props) {
         <EstimateForm initialRegion={region.fullName} />
       </section>
 
-      {/* ================= 6. 전국 지역별 매입 테이블 (사진 2 8열 테이블 연동) ================= */}
+      {/* ================= 6. 인접·권역별 출장 매입 네트워크 (고유 로컬 링크 구성) ================= */}
       <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-border/60 pt-14">
-        <RegionTableGrid />
+        <RegionTableGrid
+          customRegions={localNetworkRegions}
+          hideSearch
+          badgeText={`${region.province}·${region.name} 인접 출장 네트워크`}
+          title={
+            <>
+              {region.name} 인접 및 <span className="text-brand-cyan">{region.province} 권역 출장 거점</span>
+            </>
+          }
+          subtitle={`${region.fullName}과 연계된 인근 시·군·구 직영 출장 거점을 확인하실 수 있습니다.`}
+        />
       </section>
 
-      {/* ================= 7. FAQ ================= */}
+      {/* ================= 7. 지역 맞춤형 FAQ (유사문서 방지 전용 Q&A) ================= */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-border/60 pt-14">
-        <FaqSection />
+        <FaqSection
+          items={unique.faqs}
+          badgeText={`${region.name} 매입 FAQ`}
+          title={`${region.name} 오토바이 매입 자주 묻는 질문`}
+          subtitle={`${region.fullName} 출장 소요시간, 방치차 수거, 선입금 및 서류 처리 핵심 안내`}
+        />
       </section>
     </div>
   );

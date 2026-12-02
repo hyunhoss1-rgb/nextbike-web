@@ -28,6 +28,7 @@ interface JsonLdProps {
   articleAuthor?: string;
   articleTags?: string[];
   articleFaq?: FaqItem[];
+  customFaq?: FaqItem[];
   breadcrumbItems?: BreadcrumbItem[];
   includeFaq?: boolean;
 }
@@ -52,6 +53,7 @@ export default function JsonLd({
   articleAuthor,
   articleTags,
   articleFaq,
+  customFaq,
   breadcrumbItems,
   includeFaq,
 }: JsonLdProps) {
@@ -241,7 +243,9 @@ export default function JsonLd({
   const shouldEmitGlobalFaq =
     includeFaq ?? (isHome || type === "region" || type === "model");
   const faqEntries: FaqItem[] =
-    type === "magazine"
+    customFaq && customFaq.length > 0
+      ? customFaq
+      : type === "magazine"
       ? articleFaq && articleFaq.length > 0
         ? articleFaq
         : []

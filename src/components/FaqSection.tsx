@@ -1,10 +1,23 @@
 "use client";
 
 import React, { useState } from "react";
-import { FAQS } from "@/data/faqs";
+import { FAQS, type FaqItem } from "@/data/faqs";
 import { ChevronDown, HelpCircle } from "lucide-react";
 
-export default function FaqSection() {
+interface FaqSectionProps {
+  items?: FaqItem[];
+  badgeText?: string;
+  title?: string;
+  subtitle?: string;
+}
+
+export default function FaqSection({
+  items,
+  badgeText = "자주 묻는 질문 FAQ",
+  title = "오토바이 매입 전 가장 많이 물어보시는 질문",
+  subtitle = "복잡한 절차 없이 궁금한 점을 미리 확인하고 안심하고 상담받으세요.",
+}: FaqSectionProps = {}) {
+  const faqList = items && items.length > 0 ? items : FAQS;
   const [openIdx, setOpenIdx] = useState<number | null>(0);
 
   const toggle = (idx: number) => {
@@ -16,18 +29,18 @@ export default function FaqSection() {
       <div className="text-center max-w-2xl mx-auto mb-8">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-cyan/10 border border-brand-cyan/30 text-brand-cyan text-xs font-bold mb-3">
           <HelpCircle className="w-3.5 h-3.5" />
-          자주 묻는 질문 FAQ
+          {badgeText}
         </div>
         <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
-          오토바이 매입 전 가장 많이 물어보시는 질문
+          {title}
         </h2>
         <p className="mt-2 text-xs sm:text-sm text-gray-400">
-          복잡한 절차 없이 궁금한 점을 미리 확인하고 안심하고 상담받으세요.
+          {subtitle}
         </p>
       </div>
 
       <div className="max-w-3xl mx-auto space-y-3">
-        {FAQS.map((faq, idx) => {
+        {faqList.map((faq, idx) => {
           const isOpen = openIdx === idx;
           return (
             <div

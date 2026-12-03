@@ -3,6 +3,8 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { BIKE_MODELS, getModelBySlug, getRelatedModels } from "@/data/models";
+import { getBrandByModelBrand } from "@/data/brands";
+import { getPublishedArticles } from "@/data/magazine";
 import { getTable60Regions } from "@/data/regions";
 import {
   buildUniqueModelContent,
@@ -94,6 +96,20 @@ export default async function ModelDetailPage({ params }: Props) {
   }
 
   const relatedModels = getRelatedModels(model.slug, 6);
+  const brandHub = getBrandByModelBrand(model.brand);
+  const modelTokens = model.name
+    .toLowerCase()
+    .split(/\s+/)
+    .filter((t) => t.length >= 2);
+  const relatedArticles = getPublishedArticles()
+    .filter((a) => {
+      const hay = `${a.title} ${a.tags.join(" ")}`.toLowerCase();
+      return (
+        modelTokens.some((t) => hay.includes(t)) ||
+        (brandHub && brandHub.articleMatchTerms.some((t) => hay.includes(t.toLowerCase())))
+      );
+    })
+    .slice(0, 3);
   const canonicalUrl = `https://www.xn--299alk823a88b8ztw1bpdu7bh3ec67a.kr/models/${model.slug}`;
   const unique = buildUniqueModelContent(model);
   const dispatchRegions = getModelDispatchRegions(model, getTable60Regions(), 12);
@@ -416,7 +432,7 @@ export default async function ModelDetailPage({ params }: Props) {
           </div>
           <div className="flex flex-wrap items-center gap-2 shrink-0">
             <Link
-              href="/models"
+              href={brandHub ? `/models/brand/${brandHub.slug}` : "/models"}
               className="px-3.5 py-2 rounded-lg bg-card hover:bg-brand-cyan hover:text-black border border-border text-xs font-bold text-gray-200 transition-colors"
             >
               {model.brand} 전 기종 매입 허브 →
@@ -435,6 +451,26 @@ export default async function ModelDetailPage({ params }: Props) {
             </Link>
           </div>
         </div>
+
+        {relatedArticles.length > 0 && (
+          <div className="mt-5 grid sm:grid-cols-3 gap-3">
+            {relatedArticles.map((article) => (
+              <Link
+                key={article.slug}
+                href={`/magazine/${article.slug}`}
+                prefetch={false}
+                className="p-4 rounded-xl bg-surface/80 border border-border hover:border-brand-cyan transition-colors group space-y-1.5"
+              >
+                <span className="text-[10px] font-bold text-brand-cyan block">
+                  {article.category}
+                </span>
+                <span className="text-xs font-bold text-white group-hover:text-brand-cyan line-clamp-2 block leading-snug">
+                  {article.title}
+                </span>
+              </Link>
+            ))}
+          </div>
+        )}
       </section>
 
       {/* ================= 4. 모델 전용 FAQ ================= */}

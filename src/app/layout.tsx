@@ -112,6 +112,13 @@ export default function RootLayout({
   return (
     <html lang="ko">
       <head>
+        {/* 네이버 서치어드바이저 및 검색엔진 RSS 자동 탐색용 피드 링크 */}
+        <link
+          rel="alternate"
+          type="application/rss+xml"
+          title="전국중고오토바이매입 · 넥스트바이크 매거진 RSS"
+          href="https://www.xn--299alk823a88b8ztw1bpdu7bh3ec67a.kr/rss.xml"
+        />
         {/* 네이버·구글(일반검색·AI개요)·다음 검색엔진 봇은 모든 메인·세부페이지 100% 정상 색인 및 썸네일 이미지 허용 */}
         <meta name="Yeti" content="index, follow, max-image-preview:large" />
         <meta

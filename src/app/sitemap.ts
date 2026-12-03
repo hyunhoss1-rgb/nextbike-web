@@ -1,6 +1,7 @@
 import { MetadataRoute } from "next";
 import { REGIONS } from "@/data/regions";
 import { BIKE_MODELS } from "@/data/models";
+import { BRAND_HUBS } from "@/data/brands";
 import { getPublishedArticles } from "@/data/magazine";
 
 // Always serve the current KST publication set dynamically so daily scheduled
@@ -68,6 +69,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: region.isMetropolitan ? 0.85 : (region.priority || 0.8),
   }));
 
+  // 제조사별 브랜드 전용 매입 허브 페이지 (12개 핵심 제조사)
+  const brandRoutes: MetadataRoute.Sitemap = BRAND_HUBS.map((brand) => ({
+    url: `${baseUrl}/models/brand/${brand.slug}`,
+    changeFrequency: "weekly",
+    priority: 0.88,
+  }));
+
   // All current model landing pages.
   const modelRoutes: MetadataRoute.Sitemap = BIKE_MODELS.map((model) => ({
     url: `${baseUrl}/models/${model.slug}`,
@@ -84,5 +92,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.85,
   }));
 
-  return [...routes, ...regionRoutes, ...modelRoutes, ...magazineRoutes];
+  return [...routes, ...brandRoutes, ...regionRoutes, ...modelRoutes, ...magazineRoutes];
 }

@@ -66,6 +66,7 @@ export default function robots(): MetadataRoute.Robots {
     "/privacy",
     "/terms",
     "/sitemap.xml",
+    "/rss.xml",
     "/api/",
   ];
 
@@ -77,6 +78,7 @@ export default function robots(): MetadataRoute.Robots {
     "/price",
     "/cases",
     "/reviews",
+    "/rss.xml",
   ];
 
   return {

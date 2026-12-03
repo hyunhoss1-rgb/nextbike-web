@@ -2,6 +2,7 @@ import React from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BIKE_MODELS } from "@/data/models";
+import { BRAND_HUBS } from "@/data/brands";
 import JsonLd from "@/components/JsonLd";
 import ModelSearchGrid from "@/components/ModelSearchGrid";
 import { Bike, Phone, ChevronRight, BookOpen, ShieldCheck } from "lucide-react";
@@ -181,6 +182,26 @@ export default function ModelsIndexPage() {
             </Link>
           </div>
         </div>
+
+        {/* 제조사별 전용 매입 허브 바로가기 바 (12개 브랜드 직영 허브) */}
+        <section className="p-4 sm:p-5 rounded-2xl bg-surface border border-border/80 space-y-3">
+          <div className="flex items-center justify-between gap-2">
+            <span className="text-xs font-extrabold text-brand-cyan">제조사별 전용 매입 허브 바로가기</span>
+            <span className="text-[11px] text-gray-400">브랜드별 전 기종 시세 한눈에 보기</span>
+          </div>
+          <div className="flex flex-wrap gap-2">
+            {BRAND_HUBS.map((b) => (
+              <Link
+                key={b.slug}
+                href={`/models/brand/${b.slug}`}
+                prefetch={false}
+                className="px-3 py-1.5 rounded-xl bg-card hover:bg-brand-cyan hover:text-black border border-border text-xs font-bold text-gray-200 transition-colors"
+              >
+                {b.displayName} 매입 →
+              </Link>
+            ))}
+          </div>
+        </section>
 
         {/* 실시간 차종 검색 + 브랜드/장르 필터 + 전체 기종 그리드 */}
         <ModelSearchGrid models={BIKE_MODELS} />

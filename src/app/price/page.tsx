@@ -2,16 +2,41 @@ import React from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BIKE_MODELS } from "@/data/models";
+import { BRAND_HUBS } from "@/data/brands";
 import JsonLd from "@/components/JsonLd";
-import { Calculator, Phone, CheckCircle2, ChevronRight, BookOpen } from "lucide-react";
+import { Calculator, Phone, CheckCircle2, ChevronRight, BookOpen, ShieldCheck } from "lucide-react";
 
 export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.xn--299alk823a88b8ztw1bpdu7bh3ec67a.kr/price",
   },
-  title: "중고 오토바이 시세표 · 오토바이 중고 시세 | 전국 183개 기종 매입 기준표",
+  title: "중고 오토바이 시세표 · 오토바이 중고 시세 | 2026 전 183종 실거래 매입가 비교",
   description:
-    `혼다 PCX125·슈퍼커브, 야마하 NMAX·XMAX, 할리데이비슨 전 라인업, BMW 모토라드, 가와사키, 스즈키, 로얄엔필드 등 ${BIKE_MODELS.length}개 내연기관 기종 실시간 중고 오토바이 시세표 및 매입 기준.`,
+    `2026년 최신 중고 오토바이 시세표! PCX125(160~340만)·NMAX·포르자350·XMAX·슈퍼커브·할리데이비슨·BMW·가와사키·스즈키 등 ${BIKE_MODELS.length}개 전 기종 실거래 매입가와 감가 기준을 비교하고 상차 전 100% 선입금 당일 견적을 확인하세요.`,
+  openGraph: {
+    title: "중고 오토바이 시세표 · 오토바이 중고 시세 | 2026 전 183종 실거래 매입가 비교",
+    description:
+      `2026년 최신 중고 오토바이 시세표! PCX125·NMAX·포르자350·할리·BMW 등 ${BIKE_MODELS.length}개 전 기종 실거래 매입가 비교 및 상차 전 100% 선입금 당일 출장매입.`,
+    url: "https://www.xn--299alk823a88b8ztw1bpdu7bh3ec67a.kr/price",
+    siteName: "전국중고오토바이매입",
+    locale: "ko_KR",
+    type: "website",
+    images: [
+      {
+        url: "https://www.xn--299alk823a88b8ztw1bpdu7bh3ec67a.kr/images/og-safe-pay.jpg",
+        width: 1376,
+        height: 768,
+        alt: "중고 오토바이 시세표 · 전액 100% 선입금 안전거래",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "중고 오토바이 시세표 · 오토바이 중고 시세 | 2026 전 183종 실거래 매입가 비교",
+    description:
+      `PCX125·NMAX·포르자350·할리데이비슨·BMW 등 ${BIKE_MODELS.length}개 전 기종 실거래 매입가 비교 및 당일 100% 선입금 출장매입.`,
+    images: ["https://www.xn--299alk823a88b8ztw1bpdu7bh3ec67a.kr/images/og-safe-pay.jpg"],
+  },
   keywords: [
     "중고오토바이시세표",
     "오토바이중고시세",
@@ -86,6 +111,50 @@ export default function PricePage() {
           <p className="text-sm sm:text-base text-gray-300 leading-relaxed">
             중고 스쿠터·배달용 PCX/NMAX부터 할리데이비슨, BMW 모토라드, 혼다, 야마하, 가와사키, 스즈키, 로얄엔필드까지 기종별 평균 매입 시세 범위와 가산·감가 기준을 투명하게 공개합니다.
           </p>
+        </div>
+
+        {/* 대표 안심거래 배너 (유일 <img> — 검색 썸네일 & 신뢰도 강화) */}
+        <div className="relative overflow-hidden rounded-2xl border border-border/80 bg-gradient-to-r from-[#0c121a] via-[#101824] to-[#0c121a] p-4 sm:p-5 shadow-lg flex flex-col md:flex-row items-center gap-5">
+          <div className="relative w-full md:w-[320px] aspect-[16/9] rounded-xl overflow-hidden shrink-0 border border-brand-yellow/30 shadow-md">
+            <picture>
+              <source
+                type="image/webp"
+                srcSet="/images/og-safe-pay-640.webp 640w, /images/og-safe-pay-960.webp 960w"
+                sizes="(max-width: 768px) 100vw, 320px"
+              />
+              <img
+                src="/images/og-safe-pay.jpg"
+                alt="중고 오토바이 시세표 전액 100% 선입금 안전거래 · 당일 출장매입"
+                width={1376}
+                height={768}
+                fetchPriority="high"
+                loading="eager"
+                decoding="async"
+                className="w-full h-full object-cover"
+              />
+            </picture>
+          </div>
+          <div className="space-y-2.5 text-center md:text-left flex-1">
+            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-yellow/10 border border-brand-yellow/30 text-brand-yellow text-xs font-bold">
+              <ShieldCheck className="w-3.5 h-3.5" />
+              <span>현장 부당 감가 ZERO · 상차 전 100% 선입금</span>
+            </div>
+            <p className="text-sm sm:text-base font-black text-white break-keep">
+              아래 시세표 확인 후 <span className="text-brand-cyan">사진 3장만 보내시면 5분 내 확정 매입가</span>를 안내해 드립니다.
+            </p>
+            <div className="flex flex-wrap items-center justify-center md:justify-start gap-2 pt-1">
+              {BRAND_HUBS.slice(0, 8).map((b) => (
+                <Link
+                  key={b.slug}
+                  href={`/models/brand/${b.slug}`}
+                  prefetch={false}
+                  className="px-2.5 py-1 rounded-lg bg-card hover:bg-brand-cyan hover:text-black border border-border text-[11px] font-bold text-gray-200 transition-colors"
+                >
+                  {b.shortName} 시세 →
+                </Link>
+              ))}
+            </div>
+          </div>
         </div>
 
         {/* 장르·브랜드별 주요 시세 허브 바로가기 */}

@@ -3,12 +3,35 @@
 import React, { useState, useMemo } from "react";
 import Link from "next/link";
 import { matchBikeModel, type SearchableBikeModel } from "@/lib/bike-model-search";
-import { Bike, ChevronRight, Search, X } from "lucide-react";
+import { Bike, ChevronDown, ChevronRight, ChevronUp, Search, X } from "lucide-react";
 
 interface ModelLinkGridClientProps {
   models: SearchableBikeModel[];
   currentSlug?: string;
 }
+
+const INITIAL_VISIBLE_COUNT = 15;
+
+// 메인 화면 기본 노출용 전 브랜드 대표 인기 15기종 (스크롤 압박 최소화 + 균형 잡힌 대표 라인업)
+const FEATURED_HOME_SLUGS = [
+  "pcx125",
+  "nmax125",
+  "forza350",
+  "xmax300",
+  "supercub110",
+  "tmax560",
+  "rebel500",
+  "vespa-gts",
+  "yamaha-r3",
+  "harley-fatboy",
+  "harley-breakout",
+  "bmw-r1250gs",
+  "bmw-s1000rr",
+  "kawasaki-z900rs",
+  "suzuki-hayabusa",
+];
+
+const FEATURED_ORDER = new Map(FEATURED_HOME_SLUGS.map((slug, index) => [slug, index]));
 
 const BRAND_TABS = [
   { key: "all", label: "전체" },
@@ -50,18 +73,31 @@ function matchesBrand(brand: string, key: string): boolean {
 export default function ModelLinkGridClient({ models, currentSlug }: ModelLinkGridClientProps) {
   const [selectedBrand, setSelectedBrand] = useState<string>("all");
   const [searchQuery, setSearchQuery] = useState<string>("");
-  const [showAllMobile, setShowAllMobile] = useState<boolean>(false);
+  const [expanded, setExpanded] = useState<boolean>(false);
 
   const filteredModels = useMemo(() => {
-    return models.filter((m) => {
+    const matched = models.filter((m) => {
       if (!matchesBrand(m.brand, selectedBrand)) return false;
       if (!matchBikeModel(m, searchQuery)) return false;
       return true;
     });
+
+    // 전체 기본 보기에서는 주요 브랜드 대표 인기 15기종을 최상단에 균형 배치
+    if (selectedBrand === "all" && !searchQuery.trim()) {
+      return [...matched].sort((a, b) => {
+        const rankA = FEATURED_ORDER.get(a.slug) ?? 9999;
+        const rankB = FEATURED_ORDER.get(b.slug) ?? 9999;
+        return rankA - rankB;
+      });
+    }
+
+    return matched;
   }, [models, selectedBrand, searchQuery]);
 
-  const isDefaultView = selectedBrand === "all" && !searchQuery.trim();
-  const hiddenMobileCount = isDefaultView ? Math.max(0, filteredModels.length - 16) : 0;
+  const isSearching = Boolean(searchQuery.trim());
+  const hiddenCount = !isSearching && !expanded
+    ? Math.max(0, filteredModels.length - INITIAL_VISIBLE_COUNT)
+    : 0;
 
   return (
     <div className="space-y-4">
@@ -114,7 +150,10 @@ export default function ModelLinkGridClient({ models, currentSlug }: ModelLinkGr
             <button
               key={tab.key}
               type="button"
-              onClick={() => setSelectedBrand(tab.key)}
+              onClick={() => {
+                setSelectedBrand(tab.key);
+                setExpanded(false);
+              }}
               className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all ${
                 isActive
                   ? "bg-brand-cyan text-black shadow-md shadow-brand-cyan/20"
@@ -127,7 +166,7 @@ export default function ModelLinkGridClient({ models, currentSlug }: ModelLinkGr
         })}
       </div>
 
-      {/* 기종 카드 그리드 */}
+      {/* 기종 카드 그리드 (PC·모바일 모두 기본 15개 간결 노출, SEO 내부링크는 DOM 유지) */}
       {filteredModels.length === 0 ? (
         <div className="p-6 rounded-xl bg-surface border border-border text-center text-xs text-gray-400 space-y-2">
           <div>&ldquo;{searchQuery}&rdquo; 조건과 일치하는 기종이 없습니다. (전 차종 당일 매입 가능)</div>
@@ -136,10 +175,11 @@ export default function ModelLinkGridClient({ models, currentSlug }: ModelLinkGr
             onClick={() => {
               setSearchQuery("");
               setSelectedBrand("all");
+              setExpanded(false);
             }}
             className="text-brand-cyan font-bold hover:underline"
           >
-            전체 {models.length}개 기종 보기
+            인기 기종 목록으로 돌아가기
           </button>
         </div>
       ) : (
@@ -147,13 +187,13 @@ export default function ModelLinkGridClient({ models, currentSlug }: ModelLinkGr
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3">
             {filteredModels.map((model, idx) => {
               const isCurrent = model.slug === currentSlug;
-              const hideOnMobile = isDefaultView && !showAllMobile && idx >= 16;
+              const isCollapsed = !isSearching && !expanded && idx >= INITIAL_VISIBLE_COUNT;
               return (
                 <Link
                   key={model.slug}
                   href={`/models/${model.slug}`}
                   prefetch={false}
-                  className={`${hideOnMobile ? "hidden sm:flex" : "flex"} p-3.5 rounded-xl border transition-all flex-col justify-between group ${
+                  className={`${isCollapsed ? "hidden" : "flex"} p-3.5 rounded-xl border transition-all flex-col justify-between group ${
                     isCurrent
                       ? "bg-brand-cyan/10 border-brand-cyan text-white shadow-lg shadow-brand-cyan/10"
                       : "bg-surface border border-border hover:border-brand-cyan hover:bg-card text-gray-300 hover:-translate-y-0.5"
@@ -181,20 +221,35 @@ export default function ModelLinkGridClient({ models, currentSlug }: ModelLinkGr
             })}
           </div>
 
-          {/* 모바일 전체 기종 펼쳐보기 버튼 (16개 초과 시 노출) */}
-          {isDefaultView && hiddenMobileCount > 0 && (
-            <div className="sm:hidden pt-2 text-center">
+          {/* PC · 모바일 공통 펼치기/접기 + 기종 허브 바로가기 바 */}
+          {!isSearching && filteredModels.length > INITIAL_VISIBLE_COUNT && (
+            <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-2.5">
               <button
                 type="button"
-                onClick={() => setShowAllMobile(!showAllMobile)}
-                className="w-full py-3 px-4 rounded-xl bg-surface border border-brand-cyan/40 hover:border-brand-cyan text-brand-cyan font-bold text-xs flex items-center justify-center gap-1.5 transition-all active:scale-[0.98]"
+                onClick={() => setExpanded((prev) => !prev)}
+                className="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-surface border border-brand-cyan/40 hover:border-brand-cyan hover:bg-card text-brand-cyan font-bold text-xs flex items-center justify-center gap-1.5 transition-all active:scale-[0.98]"
               >
-                {showAllMobile ? (
-                  <>인기 기종 16개만 간략히 보기 ▲</>
+                {expanded ? (
+                  <>
+                    <span>인기 기종 {INITIAL_VISIBLE_COUNT}개만 간략히 보기</span>
+                    <ChevronUp className="w-4 h-4" />
+                  </>
                 ) : (
-                  <>전체 {models.length}개 인기 기종 펼쳐보기 (+{hiddenMobileCount}개 더보기 ▼)</>
+                  <>
+                    <span>
+                      {selectedBrand === "all" ? `전체 ${filteredModels.length}개 기종` : `${selectedBrand} ${filteredModels.length}개 기종`} 펼쳐보기 (+{hiddenCount}개 더보기)
+                    </span>
+                    <ChevronDown className="w-4 h-4" />
+                  </>
                 )}
               </button>
+              <Link
+                href="/models"
+                className="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-card hover:bg-brand-cyan hover:text-black border border-border text-gray-200 font-bold text-xs flex items-center justify-center gap-1 transition-all"
+              >
+                <span>전 {models.length}종 브랜드·시세 허브 보기</span>
+                <ChevronRight className="w-4 h-4" />
+              </Link>
             </div>
           )}
         </>

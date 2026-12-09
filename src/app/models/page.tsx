@@ -149,7 +149,14 @@ const BRAND_HUB_GROUPS = [
 export default function ModelsIndexPage() {
   return (
     <div className="py-10 sm:py-16">
-      <JsonLd type="main" canonicalUrl="https://www.xn--299alk823a88b8ztw1bpdu7bh3ec67a.kr/models" />
+      <JsonLd
+        type="main"
+        canonicalUrl="https://www.xn--299alk823a88b8ztw1bpdu7bh3ec67a.kr/models"
+        breadcrumbItems={[
+          { name: "홈", item: "https://www.xn--299alk823a88b8ztw1bpdu7bh3ec67a.kr" },
+          { name: "제조사·기종별 매입 허브", item: "https://www.xn--299alk823a88b8ztw1bpdu7bh3ec67a.kr/models" },
+        ]}
+      />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
         {/* 헤더 안내 */}

@@ -14,6 +14,27 @@ interface FaqItem {
   answer: string;
 }
 
+interface HowToStep {
+  name: string;
+  text: string;
+}
+
+interface HowToSchemaInput {
+  name: string;
+  description: string;
+  steps: HowToStep[];
+}
+
+interface ItemListEntry {
+  name: string;
+  url: string;
+}
+
+interface ItemListSchemaInput {
+  name: string;
+  items: ItemListEntry[];
+}
+
 interface JsonLdProps {
   type?: "main" | "region" | "model" | "magazine" | "legal";
   regionName?: string;
@@ -30,6 +51,8 @@ interface JsonLdProps {
   articleFaq?: FaqItem[];
   customFaq?: FaqItem[];
   breadcrumbItems?: BreadcrumbItem[];
+  howTo?: HowToSchemaInput;
+  itemList?: ItemListSchemaInput;
   includeFaq?: boolean;
 }
 
@@ -55,6 +78,8 @@ export default function JsonLd({
   articleFaq,
   customFaq,
   breadcrumbItems,
+  howTo,
+  itemList,
   includeFaq,
 }: JsonLdProps) {
   const isHome = canonicalUrl === BASE_URL || canonicalUrl === `${BASE_URL}/`;
@@ -119,6 +144,14 @@ export default function JsonLd({
         publisher: {
           "@id": `${BASE_URL}/#organization`,
         },
+        potentialAction: {
+          "@type": "SearchAction",
+          target: {
+            "@type": "EntryPoint",
+            urlTemplate: `${BASE_URL}/models?q={search_term_string}`,
+          },
+          "query-input": "required name=search_term_string",
+        },
       }
     : null;
 
@@ -147,6 +180,10 @@ export default function JsonLd({
       height: 768,
     },
     image: OG_IMAGE_URL,
+    speakable: {
+      "@type": "SpeakableSpecification",
+      cssSelector: ["h1", "[data-speakable='true']"],
+    },
   };
 
   // 4. LocalBusiness / MotorcycleDealer Schema
@@ -166,6 +203,11 @@ export default function JsonLd({
           addressLocality: "시흥시",
           addressRegion: "경기도",
           addressCountry: "KR",
+        },
+        geo: {
+          "@type": "GeoCoordinates",
+          latitude: 37.4419,
+          longitude: 126.8012,
         },
         priceRange: "₩₩",
         areaServed: regionName
@@ -374,6 +416,41 @@ export default function JsonLd({
       }
     : null;
 
+  // 9. HowTo Schema (AEO 단계별 절차 답변 스니펫용)
+  const howToSchema =
+    howTo && howTo.steps.length > 0
+      ? {
+          "@context": "https://schema.org",
+          "@type": "HowTo",
+          name: howTo.name,
+          description: howTo.description,
+          inLanguage: "ko-KR",
+          step: howTo.steps.map((s, idx) => ({
+            "@type": "HowToStep",
+            position: idx + 1,
+            name: s.name,
+            text: s.text,
+          })),
+        }
+      : null;
+
+  // 10. ItemList Schema (시세표·허브 목록 구조화용)
+  const itemListSchema =
+    itemList && itemList.items.length > 0
+      ? {
+          "@context": "https://schema.org",
+          "@type": "ItemList",
+          name: itemList.name,
+          numberOfItems: itemList.items.length,
+          itemListElement: itemList.items.map((entry, idx) => ({
+            "@type": "ListItem",
+            position: idx + 1,
+            name: entry.name,
+            url: entry.url,
+          })),
+        }
+      : null;
+
   return (
     <>
       <script
@@ -418,6 +495,18 @@ export default function JsonLd({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(blogPostingSchema) }}
+        />
+      )}
+      {howToSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }}
+        />
+      )}
+      {itemListSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }}
         />
       )}
     </>

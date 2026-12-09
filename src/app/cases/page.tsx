@@ -19,7 +19,14 @@ export default function CasesPage() {
 
   return (
     <div className="py-10 sm:py-16">
-      <JsonLd type="main" canonicalUrl="https://www.xn--299alk823a88b8ztw1bpdu7bh3ec67a.kr/cases" />
+      <JsonLd
+        type="main"
+        canonicalUrl="https://www.xn--299alk823a88b8ztw1bpdu7bh3ec67a.kr/cases"
+        breadcrumbItems={[
+          { name: "홈", item: "https://www.xn--299alk823a88b8ztw1bpdu7bh3ec67a.kr" },
+          { name: "출장 매입 실거래 내역", item: "https://www.xn--299alk823a88b8ztw1bpdu7bh3ec67a.kr/cases" },
+        ]}
+      />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
         <div className="text-center max-w-3xl mx-auto space-y-4">
@@ -36,7 +43,12 @@ export default function CasesPage() {
         </div>
 
         {/* 사례 리스트 그리드 */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <section className="space-y-4">
+          <h2 className="text-lg sm:text-xl font-extrabold text-white flex items-center gap-2">
+            <span className="w-1.5 h-5 rounded-full bg-brand-cyan inline-block" />
+            최근 전국 출장 매입 및 선입금 완료 사례
+          </h2>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {cases.map((c) => (
             <div
               key={c.slug}
@@ -84,7 +96,8 @@ export default function CasesPage() {
               </div>
             </div>
           ))}
-        </div>
+          </div>
+        </section>
 
         <div className="p-4 rounded-xl bg-surface/50 border border-border text-center text-xs text-gray-500">
           ※ 고객님의 소중한 개인정보 보호를 위해 상세 주소 및 개인 인적사항은 마스킹 처리된 실제 매입 거래 내역입니다.

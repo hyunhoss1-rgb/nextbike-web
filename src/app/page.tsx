@@ -57,7 +57,28 @@ export default function HomePage() {
 
   return (
     <>
-      <JsonLd type="main" />
+      <JsonLd
+        type="main"
+        howTo={{
+          name: "중고 오토바이 당일 출장 매입 및 상차 전 100% 선입금 절차",
+          description:
+            "사진 4장 간편 견적부터 전국 무료 리프트 출장, 상차 전 100% 계좌 선입금, 24시간 내 사용폐지·명의이전 무료 대행까지 3단계로 완료됩니다.",
+          steps: [
+            {
+              name: "사진 4장 전송 및 5분 내 확정 견적",
+              text: "전화(010-4895-2487), 카카오톡, 또는 30초 온라인 견적 폼으로 오토바이 좌·우 측면과 계기판 사진을 보내주시면 5분 이내에 현장 감가 없는 확정 매입가를 안내합니다.",
+            },
+            {
+              name: "전국 무료 출장 방문 및 실차 확인",
+              text: "수도권 30~40분대, 전국 당일 협의 시간에 맞춰 전용 유압 리프트 특장차가 무료로 방문해 시동 및 외관을 투명하게 확인합니다.",
+            },
+            {
+              name: "상차 전 100% 전액 선입금 및 서류 무료 대행",
+              text: "바이크를 화물차에 싣기 전 차주 본인 계좌로 합의 금액 100%를 먼저 송금하고 모바일 매입 계약 확인서를 교부하며, 24시간 내 사용폐지·명의이전을 무료로 완료합니다.",
+            },
+          ],
+        }}
+      />
 
       {/* ================= 1. 히어로 섹션 ================= */}
       <section className="relative overflow-hidden pt-6 pb-16 sm:pb-24 border-b border-border/60">
@@ -90,7 +111,7 @@ export default function HomePage() {
                 <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-[1.18] break-keep">
                   <span className="block text-2xl sm:text-4xl lg:text-5xl text-gray-200 font-extrabold mb-1">
                     오토바이매입 · 중고바이크매입
-                  </span>
+                  </span>{" "}
                   <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-cyan via-teal-300 to-blue-400">
                     상차 전 100% 당일 선입금 안전거래
                   </span>
@@ -98,7 +119,7 @@ export default function HomePage() {
               </div>
 
               <div>
-                <p className="text-sm sm:text-lg text-gray-300 max-w-xl mx-auto lg:mx-0 leading-relaxed">
+                <p data-speakable="true" className="text-sm sm:text-lg text-gray-300 max-w-xl mx-auto lg:mx-0 leading-relaxed">
                   중고오토바이 및 바이크 매입 시 전화로 높게 부르고 현장에서 깎아내리는 불투명한 거래는 그만. 고객님 계좌에 1원 한 장 빠짐없이 전액 입금된 것을 직접 확인하신 뒤에만 바이크를 싣습니다.
                 </p>
               </div>

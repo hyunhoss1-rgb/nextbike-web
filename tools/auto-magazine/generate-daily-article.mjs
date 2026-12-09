@@ -721,8 +721,8 @@ function buildModelArticle(model, publishDate, index) {
   const cleanName = model.name;
   return {
     slug,
-    title: `[시세·매입가이드] ${cleanName} (${model.displacement}) ${season} 오토바이매입 실거래 기준과 가산 포인트`,
-    subtitle: `${model.brand} 인기 내연기관 ${model.category} 실차 점검 항목 및 상차 전 100% 당일 선입금 안내`,
+    title: `${cleanName} 중고 매입 시세·감정 기준 (${season})`,
+    subtitle: `${model.brand} ${model.displacement} 내연기관 ${model.category} 실차 점검 항목 및 상차 전 100% 당일 선입금 안내`,
     excerpt: `${model.summary}. ${cleanName} 중고 오토바이 매입 평균 시세(${model.priceRange})와 엔진·외관 핵심 체크포인트, 튜닝 파츠 우대 기준을 정리합니다.`,
     category: index % 2 === 0 ? "기종 분석" : "중고 시세",
     publishDate,
@@ -779,8 +779,8 @@ function buildBrandArticle(brandTopic, publishDate) {
   const slug = `auto-brand-${brandTopic.slugPart}-${publishDate.replace(/-/g, "")}`;
   return {
     slug,
-    title: `[브랜드 총정리] ${brandTopic.brandName} 오토바이 매입 전 라인업 시세표 & ${season} 최고가 매각 전략`,
-    subtitle: `${brandTopic.modelsSummary}까지 국내 정식발매 내연기관 전 기종 직영 출장 매입`,
+    title: `${brandTopic.brandName} 오토바이 매입 전 라인업 시세 총정리`,
+    subtitle: `${brandTopic.modelsSummary}까지 국내 정식발매 내연기관 전 기종 직영 출장 매입 (${season})`,
     excerpt: `${brandTopic.brandName} 오토바이 매입 시 모델별 시세 차이와 정품 튜닝 파츠 우대 기준(${brandTopic.point})을 확인하고 상차 전 100% 당일 선입금으로 안전하게 정리하는 가이드를 소개합니다.`,
     category: "기종 분석",
     publishDate,
@@ -833,8 +833,8 @@ function buildRegionArticle(regionTopic, publishDate) {
   const slug = `auto-region-${regionTopic.slugPart}-${publishDate.replace(/-/g, "")}`;
   return {
     slug,
-    title: `[전국 출장 네트워크] ${regionTopic.regionLabel} ${season} 중고 오토바이매입 당일 무료 리프트 방문 안내`,
-    subtitle: `${regionTopic.summary} · 상차 전 100% 전액 송금 원칙`,
+    title: `${regionTopic.regionLabel} 오토바이 매입 당일 무료 출장 안내`,
+    subtitle: `${regionTopic.summary} · ${season} 상차 전 100% 전액 송금 원칙`,
     excerpt: `${regionTopic.regionLabel} 지역에서 스쿠터·배달용 PCX/NMAX부터 대형 바이크까지 출장비 0원, 부당 감가 0%로 당일 현금화하는 직영 출장 매입 프로세스를 안내합니다.`,
     category: "매입 꿀팁",
     publishDate,

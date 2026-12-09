@@ -112,14 +112,20 @@ export default function RootLayout({
   return (
     <html lang="ko">
       <head>
-        {/* 네이버 서치어드바이저 및 검색엔진 RSS 자동 탐색용 피드 링크 */}
+        {/* 네이버 서치어드바이저 및 검색엔진 RSS / AI 안내용 LLMs.txt 링크 */}
         <link
           rel="alternate"
           type="application/rss+xml"
           title="전국중고오토바이매입 · 넥스트바이크 매거진 RSS"
           href="https://www.xn--299alk823a88b8ztw1bpdu7bh3ec67a.kr/rss.xml"
         />
-        {/* 네이버·구글(일반검색·AI개요)·다음 검색엔진 봇은 모든 메인·세부페이지 100% 정상 색인 및 썸네일 이미지 허용 */}
+        <link
+          rel="alternate"
+          type="text/plain"
+          title="LLMs.txt — 넥스트바이크 공식 서비스 안내"
+          href="https://www.xn--299alk823a88b8ztw1bpdu7bh3ec67a.kr/llms.txt"
+        />
+        {/* 네이버·구글(일반검색·AI개요)·다음·빙 및 실시간 AI 검색 인용 봇은 100% 정상 색인·인용 허용 */}
         <meta name="Yeti" content="index, follow, max-image-preview:large" />
         <meta
           name="Googlebot"
@@ -131,17 +137,29 @@ export default function RootLayout({
         />
         <meta name="Daumoa" content="index, follow, max-image-preview:large" />
         <meta name="bingbot" content="index, follow, max-image-preview:large" />
-        {/* 타사 AI 학습·스크래핑 봇은 메인 및 전 세부페이지 수집 원천 금지 */}
         <meta
-          name="GPTBot"
-          content="noindex, nofollow, noarchive, nosnippet, noai, noimageai"
+          name="OAI-SearchBot"
+          content="index, follow, max-image-preview:large, max-snippet:-1"
         />
         <meta
           name="ChatGPT-User"
-          content="noindex, nofollow, noarchive, nosnippet, noai, noimageai"
+          content="index, follow, max-image-preview:large, max-snippet:-1"
         />
         <meta
-          name="OAI-SearchBot"
+          name="PerplexityBot"
+          content="index, follow, max-image-preview:large, max-snippet:-1"
+        />
+        <meta
+          name="Perplexity-User"
+          content="index, follow, max-image-preview:large, max-snippet:-1"
+        />
+        <meta
+          name="Claude-SearchBot"
+          content="index, follow, max-image-preview:large, max-snippet:-1"
+        />
+        {/* 대규모 AI 학습 크롤러는 수집 금지 유지 */}
+        <meta
+          name="GPTBot"
           content="noindex, nofollow, noarchive, nosnippet, noai, noimageai"
         />
         <meta
@@ -150,18 +168,6 @@ export default function RootLayout({
         />
         <meta
           name="Claude-Web"
-          content="noindex, nofollow, noarchive, nosnippet, noai, noimageai"
-        />
-        <meta
-          name="Claude-SearchBot"
-          content="noindex, nofollow, noarchive, nosnippet, noai, noimageai"
-        />
-        <meta
-          name="PerplexityBot"
-          content="noindex, nofollow, noarchive, nosnippet, noai, noimageai"
-        />
-        <meta
-          name="Perplexity-User"
           content="noindex, nofollow, noarchive, nosnippet, noai, noimageai"
         />
         <meta

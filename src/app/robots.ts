@@ -1,18 +1,13 @@
 import { MetadataRoute } from "next";
 
 export default function robots(): MetadataRoute.Robots {
-  // AI 스크래퍼, 실시간 LLM 브라우징 봇, 학습용 크롤러 및 경쟁사 분석 스파이 봇 전면 차단 목록
-  const aiAndScraperBots = [
+  // 대규모 무단 학습용 AI 크롤러 및 경쟁사 분석 스파이 봇 차단 목록
+  // (실시간 AI 검색·브리핑 인용 봇인 OAI-SearchBot, ChatGPT-User, PerplexityBot, Claude-SearchBot 등은 별도 허용)
+  const blockedTrainingAndSpyBots = [
     "GPTBot",
-    "ChatGPT-User",
-    "OAI-SearchBot",
     "ClaudeBot",
     "Claude-Web",
-    "Claude-SearchBot",
-    "Claude-User",
     "anthropic-ai",
-    "PerplexityBot",
-    "Perplexity-User",
     "Applebot-Extended",
     "Bytespider",
     "CCBot",
@@ -24,12 +19,10 @@ export default function robots(): MetadataRoute.Robots {
     "cohere-training-data-crawler",
     "Amazonbot",
     "Scrapy",
-    "YouBot",
     "Omgilibot",
     "Omgili",
     "AI2Bot",
     "Ai2Bot-Dolma",
-    "DuckAssistBot",
     "Timpibot",
     "Webzio-Extended",
     "ImagesiftBot",
@@ -47,7 +40,18 @@ export default function robots(): MetadataRoute.Robots {
     "DataForSeoBot",
   ];
 
-  // 메인페이지뿐만 아니라 모든 세부페이지 경로까지 명시적 완전 차단
+  // AI 검색 및 브리핑 인용 공식 봇 (GEO 유입·추천 노출용 선택 허용)
+  const allowedAiSearchBots = [
+    "OAI-SearchBot",
+    "ChatGPT-User",
+    "PerplexityBot",
+    "Perplexity-User",
+    "Claude-SearchBot",
+    "Claude-User",
+    "DuckAssistBot",
+    "YouBot",
+  ];
+
   const blockedSubPaths = [
     "/",
     "/*",
@@ -67,6 +71,7 @@ export default function robots(): MetadataRoute.Robots {
     "/terms",
     "/sitemap.xml",
     "/rss.xml",
+    "/llms.txt",
     "/api/",
   ];
 
@@ -79,12 +84,13 @@ export default function robots(): MetadataRoute.Robots {
     "/cases",
     "/reviews",
     "/rss.xml",
+    "/llms.txt",
   ];
 
   return {
     rules: [
       {
-        userAgent: "Yeti", // 네이버 검색 로봇 메인·세부페이지 100% 정상 허용
+        userAgent: "Yeti", // 네이버 검색 및 AI 브리핑 로봇 100% 정상 허용
         allow: allowedSearchPaths,
         disallow: ["/api/"],
       },
@@ -94,7 +100,7 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/api/"],
       },
       {
-        userAgent: "Googlebot", // 구글 검색 로봇 메인·세부페이지 100% 정상 허용
+        userAgent: "Googlebot", // 구글 검색 로봇 100% 정상 허용
         allow: allowedSearchPaths,
         disallow: ["/api/"],
       },
@@ -119,12 +125,23 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/api/"],
       },
       {
-        userAgent: "bingbot", // Bing 검색 로봇 정상 허용
+        userAgent: "bingbot", // Bing/Copilot 검색 로봇 정상 허용
         allow: allowedSearchPaths,
         disallow: ["/api/"],
       },
-      // AI 크롤러 및 데이터 수집 봇: 메인페이지 및 전 세부페이지 진입 원천 차단
-      ...aiAndScraperBots.map((bot) => ({
+      {
+        userAgent: "Applebot", // Apple/Siri 검색 로봇 정상 허용
+        allow: allowedSearchPaths,
+        disallow: ["/api/"],
+      },
+      // AI 검색·브리핑 인용 봇 허용 (GEO 인용 노출)
+      ...allowedAiSearchBots.map((bot) => ({
+        userAgent: bot,
+        allow: allowedSearchPaths,
+        disallow: ["/api/"],
+      })),
+      // 대규모 학습 크롤러 및 경쟁사 분석 스파이 봇 차단
+      ...blockedTrainingAndSpyBots.map((bot) => ({
         userAgent: bot,
         disallow: blockedSubPaths,
       })),

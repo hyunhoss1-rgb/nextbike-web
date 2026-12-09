@@ -247,3 +247,43 @@ test('a previously unavailable detail becomes available at its publication bound
   assert.equal(metadata.alternates.canonical, articleUrl(scheduled.slug));
   assert.ok(await detail.default(props));
 });
+
+test('all scheduled and published magazine articles have unique slugs, unique titles, and unique auto topics', () => {
+  const app = appAt('2026-12-09T00:00:00Z');
+  const data = app.load('src/data/magazine.ts');
+  const all = data.getAllArticles();
+  const seenSlugs = new Set();
+  const seenTitles = new Set();
+  const seenAutoBaseKeys = new Set();
+
+  for (const article of all) {
+    assert.ok(!seenSlugs.has(article.slug), `Duplicate slug detected: ${article.slug}`);
+    seenSlugs.add(article.slug);
+
+    const normTitle = article.title.replace(/\s+/g, ' ').trim().toLowerCase();
+    assert.ok(!seenTitles.has(normTitle), `Duplicate title detected: ${article.title}`);
+    seenTitles.add(normTitle);
+
+    const mBrand = article.slug.match(/^auto-brand-(.+?)-\d{6,8}(?:-\d+)?$/);
+    const mRegion = article.slug.match(/^auto-region-(.+?)-\d{6,8}(?:-\d+)?$/);
+    const mPolicy = article.slug.match(/^auto-guide-(.+?)-\d{6,8}(?:-\d+)?$/);
+    const mModel = article.slug.match(/^auto-(.+?)-buying-guide-\d{4,8}(?:-\d+)?$/);
+    const baseKey = mBrand ? `brand:${mBrand[1]}`
+      : mRegion ? `region:${mRegion[1]}`
+      : mPolicy ? `policy:${mPolicy[1]}`
+      : mModel ? `model:${mModel[1]}`
+      : null;
+
+    if (baseKey) {
+      assert.ok(!seenAutoBaseKeys.has(baseKey), `Duplicate auto-magazine topic detected: ${baseKey} (${article.slug})`);
+      seenAutoBaseKeys.add(baseKey);
+    }
+  }
+
+  const dryRun = spawnSync(
+    process.execPath,
+    [path.join(root, 'tools/auto-magazine/generate-daily-article.mjs'), '--dry-run', '--ensure-days', '30'],
+    { encoding: 'utf8', timeout: 15_000 }
+  );
+  assert.equal(dryRun.status, 0, dryRun.stderr);
+});

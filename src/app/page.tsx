@@ -444,14 +444,23 @@ export default function HomePage() {
                   넥스트바이크를 선택하신 <span className="text-brand-cyan">라이더의 실제 후기</span>
                 </h2>
               </div>
-              <div className="flex items-center gap-1 text-sm font-bold text-brand-yellow">
-                <div className="flex items-center">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="w-4 h-4 fill-brand-yellow text-brand-yellow" />
-                  ))}
+              <div className="flex flex-wrap items-center justify-center sm:justify-end gap-3 text-sm font-bold text-brand-yellow">
+                <div className="flex items-center gap-1">
+                  <div className="flex items-center">
+                    {[...Array(5)].map((_, i) => (
+                      <Star key={i} className="w-4 h-4 fill-brand-yellow text-brand-yellow" />
+                    ))}
+                  </div>
+                  <span className="ml-1 text-white font-extrabold">5.0</span>
+                  <span className="text-xs text-gray-400 font-normal">/ 5.0 (누적 매입 2,800+건)</span>
                 </div>
-                <span className="ml-1 text-white font-extrabold">5.0</span>
-                <span className="text-xs text-gray-400 font-normal">/ 5.0 (누적 매입 2,800+건)</span>
+                <Link
+                  href="/reviews"
+                  className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-card hover:bg-brand-cyan hover:text-black border border-border text-xs font-bold text-gray-200 transition-colors"
+                >
+                  <span>후기 전체 {CUSTOMER_REVIEWS.length}건</span>
+                  <ChevronRight className="w-3.5 h-3.5" />
+                </Link>
               </div>
             </div>
           </ScrollReveal>

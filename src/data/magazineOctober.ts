@@ -1295,7 +1295,7 @@ export const MAGAZINE_ARTICLES_OCTOBER: MagazineArticle[] = [
     "quickInfo": {
       "difficulty": "★☆☆☆☆ 초급 (자가 점검 가능)",
       "timeRequired": "기종별 약 5~15분",
-      "batteryModel": "기종별 YTZ8V / YTX7A-BS / YTZ7S / YTX12-BS 등",
+      "batteryModel": "기종별 YTZ8V / YTZ7V / YTX7A-BS / YTZ7S / YTX12-BS 등",
       "locationSummary": "시트 트렁크 전면벽, 플로어 발판 매트 하단, 전면 카울 안쪽 등 기종별 3대 유형 분포",
       "keyTools": [
         "PH2 십자(+) 드라이버",
@@ -1348,10 +1348,10 @@ export const MAGAZINE_ARTICLES_OCTOBER: MagazineArticle[] = [
         [
           "야마하 NMAX 125 (구형/신형)",
           "시트 트렁크 내부 배터리 전용 박스",
-          "YTX7A-BS (신형: GTZ7S)",
-          "12V 6.0Ah / 105A",
+          "YTZ7V (일본 2021·2025년형 순정 기준; 국내 연식별 확인)",
+          "12V 6.0Ah / 105A (YTZ7V)",
           "★☆☆☆☆ 초급 (볼트 2개)",
-          "신형 스마트키 모델은 대기전력 소모가 커 2주 이상 방치 시 방전 주의"
+          "야마하 일본 공식 제원·GS유아사 규격 기준. 국내 차량은 연식·형식·장착품 라벨을 확인하고, YTX7A-BS·GTZ7S 등 다른 품번은 호환을 단정하지 마세요. 신형 스마트키 모델은 대기전력 소모로 장기 방치 시 방전 주의"
         ],
         [
           "혼다 포르자 350 (NSS350)",

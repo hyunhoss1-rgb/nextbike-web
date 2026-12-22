@@ -72,7 +72,7 @@ test('model server boundary preserves card fields and search semantics with comp
   const props = ModelLinkGrid({ currentSlug: 'pcx125' }).props;
   assert.equal(props.currentSlug, 'pcx125');
   assert.deepEqual(slugs(props.models), slugs(modelData.BIKE_MODELS));
-  const queries = new Set(['', ' 피씨엑스 ', '엔맥스', '엑스맥스', '알삼', '340만', '국민', 'BMW 1250', '없는모델']);
+  const queries = new Set(['', ' 피씨엑스 ', '엔맥스', '엑스맥스', '알삼', '290만', '국민', 'BMW 1250', '없는모델']);
   for (const model of modelData.BIKE_MODELS) {
     for (const field of ['slug', 'name', 'brand', 'category', 'displacement', 'summary', 'priceRange']) {
       queries.add(model[field]);
@@ -95,6 +95,6 @@ test('model aliases, price and summary searches remain available', () => {
   assert.ok(results('피씨엑스').includes('pcx125'));
   assert.ok(results('엔맥스').some(slug => slug.includes('nmax')));
   assert.ok(results('국민').includes('pcx125'));
-  assert.ok(results('340만').includes('pcx125'));
+  assert.ok(results('290만').includes('pcx125'));
   assert.deepEqual(results('없는모델'), []);
 });

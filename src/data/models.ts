@@ -18,7 +18,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 PCX125",
     "category": "도심형 스쿠터",
     "displacement": "125cc",
-    "priceRange": "160만 ~ 340만 원",
+    "priceRange": "130만 ~ 290만 원",
     "summary": "대한민국 판매량 1위의 국민 스쿠터, 전국 최고가 보장 및 당일 즉시 매입",
     "description": "혼다 eSP+ 엔진의 검증된 내구성과 압도적인 연비로 중고 시장에서 회전율이 가장 빠른 대표 기종입니다. 연식(구형부터 더 뉴 PCX까지), 적산거리 무관하게 상태에 따른 최고 감정가를 산출하며, 탑박스 및 배달 세팅 차량도 우대 가산합니다.",
     "checkPoints": [
@@ -39,7 +39,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 비전 110",
     "category": "컴팩트 스쿠터",
     "displacement": "109cc",
-    "priceRange": "130만 ~ 210만 원",
+    "priceRange": "105만 ~ 180만 원",
     "summary": "가벼운 차체와 스마트키 탑재, 최고의 도심 통근 가성비 스쿠터",
     "description": "스마트키 시스템과 14인치 휠이 주는 안정적인 주행감으로 통근 라이더들에게 절대적인 인기를 얻고 있습니다. 신차급 무꿍 차량부터 주행거리가 많은 차량까지 당일 현금 매입합니다.",
     "checkPoints": [
@@ -59,7 +59,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 슈퍼커브 110",
     "category": "언더본 클래식",
     "displacement": "109cc",
-    "priceRange": "120만 ~ 215만 원",
+    "priceRange": "95만 ~ 185만 원",
     "summary": "불멸의 내구성과 감성 튜닝의 대명사, 전 연식 상시 최고가 매입",
     "description": "출퇴근, 레트로 투어까지 모든 라이프스타일을 소화하는 슈퍼커브입니다. 캐스트 휠 모델 및 스포크 휠 구형까지, 베이지/노랑/파랑 등 인기 색상 및 롱시트/이너바구니/크롬 튜닝 차량을 특별 우대 매입합니다.",
     "checkPoints": [
@@ -79,7 +79,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 슈퍼커브 C125",
     "category": "프리미엄 언더본",
     "displacement": "125cc",
-    "priceRange": "290만 ~ 410만 원",
+    "priceRange": "230만 ~ 350만 원",
     "summary": "스마트키와 프론트 디스크 ABS 탑재, 하이엔드 럭셔리 커브",
     "description": "알루미늄 캐스트 휠과 고급 도장, 스마트키 시스템이 적용된 럭셔리 슈퍼커브 C125입니다. 소장용으로 관리된 민트급 차량이 많아 외관 스크래치 여부를 정밀 확인 후 즉시 고가 매입합니다.",
     "checkPoints": [
@@ -99,7 +99,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 CT125 헌터커브",
     "category": "트레일 어드벤처",
     "displacement": "125cc",
-    "priceRange": "310만 ~ 440만 원",
+    "priceRange": "250만 ~ 375만 원",
     "summary": "캠핑과 모토캠핑 열풍의 주역, 하이마운트 흡기와 오프로드 감성",
     "description": "강화 프레임과 긴 스트로크 서스펜션, 하이마운트 스노클 흡기로 모토캠핑 라이더들에게 압도적 지지를 받는 모델입니다. 캠핑 랙 튜닝 및 외관 관리 상태를 평가하여 당일 최고가 매입을 보장합니다.",
     "checkPoints": [
@@ -119,7 +119,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 닥스 125 (Dax 125)",
     "category": "레트로 미니 바이크",
     "displacement": "124cc",
-    "priceRange": "320만 ~ 430만 원",
+    "priceRange": "255만 ~ 365만 원",
     "summary": "T자형 백본 프레임과 2인 승차 레트로 미니모토의 부활",
     "description": "닥스훈트를 닮은 귀여운 디자인과 4단 자동 원심 클러치 엔진으로 입문자와 소장가들에게 인기 있는 기종입니다. 외관 컨디션과 정비 상태를 현장에서 확인 후 최고가 즉시 정산합니다.",
     "checkPoints": [
@@ -139,7 +139,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 몽키 125 (Monkey 125)",
     "category": "레트로 미니 바이크",
     "displacement": "124cc",
-    "priceRange": "330만 ~ 450만 원",
+    "priceRange": "265만 ~ 385만 원",
     "summary": "5단 수동 미션과 도립식 포크, 마니아들의 감성 펀바이크",
     "description": "두툼한 타이어와 크롬 파츠, 5단 수동 미션으로 타는 재미와 보는 재미를 모두 잡은 몽키125입니다. 튜닝 파츠가 많은 기종인 만큼 부품 가치를 정직하게 감정하여 매입합니다.",
     "checkPoints": [
@@ -159,7 +159,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 MSX 그롬 (MSX125 Grom)",
     "category": "엔트리 미니 모토",
     "displacement": "124cc",
-    "priceRange": "210만 ~ 340만 원",
+    "priceRange": "170만 ~ 290만 원",
     "summary": "수동 클러치 입문 1위, 가볍고 다루기 쉬운 최고의 도심 플레이 바이크",
     "description": "콤팩트한 차체와 탈부착 카울 디자인으로 초보 라이더부터 서킷 연습용까지 폭넓게 활용되는 그롬입니다. 제꿍/슬립 여부를 꼼꼼히 확인하고 감가 없이 당일 매입합니다.",
     "checkPoints": [
@@ -179,7 +179,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 포르자 350 (Forza 350)",
     "category": "쿼터급 프리미엄 스쿠터",
     "displacement": "330cc",
-    "priceRange": "380만 ~ 620만 원",
+    "priceRange": "305만 ~ 525만 원",
     "summary": "전동 윈드스크린과 압도적 편의성, 쿼터급 맥시스쿠터 절대 강자",
     "description": "고속 주행 안정성과 도심 통근의 안락함을 모두 갖춘 포르자350은 중고 시장에서 감가방어가 매우 뛰어난 기종입니다. 전동 스크린 모터 상태와 스마트키 시스템, 구동계 컨디션을 정밀 확인하여 전국 최상급 시세로 당일 매입합니다.",
     "checkPoints": [
@@ -199,7 +199,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 ADV 350",
     "category": "어드벤처 스쿠터",
     "displacement": "330cc",
-    "priceRange": "460만 ~ 660만 원",
+    "priceRange": "370만 ~ 560만 원",
     "summary": "쇼와 도립식 서스펜션과 블록 패턴 타이어, 거친 노면도 거침없는 멀티 스쿠터",
     "description": "포르자350의 신뢰할 수 있는 파워트레인에 롱스트로크 서스펜션과 어드벤처 스타일링을 더한 기종입니다. 출퇴근과 주말 교외 투어를 모두 만족하여 높은 중고 시세를 유지합니다.",
     "checkPoints": [
@@ -219,7 +219,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 X-ADV 750",
     "category": "어드벤처 맥시 스쿠터",
     "displacement": "745cc",
-    "priceRange": "850만 ~ 1,420만 원",
+    "priceRange": "680만 ~ 1,210만 원",
     "summary": "745cc 2기통 엔진과 6단 DCT 변속기 탑재, 온오프로드 끝판왕 스쿠터",
     "description": "스쿠터의 편리함과 매뉴얼 바이크의 파워를 결합한 듀얼 클러치(DCT) 기종입니다. 전자식 스로틀 모드와 체인 드라이브 컨디션을 확인하여 당일 현금 최고가로 매입합니다.",
     "checkPoints": [
@@ -239,7 +239,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 레블 500 (Rebel 500)",
     "category": "바버 크루저",
     "displacement": "471cc",
-    "priceRange": "450만 ~ 680만 원",
+    "priceRange": "360만 ~ 580만 원",
     "summary": "낮은 시트고와 부담 없는 2기통 사운드, 2030 입문 크루저 1위",
     "description": "누구나 다루기 쉬운 690mm의 낮은 시트고와 혼다 471cc 2기통 엔진의 부드러운 필링으로 중고 회전율이 극히 높은 인기 크루저입니다. 포크 부츠, 헤드라이트 카울, 머플러 튜닝 여부를 반영하여 최적가로 매입합니다.",
     "checkPoints": [
@@ -259,7 +259,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 레블 1100 DCT",
     "category": "대형 크루저",
     "displacement": "1,084cc",
-    "priceRange": "950만 ~ 1,400만 원",
+    "priceRange": "760만 ~ 1,190만 원",
     "summary": "아프리카트윈 1,100cc 엔진과 DCT 자동변속기, 도심과 장거리 올라운더",
     "description": "클러치 조작 없이 편안하게 즐기는 리터급 크루저로 크루즈 컨트롤과 주행 모드가 완비되어 있습니다. 전자제어 장비와 DCT 미션 상태를 정밀 체크하여 현장 즉시 송금합니다.",
     "checkPoints": [
@@ -279,7 +279,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 CB300R",
     "category": "네오 스포츠 카페",
     "displacement": "286cc",
-    "priceRange": "330만 ~ 470만 원",
+    "priceRange": "265만 ~ 400만 원",
     "summary": "145kg 초경량 차체와 IMU 관성센서 ABS, 경쾌한 쿼터급 네이키드",
     "description": "클래식과 모던이 공존하는 네오 스포츠 카페 디자인과 가벼운 차체로 출퇴근과 와인딩에 이상적인 모델입니다. 엔진 상태와 소모품 잔여량을 고려해 감가 없이 정직하게 매입합니다.",
     "checkPoints": [
@@ -299,7 +299,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 CBR500R",
     "category": "미들 엔트리 스포츠",
     "displacement": "471cc",
-    "priceRange": "460만 ~ 720만 원",
+    "priceRange": "370만 ~ 610만 원",
     "summary": "합리적인 연비와 편안한 F차 포지션, 2기통 올라운드 스포츠",
     "description": "R차의 날렵한 디자인과 편안한 시트 포지션을 겸비하여 장거리 투어와 출퇴근 모두에 인기 높은 모델입니다. 더블 디스크 브레이크와 쇼와 SFF-BP 포크 상태를 점검하여 매입합니다.",
     "checkPoints": [
@@ -319,7 +319,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 CBR650R (4기통)",
     "category": "미들급 4기통 스포츠",
     "displacement": "649cc",
-    "priceRange": "680만 ~ 1,080만 원",
+    "priceRange": "545만 ~ 920만 원",
     "summary": "동급 유일 4기통의 아름다운 배기음, 중고 감가방어 최강의 미들급 스포츠",
     "description": "혼다 4기통 특유의 고주파 사운드와 편안한 라이딩 포지션으로 중고 매물이 나오자마자 판매되는 베스트셀링 기종입니다. 퀵시프터 옵션, 아크라포빅 구변 여부를 반영하여 최상급 시세로 매입합니다.",
     "checkPoints": [
@@ -339,7 +339,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 CB650R (4기통)",
     "category": "미들급 4기통 네이키드",
     "displacement": "649cc",
-    "priceRange": "670만 ~ 1,060만 원",
+    "priceRange": "535만 ~ 900만 원",
     "summary": "부드러운 4기통 출력과 세련된 원형 헤드라이트, 네오 스포츠 카페 대표작",
     "description": "원형 LED 헤드라이트와 4개의 우아한 배기 매니폴드 라인이 돋보이는 4기통 네이키드입니다. E-클러치 최신 모델부터 구형까지 전 연식 최고가로 매입합니다.",
     "checkPoints": [
@@ -359,7 +359,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 CBR1000RR-R 파이어블레이드",
     "category": "리터급 슈퍼스포츠",
     "displacement": "999cc",
-    "priceRange": "1,850만 ~ 3,100만 원",
+    "priceRange": "1,480만 ~ 2,640만 원",
     "summary": "MotoGP 기술이 집약된 217마력 하이퍼 머신, SP 전자서스펜션 최고가 보장",
     "description": "윙렛 에어로다이내믹스와 티타늄 커넥팅 로드 엔진을 탑재한 극한의 레이싱 머신입니다. 서킷 및 공도 주행 이력을 전문적으로 진단하여 감가 없이 정직하게 당일 송금합니다.",
     "checkPoints": [
@@ -379,7 +379,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 아프리카 트윈 CRF1100L",
     "category": "대형 어드벤처 투어러",
     "displacement": "1,084cc",
-    "priceRange": "1,200만 ~ 2,150만 원",
+    "priceRange": "960만 ~ 1,830만 원",
     "summary": "다카르 랠리의 전설, 21인치 프론트 휠과 DCT 자동변속기의 편안함",
     "description": "사막과 산악지형을 주파하는 본격 어드벤처 바이크로 쇼와 전자식 서스펜션과 애플 카플레이가 지원되는 명차입니다. 3박스 장착 및 엔진가드 차량을 우대 매입합니다.",
     "checkPoints": [
@@ -399,7 +399,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 골드윙 1800 (Tour DCT)",
     "category": "플래그십 그랜드 투어러",
     "displacement": "1,833cc",
-    "priceRange": "2,100만 ~ 3,600만 원",
+    "priceRange": "1,680만 ~ 3,060만 원",
     "summary": "수평대향 6기통 엔진과 7단 DCT, 모터사이클의 황제 최고가 즉시 입금",
     "description": "에어백 시스템, 전자식 윈드실드, 후진 보조 및 7단 듀얼 클러치(DCT)를 탑재한 끝판왕 투어러입니다. 넥스트바이크의 풍부한 하이엔드 대형 바이크 매입 경험으로 그 자리에서 즉시 수천만 원 전액을 계좌 입금해 드립니다.",
     "checkPoints": [
@@ -419,7 +419,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "야마하 NMAX125",
     "category": "도심형 스쿠터",
     "displacement": "125cc",
-    "priceRange": "150만 ~ 330만 원",
+    "priceRange": "120만 ~ 280만 원",
     "summary": "VVA 가변 밸브 엔진과 2채널 ABS 장착, 인기 절정의 스포티 스쿠터",
     "description": "야마하 블루코어 엔진 특유의 경쾌한 초반 가속과 전후륜 2채널 ABS, TCS 안전장치로 높은 중고 인기를 누리는 바이크입니다. 스마트키 분실 여부, ABS 모듈 정상 작동 여부를 현장에서 5분 만에 점검 후 전액 즉시 송금합니다.",
     "checkPoints": [
@@ -439,7 +439,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "야마하 NMAX155",
     "category": "스프린트 스쿠터",
     "displacement": "155cc",
-    "priceRange": "210만 ~ 370만 원",
+    "priceRange": "170만 ~ 315만 원",
     "summary": "155cc 고출력 블루코어 엔진, 고속 주행 여유가 남다른 콤팩트 스쿠터",
     "description": "125cc의 콤팩트한 차체에 넉넉한 155cc 출력을 담아 간선도로 및 언덕길 주행 스트레스가 전혀 없는 기종입니다. 상태 좋은 개인 매물을 최고가로 매입합니다.",
     "checkPoints": [
@@ -459,7 +459,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "야마하 XMAX300",
     "category": "쿼터급 스포츠 스쿠터",
     "displacement": "292cc",
-    "priceRange": "350만 ~ 580만 원",
+    "priceRange": "280만 ~ 495만 원",
     "summary": "날카로운 디자인과 파워풀한 가속력, 스테디셀러 쿼터 빅스쿠터",
     "description": "국내 쿼터급 스쿠터 시장을 개척한 모델로, 스포티한 핸들링과 넓은 트렁크 공간을 자랑합니다. 엔진 오일 소모 여부 및 구동계 진동, 휠 밸런스를 확인하여 현장에서 즉시 감정 후 대금을 입금해 드립니다.",
     "checkPoints": [
@@ -479,7 +479,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "야마하 TMAX560 / 테크맥스",
     "category": "맥시스쿠터 하이엔드",
     "displacement": "562cc",
-    "priceRange": "850만 ~ 1,450만 원",
+    "priceRange": "680만 ~ 1,230만 원",
     "summary": "2기통 엔진의 폭발적인 출력과 크루즈 컨트롤, 맥시스쿠터의 황제",
     "description": "바이크 마니아들의 드림 스쿠터로 벨트 드라이브와 알루미늄 다이캐스팅 프레임이 주는 모터사이클급 코너링이 일품입니다. 테크맥스 전용 열선 및 전동 스크린, 전자식 크루즈 컨트롤 상태를 점검하여 초고가로 매입합니다.",
     "checkPoints": [
@@ -499,7 +499,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "야마하 YZF-R3",
     "category": "쿼터급 엔트리 스포츠",
     "displacement": "321cc",
-    "priceRange": "330만 ~ 530만 원",
+    "priceRange": "265만 ~ 450만 원",
     "summary": "경쾌한 트윈 엔진과 역동적인 R-DNA 디자인, 스테디셀러 스포츠 바이크",
     "description": "입문 라이더부터 와인딩 매니아까지 폭넓게 사랑받는 R3입니다. 도립식 프론트 포크와 가벼운 핸들링이 특징이며, 무사고 차량 및 정식 구변 머플러 장착 차량을 특별 우대 매입합니다.",
     "checkPoints": [
@@ -519,7 +519,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "야마하 MT-03",
     "category": "쿼터급 하이퍼 네이키드",
     "displacement": "321cc",
-    "priceRange": "310만 ~ 490만 원",
+    "priceRange": "250만 ~ 415만 원",
     "summary": "다크 사이드 오브 재팬의 공격적인 페이스, 도심 최강의 쿼터 네이키드",
     "description": "프로젝션 헤드라이트와 편안한 라이딩 포지션, 321cc 병렬 트윈 엔진의 민첩함으로 도심 주행에 최적화된 기종입니다. 꿍/슬립 없는 순정 차량을 최고가로 인수합니다.",
     "checkPoints": [
@@ -539,7 +539,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "야마하 YZF-R7",
     "category": "미들급 슈퍼스포츠",
     "displacement": "689cc",
-    "priceRange": "780만 ~ 1,150만 원",
+    "priceRange": "625만 ~ 980만 원",
     "summary": "CP2 크로스플레인 엔진의 강력한 토크와 풀 어저스터블 서스펜션",
     "description": "슬림한 차체와 공격적인 레이싱 포지션, 브렘보 래디얼 마스터 실린더를 장착하여 서킷과 공도 모두에서 찬사를 받는 모델입니다. 차체 프레임 상태를 정밀 확인 후 즉시 송금합니다.",
     "checkPoints": [
@@ -559,7 +559,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "야마하 MT-07",
     "category": "미들급 토크 마스터",
     "displacement": "689cc",
-    "priceRange": "580만 ~ 890만 원",
+    "priceRange": "465만 ~ 755만 원",
     "summary": "경쾌한 윌리 머신, 270도 크랭크 CP2 엔진의 압도적 펀치력",
     "description": "동급 최경량급 무게와 즉각적인 스로틀 응답성으로 전 세계에서 수십만 대가 팔린 베스트셀러입니다. 엔진 내구성이 뛰어나며 정기적인 오일 교환 차량을 우대합니다.",
     "checkPoints": [
@@ -579,7 +579,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "야마하 MT-09 / MT-09 SP",
     "category": "하이퍼 네이키드",
     "displacement": "890cc",
-    "priceRange": "820만 ~ 1,380만 원",
+    "priceRange": "655만 ~ 1,170만 원",
     "summary": "3기통 CP3 엔진의 폭발적인 사운드와 올린즈 프리미엄 서스펜션",
     "description": "890cc 3기통 엔진의 토크풀한 가속과 6축 IMU 전자제어 시스템이 결합된 하이엔드 스트리트 파이터입니다. SP 버전의 올린즈 쇽 및 크루즈 컨트롤을 정밀 점검 후 최고가 매입합니다.",
     "checkPoints": [
@@ -599,7 +599,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "야마하 XSR900",
     "category": "네오 레트로 스포츠",
     "displacement": "890cc",
-    "priceRange": "880만 ~ 1,350만 원",
+    "priceRange": "705만 ~ 1,150만 원",
     "summary": "80년대 레이서 헤리티지 바디와 119마력 3기통 엔진의 조화",
     "description": "델타박스 알루미늄 프레임과 카페레이서 스타일 시트, 최신 전자장비를 모두 품은 감성 바이크입니다. 외관 도장면 보존 상태를 높게 평가하여 감가 없이 정직하게 매입합니다.",
     "checkPoints": [
@@ -619,7 +619,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "야마하 YZF-R1 / R1M",
     "category": "리터급 슈퍼스포츠",
     "displacement": "998cc",
-    "priceRange": "1,450만 ~ 2,750만 원",
+    "priceRange": "1,160만 ~ 2,340만 원",
     "summary": "크로스플레인 CP4 엔진 특유의 MotoGP 사운드, 궁극의 슈퍼바이크",
     "description": "불규칙한 폭발 간격으로 독보적인 트랙션과 배기음을 선사하는 R-DNA의 정점입니다. R1M의 올린즈 전자제어 서스펜션과 카본 카울 상태를 100% 반영하여 최고가로 당일 매입합니다.",
     "checkPoints": [
@@ -639,7 +639,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "BMW C400GT",
     "category": "미들급 프리미엄 스쿠터",
     "displacement": "350cc",
-    "priceRange": "520만 ~ 780만 원",
+    "priceRange": "415만 ~ 665만 원",
     "summary": "BMW의 세련된 디자인과 커넥티비티 TFT, 럭셔리 도심 스쿠터",
     "description": "플렉스케이스 수납공간과 Keyless 스마트키, 화려한 전면 LED 패밀리룩이 돋보이는 모델입니다. 전자계통 작동 상태와 엔진 진동 상태를 꼼꼼히 확인한 후 고객님 문 앞까지 방문해 매입합니다.",
     "checkPoints": [
@@ -659,7 +659,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "BMW C400X",
     "category": "도심형 어반 스쿠터",
     "displacement": "350cc",
-    "priceRange": "480만 ~ 720만 원",
+    "priceRange": "385만 ~ 610만 원",
     "summary": "비대칭 헤드라이트와 다이내믹한 주행감, 어반 익스플로러 스쿠터",
     "description": "GS 시리즈를 연상시키는 전면 비대칭 LED 헤드라이트와 콤팩트한 차체로 도심 출퇴근에 경쾌함을 선사하는 스쿠터입니다. 외관 상태 및 소모품 잔여량을 고려해 최고가 매입합니다.",
     "checkPoints": [
@@ -679,7 +679,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "BMW G310R / G310GS",
     "category": "엔트리 쿼터급 로드스터",
     "displacement": "313cc",
-    "priceRange": "330만 ~ 510만 원",
+    "priceRange": "265만 ~ 435만 원",
     "summary": "역배치 단기통 엔진과 BMW 엠블럼의 자부심, 부담 없는 입문 바이크",
     "description": "후방 경사 실린더로 무게 중심을 낮추고 민첩한 핸들링을 구현한 입문용 BMW 바이크입니다. G310GS의 투어링 세팅 차량 및 G310R 로드스터를 당일 현금 매입합니다.",
     "checkPoints": [
@@ -699,7 +699,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "BMW F900R / F900XR",
     "category": "미들급 다이내믹 로드스터",
     "displacement": "895cc",
-    "priceRange": "820만 ~ 1,320만 원",
+    "priceRange": "655만 ~ 1,120만 원",
     "summary": "105마력 병렬 2기통 엔진과 다이내믹 ESA, 풍부한 전자제어 패키지",
     "description": "어댑티브 코너링 라이트와 다이내믹 트랙션 컨트롤(DTC), 쉬프트 어시스턴트 프로를 갖춘 고성능 미들급입니다. F900XR 투어러 모델까지 당일 최고가로 매입합니다.",
     "checkPoints": [
@@ -719,7 +719,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "BMW S1000RR 슈퍼바이크",
     "category": "리터급 슈퍼스포츠",
     "displacement": "999cc",
-    "priceRange": "1,550만 ~ 2,750만 원",
+    "priceRange": "1,240만 ~ 2,340만 원",
     "summary": "207마력 시프트캠 하이퍼 레플리카, M 패키지 및 카본 휠 최고가 보장",
     "description": "서킷과 공도를 지배하는 슈퍼스포츠의 제왕 S1000RR입니다. DDC 전자식 서스펜션, 윌리 컨트롤 등 최첨단 전자장비 상태와 엔진 컨디션을 전문적으로 확인하여 감가 없는 최고가로 당일 송금합니다.",
     "checkPoints": [
@@ -739,7 +739,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "BMW S1000XR 어드벤처 스포츠",
     "category": "하이퍼 어드벤처 스포츠",
     "displacement": "999cc",
-    "priceRange": "1,350만 ~ 2,350만 원",
+    "priceRange": "1,080만 ~ 2,000만 원",
     "summary": "S1000RR의 4기통 심장을 품은 대륙 횡단 초고속 스포츠 투어러",
     "description": "슈퍼바이크의 폭발적인 가속력과 어드벤처의 편안한 라이딩 포지션을 결합한 하이퍼 크로스오버입니다. 전자서스펜션과 크루즈 컨트롤 상태를 정밀 확인 후 즉시 매입합니다.",
     "checkPoints": [
@@ -759,7 +759,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "BMW R1250GS / Adventure",
     "category": "듀얼 퍼포즈 투어러",
     "displacement": "1,254cc",
-    "priceRange": "1,450만 ~ 2,450만 원",
+    "priceRange": "1,160만 ~ 2,080만 원",
     "summary": "시프트캠 박서 엔진의 우주명차, 최고가 하이엔드 어드벤처 매입",
     "description": "전 세계를 누비는 어드벤처 투어러의 정점으로, 전자식 ESA 서스펜션과 샤프트 드라이브의 신뢰성을 자랑합니다. 3박스 알루미늄 케이스 및 아크라포빅, 아크라티타늄 머플러 등 프리미엄 옵션 차량을 감정가 100% 반영하여 현장 즉시 송금합니다.",
     "checkPoints": [
@@ -779,7 +779,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "BMW R1250RT 투어러",
     "category": "프리미엄 럭셔리 투어러",
     "displacement": "1,254cc",
-    "priceRange": "1,650만 ~ 2,650만 원",
+    "priceRange": "1,320만 ~ 2,250만 원",
     "summary": "전동 스크린과 오디오 시스템, 장거리 최고급 대륙 횡단 투어러",
     "description": "시프트캠 박서 엔진의 강력한 토크와 전동 윈드실드, 정품 오디오 시스템, 열선 시트 및 그립을 갖춘 프리미엄 럭셔리 투어러입니다. 10.25인치 대형 TFT 계기판 및 전자식 다이내믹 ESA 작동 상태를 확인하여 당일 최고 대우로 매입합니다.",
     "checkPoints": [
@@ -799,7 +799,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "BMW R18 / R18 Bagger",
     "category": "헤리티지 빅 크루저",
     "displacement": "1,802cc",
-    "priceRange": "1,600만 ~ 2,700만 원",
+    "priceRange": "1,280만 ~ 2,300만 원",
     "summary": "1,802cc 역사상 최대 박서 엔진, 크롬 샤프트가 노출된 정통 크루저",
     "description": "웅장한 메가 박서 엔진의 고동감과 오픈 샤프트 드라이브의 아름다움을 자랑하는 헤리티지 바이크입니다. 퍼스트 에디션, 배거, 트랜스콘티넨탈 등 전 모델을 초고가 매입합니다.",
     "checkPoints": [
@@ -819,7 +819,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "할리데이비슨 아이언 883 (Iron 883)",
     "category": "스포스터 크루저",
     "displacement": "883cc",
-    "priceRange": "850만 ~ 1,350만 원",
+    "priceRange": "680만 ~ 1,150만 원",
     "summary": "다크 커스텀의 정수, 매트 블랙 컬러와 공랭 에볼루션 엔진의 감성",
     "description": "단종 이후 중고 시장에서 가치가 더욱 상승한 스테디셀러 스포스터입니다. 특유의 말발굽 배기음과 콤팩트한 포지션으로 인기가 높으며, 반스 머플러 및 시트 튜닝 차량을 우대합니다.",
     "checkPoints": [
@@ -839,7 +839,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "할리데이비슨 포티에잇 (Forty-Eight)",
     "category": "스포스터 바버 크루저",
     "displacement": "1,202cc",
-    "priceRange": "1,150만 ~ 1,850만 원",
+    "priceRange": "920만 ~ 1,570만 원",
     "summary": "피넛탱크와 굵은 프론트 타이어, 스포스터 최고 인기의 아이코닉 바버",
     "description": "1200cc 에볼루션 공랭 엔진 특유의 박동감 넘치는 배기음과 군더더기 없는 바버 실루엣으로 할리 중고 시장에서 거래 회전율 1위를 자랑합니다. 피넛탱크, 반스앤하인즈 숏샷 정식 구변 머플러, 흡배기 맵핑, 시시바 등 튜닝 내역을 정직하게 반영하여 전국 최고가로 당일 매입합니다.",
     "checkPoints": [
@@ -859,7 +859,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "할리데이비슨 스트리트밥 114",
     "category": "소프테일 바버",
     "displacement": "1,868cc",
-    "priceRange": "1,450만 ~ 2,150만 원",
+    "priceRange": "1,160만 ~ 1,830만 원",
     "summary": "미니 에이프 핸들바와 114 밀워키8 엔진의 파워풀한 가속력",
     "description": "밀워키에이트 114 큐빅인치 엔진을 얹어 경쾌한 가속과 와일드한 바버 스타일을 자랑하는 인기 모델입니다. 엔진 상태와 배기 튜닝을 점검 후 최고 견적으로 당일 정산합니다.",
     "checkPoints": [
@@ -879,7 +879,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "할리데이비슨 소프테일 / 팻보이 114",
     "category": "아메리칸 크루저",
     "displacement": "1,868cc",
-    "priceRange": "1,350만 ~ 2,380만 원",
+    "priceRange": "1,080만 ~ 2,020만 원",
     "summary": "터미네이터의 상징 솔리드 휠과 웅장한 크롬, 정통 아메리칸 머슬",
     "description": "팻보이(Fat Boy), 브레이크아웃(Breakout), 딜럭스 등 정통 소프테일 라인업입니다. 고가의 크롬 파츠 및 정식 구조변경 머플러, 엔진가드, 오디오 튜닝 내역을 정직하게 평가하여 최고 대우로 매입합니다.",
     "checkPoints": [
@@ -899,7 +899,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "할리데이비슨 브레이크아웃 117",
     "category": "드래그 스타일 크루저",
     "displacement": "1,923cc",
-    "priceRange": "1,950만 ~ 3,200만 원",
+    "priceRange": "1,560만 ~ 2,720만 원",
     "summary": "240mm 초광폭 리어 타이어와 압도적 롱앤로우 드래그 스타일",
     "description": "지면에 낮게 깔린 차체와 240mm 리어 타이어의 야성미로 시선을 사로잡는 최고 인기 머슬 크루저입니다. 117 큐빅인치 고출력 엔진과 커스텀 내역을 그대로 인정하여 초고가 매입합니다.",
     "checkPoints": [
@@ -919,7 +919,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "할리데이비슨 로우라이더 S (FXLRS)",
     "category": "클럽 스타일 퍼포먼스 크루저",
     "displacement": "1,923cc",
-    "priceRange": "1,850만 ~ 2,750만 원",
+    "priceRange": "1,480만 ~ 2,340만 원",
     "summary": "倒立식 포크와 117 엔진 탑재, 젊은 할리 라이더들의 원픽 퍼포먼스 머신",
     "description": "클럽 스타일 커스텀 열풍의 중심에 있는 로우라이더S입니다. 도립식 포크와 트윈 디스크 브레이크의 강력한 달리기 성능을 자랑하며, T바 및 페어링 튜닝 차량을 극진히 우대합니다.",
     "checkPoints": [
@@ -939,7 +939,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "할리데이비슨 로드글라이드 / 스트리트글라이드",
     "category": "그랜드 아메리칸 투어링",
     "displacement": "1,868cc ~ 1,923cc",
-    "priceRange": "2,200만 ~ 4,200만 원",
+    "priceRange": "1,760만 ~ 3,570만 원",
     "summary": "샤크노즈/배트윙 페어링과 붐박스 오디오, 대륙을 달리는 궁극의 배거",
     "description": "장거리 투어의 제왕 로드글라이드(Road Glide)와 스트리트글라이드(Street Glide) 스페셜/ST 라인업입니다. 고출력 오디오 튜닝과 투어팩 케이스를 정당하게 감정하여 당일 현금 수천만 원 전액을 송금합니다.",
     "checkPoints": [
@@ -959,7 +959,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "베스파 프리마베라 125",
     "category": "이탈리안 클래식 스쿠터",
     "displacement": "125cc",
-    "priceRange": "240만 ~ 380만 원",
+    "priceRange": "190만 ~ 325만 원",
     "summary": "원형 헤드라이트와 모노코크 스틸 바디, 변치 않는 로마의 휴일 감성",
     "description": "12인치 휠과 i-get 단기통 엔진으로 부드러운 주행감과 완벽한 클래식 실루엣을 제공합니다. 도장면 스크래치와 부식 유무를 확인하여 최고 시세로 당일 매입합니다.",
     "checkPoints": [
@@ -979,7 +979,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "베스파 스프린트 125",
     "category": "스포티 클래식 스쿠터",
     "displacement": "125cc",
-    "priceRange": "260만 ~ 410만 원",
+    "priceRange": "210만 ~ 350만 원",
     "summary": "각 헤드라이트의 샤프한 매력, 젊은 감각의 스포츠 클래식 스쿠터",
     "description": "사각형 헤드라이트와 붉은색 프론트 스프링으로 스포티함을 강조한 베스파의 대표 모델입니다. 젤리오니 파츠 튜닝 및 순정 파츠 보유 차량을 우대 매입합니다.",
     "checkPoints": [
@@ -999,7 +999,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "베스파 GTS 300 / 슈퍼테크",
     "category": "하이엔드 클래식 스쿠터",
     "displacement": "278cc",
-    "priceRange": "360만 ~ 590만 원",
+    "priceRange": "290만 ~ 500만 원",
     "summary": "스틸 모노코크 바디와 고출력 HPE 엔진, 감성 스쿠터의 대명사",
     "description": "이탈리아 감성의 정수를 보여주는 GTS300은 컬러풀한 색상과 특유의 메탈 바디로 중고 수요층이 두텁습니다. 슈퍼테크 TFT 모델부터 슈퍼스포츠까지 도장면 스크래치를 확인하여 당일 인수합니다.",
     "checkPoints": [
@@ -1019,7 +1019,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "가와사키 닌자 400 (Ninja 400)",
     "category": "쿼터급 슈퍼스포츠",
     "displacement": "399cc",
-    "priceRange": "420만 ~ 640만 원",
+    "priceRange": "335만 ~ 545만 원",
     "summary": "가벼운 차체와 고회전 2기통 엔진, 2030 입문 스포츠 바이크 1위",
     "description": "동급 최경량 차체와 날카로운 핸들링으로 서킷과 와인딩, 도심 주행을 모두 만족시키는 스포츠 바이크입니다. 슬립/꿍 여부, 카울 상태, 아크라포빅 머플러 튜닝 상태를 정밀 체크하여 최고가로 매입합니다.",
     "checkPoints": [
@@ -1039,7 +1039,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "가와사키 닌자 ZX-6R (636cc)",
     "category": "미들급 슈퍼스포츠",
     "displacement": "636cc",
-    "priceRange": "950만 ~ 1,480만 원",
+    "priceRange": "760만 ~ 1,260만 원",
     "summary": "공도 친화적 636cc 4기통 엔진, 짜릿한 16,000rpm 고회전 사운드",
     "description": "미들급 레이스 레플리카의 진수를 보여주는 모델로 퀵시프터(KQS)와 트랙션 컨트롤(KTRC)이 탑재되어 있습니다. 고알피엠 엔진 사운드와 카울 상태를 현장에서 점검 후 매입합니다.",
     "checkPoints": [
@@ -1059,7 +1059,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "가와사키 Z900 / Z650",
     "category": "스고미 슈퍼네이키드",
     "displacement": "948cc",
-    "priceRange": "680만 ~ 1,180만 원",
+    "priceRange": "545만 ~ 1,000만 원",
     "summary": "공격적인 스고미 디자인과 125마력 4기통 엔진의 폭발적인 토크",
     "description": "트렐리스 프레임과 강력한 948cc 4기통 엔진이 주는 다이내믹한 주행감이 일품인 기종입니다. TFT 계기판 및 라이딩 모드 정상 작동을 확인 후 최고가로 인수합니다.",
     "checkPoints": [
@@ -1079,7 +1079,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "가와사키 Z900RS 레트로 스포츠",
     "category": "모던 클래식 네이키드",
     "displacement": "948cc",
-    "priceRange": "1,150만 ~ 1,750만 원",
+    "priceRange": "920만 ~ 1,490만 원",
     "summary": "전설의 Z1을 계승한 티어드롭 연료탱크와 감미로운 순정 4기통 배기음",
     "description": "클래식한 눈물방울 형상의 연료탱크와 현대적인 수랭 4기통 엔진의 조합으로 폭발적인 소장 가치를 지닌 네오 클래식입니다. 도장면 흠집 여부를 정밀 확인하여 전국 최고 대우로 매입합니다.",
     "checkPoints": [
@@ -1099,7 +1099,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "가와사키 닌자 ZX-10R",
     "category": "리터급 슈퍼스포츠",
     "displacement": "998cc",
-    "priceRange": "1,350만 ~ 2,350만 원",
+    "priceRange": "1,080만 ~ 2,000만 원",
     "summary": "WSBK 6연패 신화의 서킷 챔피언 머신, 공기역학 윙렛 카울 탑재",
     "description": "일체형 윙렛 페어링과 쇼와 BFF 포크, 크루즈 컨트롤을 장착한 고성능 슈퍼스포츠입니다. 엔진 및 섀시 상태를 전문적으로 점검하여 감가 없이 정직하게 당일 송금합니다.",
     "checkPoints": [
@@ -1119,7 +1119,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "스즈키 GSX-R125 / GSX-S125",
     "category": "원동기 엔트리 스포츠",
     "displacement": "124cc",
-    "priceRange": "220만 ~ 340만 원",
+    "priceRange": "175만 ~ 290만 원",
     "summary": "동급 최강 DOHC 고회전 엔진과 보쉬 ABS, 원동기 면허 최고의 스포츠 머신",
     "description": "가장 가벼운 차체와 DOHC 4밸브 엔진의 뛰어난 출력으로 고등학생, 대학생 라이더들에게 큰 인기를 얻는 기종입니다. 스마트키 시스템과 외관 상태를 확인 후 신속하게 매입합니다.",
     "checkPoints": [
@@ -1139,7 +1139,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "스즈키 버그만 125 / 400",
     "category": "컴포트 투어러 스쿠터",
     "displacement": "125cc ~ 399cc",
-    "priceRange": "190만 ~ 540만 원",
+    "priceRange": "150만 ~ 460만 원",
     "summary": "소파처럼 안락한 승차감과 거대한 트렁크 공간, 장거리 최적화",
     "description": "스즈키 특유의 끈기 있는 엔진 내구성과 푹신한 시트 포지션으로 장거리 출퇴근 및 투어에 사랑받는 버그만 시리즈입니다. 구동계 상태와 벨트 소음, 시트 가죽 상태를 꼼꼼히 체크하여 당일 현금 매입합니다.",
     "checkPoints": [
@@ -1159,7 +1159,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "스즈키 SV650 / SV650X",
     "category": "V트윈 미들급 네이키드",
     "displacement": "645cc",
-    "priceRange": "450만 ~ 720만 원",
+    "priceRange": "360만 ~ 610만 원",
     "summary": "90도 V트윈 엔진의 쫀득한 고동감과 불멸의 내구성, 명불허전 가성비 네이키드",
     "description": "트렐리스 프레임과 검증된 645cc V트윈 엔진으로 오랜 세월 라이더들의 신뢰를 받아온 스테디셀러입니다. 카페레이서 스타일의 SV650X까지 최고가로 현장 매입합니다.",
     "checkPoints": [
@@ -1179,7 +1179,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "스즈키 브이스트롬 650XT / 1050XT",
     "category": "듀얼 스포츠 어드벤처",
     "displacement": "645cc ~ 1,037cc",
-    "priceRange": "650만 ~ 1,350만 원",
+    "priceRange": "520만 ~ 1,150만 원",
     "summary": "스포크 휠과 방풍 성능이 뛰어난 대륙 횡단 투어러, 최고의 내구성 보장",
     "description": "안락한 시트와 튜브리스 스포크 휠, 탁월한 방풍성으로 모토캠핑과 전국 투어 라이더들의 충실한 동반자입니다. 3박스 장착 및 안개등 옵션을 최고로 인정하여 매입합니다.",
     "checkPoints": [
@@ -1199,7 +1199,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "스즈키 하야부사 GSX1300R",
     "category": "얼티밋 하이퍼 스포츠",
     "displacement": "1,340cc",
-    "priceRange": "1,350만 ~ 2,200만 원",
+    "priceRange": "1,080만 ~ 1,870만 원",
     "summary": "최고속 300km/h 전설의 하이퍼 바이크, 독보적 존재감의 매입 최고 대우",
     "description": "모터사이클 역사의 전설 하야부사 3세대 및 2세대 모델입니다. 1340cc 4기통 엔진의 폭발적인 파워와 에어로다이내믹스 바디를 정밀 점검하여 전국 최고 감정가로 당일 전액 송금합니다.",
     "checkPoints": [
@@ -1219,7 +1219,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "로얄엔필드 헌터 350",
     "category": "어반 클래식 로드스터",
     "displacement": "349cc",
-    "priceRange": "270만 ~ 380만 원",
+    "priceRange": "215만 ~ 325만 원",
     "summary": "콤팩트한 차체와 감각적인 컬러, 도심 속 젊은 감성의 클래식 바이크",
     "description": "가벼운 17인치 휠과 편안한 시트고로 2030 라이더들에게 선풍적인 인기를 끌고 있는 모델입니다. 상태 좋은 순정 차량을 현장 방문하여 감가 없이 매입합니다.",
     "checkPoints": [
@@ -1239,7 +1239,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "로얄엔필드 클래식 350 / 슈퍼메테오",
     "category": "헤리티지 클래식 크루저",
     "displacement": "349cc ~ 648cc",
-    "priceRange": "280만 ~ 550만 원",
+    "priceRange": "225만 ~ 470만 원",
     "summary": "헤리티지 감성과 묵직한 공랭 단기통/2기통 필링, 클래식 라이더 인기작",
     "description": "합리적인 신차 가격과 감성적인 디자인으로 국내 클래식 바이크 시장을 석권한 로얄엔필드입니다. 클래식350, 메테오350, 슈퍼메테오650 등 전 기종의 부식 상태 및 엔진 사운드를 확인하여 감가 없이 정직하게 매입합니다.",
     "checkPoints": [
@@ -1259,7 +1259,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "로얄엔필드 콘티넨탈 GT 650 / 인터셉터",
     "category": "정통 카페레이서",
     "displacement": "648cc",
-    "priceRange": "410만 ~ 620만 원",
+    "priceRange": "330만 ~ 525만 원",
     "summary": "공유랭 2기통 648cc 엔진과 클립온 핸들의 정통 카페레이서 실루엣",
     "description": "클립온 핸들과 싱글 시트가 돋보이는 콘티넨탈GT와 편안한 투어링의 인터셉터650입니다. 2기통 특유의 고동감과 크롬 탱크 상태를 확인 후 최고 견적으로 당일 정산합니다.",
     "checkPoints": [
@@ -1279,7 +1279,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "트라이엄프 트라이던트 660",
     "category": "미들급 3기통 로드스터",
     "displacement": "660cc",
-    "priceRange": "680만 ~ 950만 원",
+    "priceRange": "545만 ~ 810만 원",
     "summary": "영국 3기통 엔진의 매혹적인 사운드와 미니멀 모던 로드스터 디자인",
     "description": "저회전 토크와 고회전 출력을 완벽히 양립한 3기통 엔진에 쇼와 서스펜션, 닛신 브레이크를 갖춘 완성도 높은 바이크입니다. 전자장비 및 주행 상태를 점검 후 매입합니다.",
     "checkPoints": [
@@ -1299,7 +1299,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "트라이엄프 본네빌 T100 / T120",
     "category": "모던 클래식의 정점",
     "displacement": "900cc ~ 1,200cc",
-    "priceRange": "950만 ~ 1,650만 원",
+    "priceRange": "760만 ~ 1,400만 원",
     "summary": "1959년부터 이어져 온 브리티시 클래식의 상징, 깊은 울림의 HT 트윈 엔진",
     "description": "헤리티지 디자인의 정점에 서 있는 본네빌 시리즈입니다. 크롬과 피포젯 머플러, 스포크 휠의 디테일을 섬세하게 감정하여 클래식 애호가 고객님의 차량을 최고 대우로 매입합니다.",
     "checkPoints": [
@@ -1319,7 +1319,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "트라이엄프 스피드 트윈 900 / 1200",
     "category": "퍼포먼스 클래식 로드스터",
     "displacement": "900cc ~ 1,200cc",
-    "priceRange": "850만 ~ 1,550만 원",
+    "priceRange": "680만 ~ 1,320만 원",
     "summary": "본네빌의 감성에 100마력 스포츠 섀시를 더한 궁극의 로드스터",
     "description": "마르조키 도립식 포크와 브렘보 M50 브레이크를 얹어 클래식의 외모로 현대 스포츠 바이크를 압도하는 성능을 발휘합니다. 엔진 컨디션과 외관을 정밀 평가하여 매입합니다.",
     "checkPoints": [
@@ -1339,7 +1339,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "KTM 390 듀크 (390 Duke)",
     "category": "코너링 로켓 네이키드",
     "displacement": "373cc ~ 399cc",
-    "priceRange": "380만 ~ 550만 원",
+    "priceRange": "305만 ~ 470만 원",
     "summary": "WP 서스펜션과 경량 트렐리스 프레임, 압도적 출력의 코너링 로켓",
     "description": "44마력 단기통 고회전 엔진과 슈퍼모토 모드가 탑재된 최고의 펀바이크입니다. WP 아펙스 서스펜션과 TFT 계기판 상태를 확인하여 현장 즉시 전액 송금합니다.",
     "checkPoints": [
@@ -1359,7 +1359,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "KTM 890 / 1290 슈퍼 어드벤처",
     "category": "얼티밋 오프로드 투어러",
     "displacement": "889cc ~ 1,301cc",
-    "priceRange": "1,150만 ~ 2,150만 원",
+    "priceRange": "920만 ~ 1,830만 원",
     "summary": "다카르 랠리를 지배하는 오프로드의 제왕, 어댑티브 크루즈 컨트롤 탑재",
     "description": "레이더 기반 ACC와 WP 반능동 전자 서스펜션을 장착해 공도와 험로를 완벽하게 정복하는 하이엔드 어드벤처입니다. 3박스 풀옵션 차량을 전국 최고가로 매입합니다.",
     "checkPoints": [
@@ -1379,7 +1379,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "허스크바나 스바르트필렌 401",
     "category": "어반 스크램블러",
     "displacement": "373cc ~ 399cc",
-    "priceRange": "410만 ~ 580만 원",
+    "priceRange": "330만 ~ 495만 원",
     "summary": "스칸디나비안 미니멀리즘 디자인과 와이어 스포크 휠의 감각적 조화",
     "description": "탱크 랙과 블록 패턴 타이어, 미래지향적 레트로 디자인으로 젊은 감각의 라이더들에게 인기 높은 스크램블러입니다. 퀵시프터 이지시프트 작동을 확인 후 즉시 매입합니다.",
     "checkPoints": [
@@ -1399,7 +1399,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "두카티 파니갈레 V2 / V4",
     "category": "하이엔드 이탈리안 슈퍼스포츠",
     "displacement": "955cc ~ 1,103cc",
-    "priceRange": "1,650만 ~ 3,450만 원",
+    "priceRange": "1,320만 ~ 2,930만 원",
     "summary": "모노코크 섀시와 데스모드로믹 사운드, 모터사이클 예술의 극치",
     "description": "아름다운 디자인과 폭발적인 출력으로 트랙과 공도를 압도하는 하이엔드 슈퍼바이크입니다. 올린즈 서스펜션, 단조 휠, 아크라포빅 레이싱 배기 등을 정당하게 평가하여 당일 즉시 송금합니다.",
     "checkPoints": [
@@ -1419,7 +1419,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "두카티 스크램블러 800 / 1100",
     "category": "포스트 헤리티지 스크램블러",
     "displacement": "803cc ~ 1,079cc",
-    "priceRange": "650만 ~ 1,280만 원",
+    "priceRange": "520만 ~ 1,090만 원",
     "summary": "공랭 L트윈 엔진 특유의 경쾌한 필링, 자유를 상징하는 감성 바이크",
     "description": "아이콘, 풀스로틀, 나이트시프트 등 다양한 라인업을 자랑하는 두카티 스크램블러입니다. 도심 주행과 교외 투어에 최적화된 상태를 점검하여 최고가로 당일 매입합니다.",
     "checkPoints": [
@@ -1439,7 +1439,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "인디언 모터사이클 스카우트 바버",
     "category": "아메리칸 머슬 바버",
     "displacement": "1,133cc",
-    "priceRange": "1,250만 ~ 1,750만 원",
+    "priceRange": "1,000만 ~ 1,490만 원",
     "summary": "100마력 수랭 V트윈 엔진과 숏 휀더, 마초적 실루엣의 프리미엄 바버",
     "description": "강력한 수랭 60도 V트윈 엔진과 로우 프로파일 시트로 고속 주행에서도 압도적인 안정감을 선사합니다. 정식 구변 머플러 및 가죽 새들백 장착 차량을 특별 우대 매입합니다.",
     "checkPoints": [
@@ -1459,7 +1459,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "DNA모터스 UHR125",
     "category": "스마트 유틸리티 스쿠터",
     "displacement": "125cc",
-    "priceRange": "130만 ~ 250만 원",
+    "priceRange": "105만 ~ 215만 원",
     "summary": "국산 프리미엄 수랭 엔진과 전후 2채널 ABS 탑재, 높은 가성비",
     "description": "스마트키, 풀 LED 램프, 2채널 ABS를 기본 탑재해 배달 및 출퇴근용으로 가성비가 매우 뛰어난 국산 기종입니다. 넥스트바이크 실제 거래 이력이 풍부하여 신속하고 거품 없는 가격으로 현금 매입합니다.",
     "checkPoints": [
@@ -1479,7 +1479,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "KR모터스 아퀼라 125 / 300",
     "category": "V트윈 캐주얼 크루저",
     "displacement": "125cc ~ 296cc",
-    "priceRange": "160만 ~ 340만 원",
+    "priceRange": "130만 ~ 290만 원",
     "summary": "국내 유일 V트윈 엔진 탑재 입문 크루저, 매력적인 배기음과 바버 스타일",
     "description": "원동기/2종소형 면허로 즐길 수 있는 V트윈 사운드와 세련된 무광 컬러로 입문 라이더들에게 꾸준한 사랑을 받는 기종입니다. 엔진 상태와 소모품을 점검 후 당일 매입합니다.",
     "checkPoints": [
@@ -1499,7 +1499,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 벤리 110 (Benly 110)",
     "category": "비즈니스·실용 스쿠터",
     "displacement": "108cc",
-    "priceRange": "90만 ~ 180만 원",
+    "priceRange": "70만 ~ 155만 원",
     "summary": "대용량 연료탱크와 낮은 적재 데크를 갖춘 자영업·배달·통근 스테디셀러 스쿠터",
     "description": "혼다 벤리 110은 10리터 대용량 연료탱크와 최대 60kg 화물 적재가 가능한 리어 데크 설계로 배달·자영업 및 단거리 마실용으로 꾸준한 수요를 자랑합니다. 발판 하단 배터리 방전 차량이나 고적산 상용 주행 차량도 부당 감가 없이 당일 최고가로 매입합니다.",
     "checkPoints": [
@@ -1520,7 +1520,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 엘리트 125 (Elite 125)",
     "category": "컴팩트 스쿠터",
     "displacement": "125cc",
-    "priceRange": "90만 ~ 175만 원",
+    "priceRange": "70만 ~ 150만 원",
     "summary": "경쾌한 가속력과 평평한 플로어 패널을 갖춘 실속형 125cc 스쿠터",
     "description": "혼다 엘리트 125는 날렵한 차체와 평평한 발판 구조로 승하차와 수하물 적재가 편리해 통근 및 배달 입문용으로 인기가 높습니다. 연식과 주행거리에 관계없이 엔진 컨디션 중심으로 정직하게 감정하여 당일 매입합니다.",
     "checkPoints": [
@@ -1540,7 +1540,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 SCR110α (알파)",
     "category": "도심형 스쿠터",
     "displacement": "108cc",
-    "priceRange": "85만 ~ 170만 원",
+    "priceRange": "70만 ~ 145만 원",
     "summary": "아이들링 스톱과 리모컨 키 파인더를 탑재한 고연비 실용 스쿠터",
     "description": "혼다 SCR110 알파는 검증된 110cc 인젝션 엔진과 넉넉한 시트 하단 트렁크 공간으로 출퇴근 및 상용 시장에서 오랫동안 사랑받은 모델입니다. 시동 불능 방치 차량부터 현역 운행 차량까지 당일 출장 매입합니다.",
     "checkPoints": [
@@ -1560,7 +1560,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 CB125R",
     "category": "네오 스포츠 카페",
     "displacement": "125cc",
-    "priceRange": "240만 ~ 410만 원",
+    "priceRange": "190만 ~ 350만 원",
     "summary": "쇼와 도립식 포크와 IMU ABS를 탑재한 125cc 입문용 네이키드 끝판왕",
     "description": "상급 모델인 CB1000R의 네오 스포츠 카페 디자인을 그대로 계승한 혼다 CB125R은 동급 최고 사양의 쇼와 SFF-BP 도립식 포크와 풀 LED 라이트로 입문 라이더들에게 압도적인 회전율을 보입니다. DOHC 신형 엔진 모델부터 구형까지 최고가 매입을 보장합니다.",
     "checkPoints": [
@@ -1580,7 +1580,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 CBR125R / CBR250R",
     "category": "입문용 스포츠 레플리카",
     "displacement": "125cc ~ 249cc",
-    "priceRange": "110만 ~ 280만 원",
+    "priceRange": "90만 ~ 240만 원",
     "summary": "부담 없는 유지비와 다루기 쉬운 출력의 입문용 풀카울 스포츠 바이크",
     "description": "매뉴얼 바이크 입문자들의 교과서로 불리는 혼다 CBR125R 및 CBR250R입니다. 내구성이 뛰어난 단기통 수랭 엔진을 탑재하여 중고 거래가 활발하며, 카울 스크래치가 있는 입문 연습용 차량도 감가 트집 없이 당일 현금 매입합니다.",
     "checkPoints": [
@@ -1600,7 +1600,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 CG125 / 에이프 100",
     "category": "클래식 매뉴얼",
     "displacement": "99cc ~ 125cc",
-    "priceRange": "100만 ~ 230만 원",
+    "priceRange": "80만 ~ 195만 원",
     "summary": "레트로 카페레이서·스크램블러 커스텀 베이스로 사랑받는 클래식 매뉴얼",
     "description": "단순하고 강인한 공랭 OHV/OHC 엔진 구조로 고장이 거의 없는 혼다 CG125 및 에이프(Ape) 시리즈입니다. 순정 클래식 상태는 물론 깔끔하게 커스텀된 카페레이서·트래커 차량까지 가치를 인정하여 당일 매입합니다.",
     "checkPoints": [
@@ -1620,7 +1620,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 포르자 300 (NSS300)",
     "category": "쿼터급 맥시 스쿠터",
     "displacement": "279cc",
-    "priceRange": "250만 ~ 430만 원",
+    "priceRange": "200만 ~ 365만 원",
     "summary": "포르자 350 이전 세대 베스트셀러, 전동 스크린과 검증된 내구성의 쿼터급 스쿠터",
     "description": "전동 윈드스크린과 스마트키, HSTC 트랙션 컨트롤을 탑재하여 쿼터급 스쿠터 시장을 평정한 혼다 포르자 300(구형/올뉴)입니다. 출퇴근부터 중장거리 투어까지 중고 수요가 매우 탄탄하여 높은 시세로 당일 매입합니다.",
     "checkPoints": [
@@ -1640,7 +1640,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 포르자 750 (Forza 750 DCT)",
     "category": "플래그십 맥시 스쿠터",
     "displacement": "745cc",
-    "priceRange": "880만 ~ 1,250만 원",
+    "priceRange": "705만 ~ 1,060만 원",
     "summary": "듀얼 클러치(DCT) 변속기와 2기통 엔진이 결합된 하이엔드 그랜드 투어링 스쿠터",
     "description": "스쿠터의 편리함과 미들급 모터사이클의 다이내믹한 주행 성능을 동시에 갖춘 혼다의 플래그십 포르자 750입니다. 5인치 TFT 계기판과 DCT 미션 컨디션을 정밀 점검하여 업계 최고가로 당일 100% 선입금 매입합니다.",
     "checkPoints": [
@@ -1660,7 +1660,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 CL500 스크램블러",
     "category": "어반 스크램블러",
     "displacement": "471cc",
-    "priceRange": "520만 ~ 690만 원",
+    "priceRange": "415만 ~ 585만 원",
     "summary": "레블 500 기반의 수랭 2기통 엔진과 업머플러 감성을 지닌 도심·임도 겸용 스크램블러",
     "description": "다루기 쉬운 시트고와 어시스트 슬리퍼 클러치, 강렬한 하이 마운트 머플러로 남녀 라이더 모두에게 인기가 높은 혼다 CL500입니다. 캠핑 캐리어 및 정품 가드류 옵션을 빠짐없이 가산하여 최고가로 매입합니다.",
     "checkPoints": [
@@ -1680,7 +1680,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 CB500X / NX500",
     "category": "미들급 어드벤처",
     "displacement": "471cc",
-    "priceRange": "420만 ~ 750만 원",
+    "priceRange": "335만 ~ 640만 원",
     "summary": "19인치 프론트 휠과 도립식 포크를 갖춘 입문·중급 올라운더 어드벤처 투어러",
     "description": "높은 연비와 편안한 라이딩 포지션으로 전국 일주 및 모토캠핑 입문용 1순위로 꼽히는 혼다 CB500X 및 신형 NX500입니다. 3박스(탑박스·사이드케이스) 장착 차량과 크래시바 장착 매물을 우대하여 당일 매입합니다.",
     "checkPoints": [
@@ -1700,7 +1700,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 NC750X DCT",
     "category": "크로스오버 투어러",
     "displacement": "745cc",
-    "priceRange": "580만 ~ 980만 원",
+    "priceRange": "465만 ~ 835만 원",
     "summary": "연료탱크 위치의 23L 프렁크 수납공간과 DCT 자동변속기를 갖춘 실용 투어러의 정점",
     "description": "기존 연료탱크 자리에 풀페이스 헬멧이 수납되는 러기지 박스를 배치하고, 리터당 25km 이상의 경이로운 연비와 DCT 자동 변속의 편리함을 제공하는 혼다 NC750X입니다. 투어링 옵션 가치를 정당하게 합산하여 매입합니다.",
     "checkPoints": [
@@ -1720,7 +1720,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 CB1000R / 호넷 750",
     "category": "리터급 네오 스포츠 카페",
     "displacement": "755cc ~ 998cc",
-    "priceRange": "750만 ~ 1,380만 원",
+    "priceRange": "600만 ~ 1,170만 원",
     "summary": "싱글 사이드 프로암 스윙암과 4기통 엔진의 짜릿한 고회전 사운드",
     "description": "조각 같은 알루미늄 파츠와 외팔이(싱글 사이드) 스윙암으로 시선을 사로잡는 혼다의 기함 네이키드 CB1000R(블랙 에디션 포함) 및 신형 호넷 라인업입니다. 전자장비와 외관 컨디션을 정밀 평가하여 당일 최고가 송금을 보장합니다.",
     "checkPoints": [
@@ -1740,7 +1740,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "야마하 트리시티 125 / 300 (Tricity)",
     "category": "트라이크 3륜 스쿠터",
     "displacement": "125cc ~ 292cc",
-    "priceRange": "150만 ~ 580만 원",
+    "priceRange": "120만 ~ 495만 원",
     "summary": "전륜 2개 LMW 리닝 멀티 휠 구조로 빗길·맨홀 위에서도 압도적인 접지력을 발휘하는 3륜 스쿠터",
     "description": "야마하 독자 기술인 LMW(Leaning Multi Wheel) 조향 시스템을 적용해 코너링 안정성과 빗길 제동력을 극대화한 트리시티 125 및 트리시티 300입니다. 배달·통근용 125cc부터 스탠딩 어시스트가 탑재된 300cc까지 전 연식 최고가로 매입합니다.",
     "checkPoints": [
@@ -1760,7 +1760,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "야마하 에어로스 155 / NVX155 (Aerox)",
     "category": "스포츠 스쿠터",
     "displacement": "155cc",
-    "priceRange": "160만 ~ 290만 원",
+    "priceRange": "130만 ~ 245만 원",
     "summary": "NMAX155와 동일한 VVA 블루코어 엔진을 경량 차체에 얹은 고성능 스포츠 스쿠터",
     "description": "날카로운 R-시리즈 DNA 디자인과 가변 밸브(VVA) 155cc 수랭 엔진의 폭발적인 가속력으로 젊은 라이더들에게 인기가 높은 야마하 에어로스(NVX) 155입니다. 외관 카울과 구동계 컨디션을 확인 후 당일 매입합니다.",
     "checkPoints": [
@@ -1780,7 +1780,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "야마하 시그너스 X / 그리피스 125",
     "category": "스포츠 스프린트 스쿠터",
     "displacement": "125cc",
-    "priceRange": "110만 ~ 310만 원",
+    "priceRange": "90만 ~ 265만 원",
     "summary": "민첩한 코너링과 탄탄한 차체 강성으로 마니아층이 두터운 스프린트 스쿠터",
     "description": "공랭 시그너스 X부터 최신 수랭 블루코어 엔진을 탑재한 시그너스 그리피스(Gryphus)까지, 스포츠 스쿠터의 대명사로 불리는 모델입니다. 순정 차량은 물론 구동계·브레이크 드레스업 차량도 정당하게 평가해 매입합니다.",
     "checkPoints": [
@@ -1800,7 +1800,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "야마하 XSR125 / MT-125 / YZF-R125",
     "category": "프리미엄 125cc 매뉴얼",
     "displacement": "125cc",
-    "priceRange": "280만 ~ 450만 원",
+    "priceRange": "225만 ~ 385만 원",
     "summary": "VVA 가변 밸브 수랭 엔진과 델타박스 프레임을 공유하는 야마하 125cc 삼총사",
     "description": "네오 레트로 스타일의 XSR125, 하이퍼 네이키드 MT-125, 슈퍼스포츠 YZF-R125는 동급 최강의 15마력 VVA 엔진과 어시스트 슬리퍼 클러치를 갖춘 프리미엄 입문기입니다. 고가 매물의 가치를 정확히 산정하여 당일 선입금 매입합니다.",
     "checkPoints": [
@@ -1820,7 +1820,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "야마하 테네레 700 (Tenere 700)",
     "category": "랠리 어드벤처",
     "displacement": "689cc",
-    "priceRange": "850만 ~ 1,280만 원",
+    "priceRange": "680만 ~ 1,090만 원",
     "summary": "다카르 랠리의 혈통을 이어받은 CP2 엔진 기반의 정통 오프로드 어드벤처",
     "description": "불필요한 전자장비를 덜어내고 검증된 689cc CP2 크로스플레인 엔진과 장거리 오프로드 서스펜션을 결합한 야마하 테네레 700입니다. 랠리 스키드 플레이트, 크래시바, 패니어 케이스 등 어드벤처 옵션을 높이 평가해 매입합니다.",
     "checkPoints": [
@@ -1840,7 +1840,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "야마하 트레이서 9 / 트레이서 900 GT",
     "category": "스포츠 투어러",
     "displacement": "847cc ~ 890cc",
-    "priceRange": "750만 ~ 1,390만 원",
+    "priceRange": "600만 ~ 1,180만 원",
     "summary": "3기통 CP3 엔진의 짜릿한 토크와 장거리 투어링 편의사양을 겸비한 스포츠 투어러",
     "description": "MT-09의 강력한 3기통 엔진을 바탕으로 전자제어 서스펜션(GT 트림), 크루즈 컨트롤, 코너링 ABS, 업다운 퀵시프터를 탑재한 야마하 트레이서 9(구 트레이서 900)입니다. 투어링 패키지 장착 차량을 최고가로 당일 매입합니다.",
     "checkPoints": [
@@ -1860,7 +1860,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "야마하 MT-10 / MT-10 SP",
     "category": "리터급 하이퍼 네이키드",
     "displacement": "998cc",
-    "priceRange": "950만 ~ 1,750만 원",
+    "priceRange": "760만 ~ 1,490만 원",
     "summary": "YZF-R1의 CP4 크로스플레인 4기통 엔진을 이식한 야마하 네이키드의 제왕",
     "description": "독보적인 부등간격 연소 CP4 엔진 사운드와 6축 IMU 전자장비, 올린즈 전자식 서스펜션(SP 모델)으로 무장한 야마하 최고봉 하이퍼 네이키드 MT-10입니다. 고가 리터급 바이크도 현장에서 상차 전 100% 즉시 계좌 송금으로 안전하게 매입합니다.",
     "checkPoints": [
@@ -1880,7 +1880,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "DNA모터스 시티베스트 115 / 시티에이스 110",
     "category": "상용 언더본",
     "displacement": "108cc ~ 115cc",
-    "priceRange": "60만 ~ 150만 원",
+    "priceRange": "50만 ~ 130만 원",
     "summary": "대한민국 비즈니스·배달 현장을 지탱해 온 불멸의 국민 언더본 바이크",
     "description": "대림 시티100의 명성을 이어받은 시티에이스2 110 및 유로5 인젝션 엔진의 DNA모터스 시티베스트(CB115)입니다. 국산 부품 수급이 용이하고 내구성이 뛰어나 상용 시장에서 언제나 빠른 회전율을 보이며, 다량 매각 및 노후 차량도 당일 현금 매입합니다.",
     "checkPoints": [
@@ -1900,7 +1900,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "DNA모터스 VF100 / VS125",
     "category": "실속형 상용 스쿠터",
     "displacement": "99cc ~ 125cc",
-    "priceRange": "55만 ~ 140만 원",
+    "priceRange": "45만 ~ 120만 원",
     "summary": "저렴한 유지비와 저렴한 보험료(100cc 미만 구간)로 실속파에게 인기 높은 스쿠터",
     "description": "100cc 미만 배기량으로 이륜차 보험료 부담을 대폭 낮춘 VF100P와 넉넉한 출력의 VS125입니다. 동네 마실용, 통근용, 배달용 차량은 물론 장기간 세워둔 방치 차량까지 무상 리프트 출장으로 당일 매입합니다.",
     "checkPoints": [
@@ -1920,7 +1920,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "DNA모터스 엠보이 (M-Boy) / 데이스타 125",
     "category": "미니바이크 · 크루저",
     "displacement": "125cc",
-    "priceRange": "85만 ~ 185만 원",
+    "priceRange": "70만 ~ 155만 원",
     "summary": "콤팩트 펀 바이크 엠보이 125와 국산 아메리칸 크루저의 자존심 데이스타 125",
     "description": "MSX125 스타일의 경쾌한 미니 스트리트 바이크 엠보이(M-Boy)와 중후한 크롬 아메리칸 스타일의 데이스타 125입니다. 입문 라이더들의 수요가 꾸준한 기종으로 현장에서 감가 트집 없이 당일 전액 송금 매입합니다.",
     "checkPoints": [
@@ -1940,7 +1940,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "KR모터스 델리로드 100 / 비버 125",
     "category": "상용 비즈니스 스쿠터",
     "displacement": "99cc ~ 125cc",
-    "priceRange": "55만 ~ 135만 원",
+    "priceRange": "45만 ~ 115만 원",
     "summary": "슬라이딩 리어 캐리어와 넓은 발판을 기본 장착한 실용 비즈니스 스쿠터",
     "description": "효성(KR모터스)의 스테디셀러 비버 125와 상용 특화 스쿠터 델리로드 100입니다. 저렴한 유지비와 튼튼한 차체로 소상공인 및 근거리 통근용으로 사랑받는 기종이며, 방치 차량까지 당일 무료 출장 수거 및 현금 정산을 지원합니다.",
     "checkPoints": [
@@ -1960,7 +1960,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "KR모터스 미라쥬 125 / 250 / 650",
     "category": "아메리칸 크루저",
     "displacement": "125cc ~ 647cc",
-    "priceRange": "80만 ~ 290만 원",
+    "priceRange": "65만 ~ 245만 원",
     "summary": "2종소형 면허 시험용 바이크로도 유명한 국산 V트윈 크루저의 대명사",
     "description": "긴 휠베이스와 안락한 로우 시트, 정통 V트윈 엔진을 탑재한 미라쥬 125, 미라쥬 250(DR250), 미라쥬 650입니다. 면허 연습용이나 레트로 투어링용으로 거래가 꾸준하며, 장기 방치 차량도 리프트 특장차로 당일 인양 매입합니다.",
     "checkPoints": [
@@ -1980,7 +1980,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "KR모터스 코멧 125R / 250R / 650R",
     "category": "가성비 스포츠 레플리카",
     "displacement": "125cc ~ 647cc",
-    "priceRange": "75만 ~ 240만 원",
+    "priceRange": "60만 ~ 205만 원",
     "summary": "대형 바이크급 당당한 차체 볼륨과 V트윈 엔진을 갖춘 입문용 레플리카·네이키드",
     "description": "동급 대비 묵직한 차체 크기와 도립식 포크, V트윈 2기통 엔진을 적용해 매뉴얼 입문자들에게 인기가 높은 코멧(Comet) 시리즈 및 엑시브 250(GD250R)입니다. 연식 무관하게 당일 출장 감정을 통해 즉시 매입합니다.",
     "checkPoints": [
@@ -2000,7 +2000,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "스즈키 어드레스 125 (Address 125)",
     "category": "고내구성 컴팩트 스쿠터",
     "displacement": "124cc",
-    "priceRange": "110만 ~ 250만 원",
+    "priceRange": "90만 ~ 215만 원",
     "summary": "SEP 에코 엔진의 경이로운 내구성과 50km/L급 실연비를 자랑하는 스즈키 명작 스쿠터",
     "description": "과거 어드레스 V125G/SS부터 플랫 플로어의 어드레스 125, 클래식 디자인의 신형 어드레스 125까지 '고장 안 나는 스쿠터'의 대명사로 꼽힙니다. 킥스타터가 기본 장착되어 방전 시에도 시동이 용이하며 중고 시장에서 인기가 매우 높습니다.",
     "checkPoints": [
@@ -2020,7 +2020,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "스즈키 아베니스 125 / 버그만 스트리트 125EX",
     "category": "도심형 스쿠터",
     "displacement": "124cc",
-    "priceRange": "170만 ~ 280만 원",
+    "priceRange": "135만 ~ 240만 원",
     "summary": "스즈키 최신 SEP-α(알파) 무소음 시동·아이들링 스톱을 탑재한 차세대 125cc 스쿠터",
     "description": "스포티한 엣지 디자인의 아베니스 125와 럭셔리 컴팩트 크루저 스타일의 버그만 스트리트 125EX입니다. 높은 연비와 최신 풀 디지털 계기판으로 출퇴근 및 배달 라이더 모두에게 호평받는 신형 기종으로 당일 최고가 매입을 보장합니다.",
     "checkPoints": [
@@ -2040,7 +2040,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "스즈키 GSX-S750 / GSX-S1000 / GT",
     "category": "4기통 스트리트 파이터 · 투어러",
     "displacement": "749cc ~ 999cc",
-    "priceRange": "650만 ~ 1,550만 원",
+    "priceRange": "520만 ~ 1,320만 원",
     "summary": "명기 K5 GSX-R1000 직렬 4기통 엔진의 강렬한 사운드와 내구성을 품은 스트리트 파이터",
     "description": "스즈키 특유의 4기통 배기음과 롱스트로크 토크로 마니아층이 두터운 GSX-S750, 신형 수직 헤드라이트의 GSX-S1000, 그리고 풀카울 그랜드 투어러 GSX-S1000GT입니다. 전자식 퀵시프터와 엔진 밸런스를 정밀 감정하여 최고가로 매입합니다.",
     "checkPoints": [
@@ -2060,7 +2060,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "스즈키 카타나 1000 / GSX-8S·8R",
     "category": "네오 레트로 · 미들 스포츠",
     "displacement": "776cc ~ 999cc",
-    "priceRange": "780만 ~ 1,380만 원",
+    "priceRange": "625만 ~ 1,170만 원",
     "summary": "일본도(刀)를 형상화한 전설의 디자인 카타나 1000과 차세대 병렬 2기통 GSX-8S/8R",
     "description": "1981년 오리지널 카타나의 날카로운 실루엣을 현대적으로 재해석한 리터급 네오 레트로 카타나(KATANA)와 스즈키 신개발 776cc 270도 병렬 2기통 엔진의 GSX-8S·GSX-8R입니다. 희소 컬러와 튜닝 파츠를 우대하여 당일 100% 선입금 매입합니다.",
     "checkPoints": [
@@ -2080,7 +2080,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "가와사키 엘리미네이터 500 / 닌자 500",
     "category": "쿼터·미들 크루저 · 스포츠",
     "displacement": "451cc",
-    "priceRange": "620만 ~ 860만 원",
+    "priceRange": "495만 ~ 730만 원",
     "summary": "735mm의 낮은 시트고와 신형 451cc 2기통 엔진으로 폭발적 인기를 얻고 있는 프리스타일 크루저",
     "description": "닌자 400의 뒤를 잇는 신형 451cc 병렬 2기통 엔진을 탑재한 엘리미네이터(Eliminator 500 SE)와 닌자 500, Z500 라인업입니다. 출시 이후 품귀 현상을 빚을 만큼 중고 시장 회전율이 최상위권인 인기 기종으로 최고가 당일 매입을 약속합니다.",
     "checkPoints": [
@@ -2100,7 +2100,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "가와사키 W800 / 발칸 S 650",
     "category": "정통 헤리티지 클래식 · 크루저",
     "displacement": "649cc ~ 773cc",
-    "priceRange": "580만 ~ 1,180만 원",
+    "priceRange": "465만 ~ 1,000만 원",
     "summary": "아름다운 베벨기어 공랭 버티컬 트윈 엔진의 W800과 어반 스포츠 크루저 발칸 S",
     "description": "1960년대 W1의 정통성을 계승한 공랭 773cc 베벨기어 샤프트 구동 캠 엔진의 W800(스트리트/카페/메구로 K3)과 수랭 650cc 어고핏(Ergo-Fit) 크루저 발칸 S입니다. 크롬 파츠와 도장 광택이 잘 보존된 소장용 매물을 최고가로 매입합니다.",
     "checkPoints": [
@@ -2120,7 +2120,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "BMW R1300GS / R1300GS 어드벤처",
     "category": "차세대 플래그십 어드벤처",
     "displacement": "1,300cc",
-    "priceRange": "2,400만 ~ 3,450만 원",
+    "priceRange": "1,920만 ~ 2,930만 원",
     "summary": "완전히 새로워진 경량 차체와 145마력 신형 박서 엔진, 전동 차고 조절을 탑재한 차세대 GS",
     "description": "X자 매트릭스 LED 헤드라이트, 12kg 경량화, 어댑티브 차고 조절 시스템(DSA), ASA 자동 변속 시스템 등으로 진화한 BMW 모토라드 최신 기함 R1300GS 및 어드벤처입니다. 트로피·트리플블랙·옵션719 트림별 가치를 정확히 반영하여 상차 전 100% 전액 송금합니다.",
     "checkPoints": [
@@ -2140,7 +2140,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "BMW R nineT (알나인티 / 스크램블러 / 어반 G/S)",
     "category": "헤리티지 박서 로드스터",
     "displacement": "1,170cc",
-    "priceRange": "950만 ~ 1,850만 원",
+    "priceRange": "760만 ~ 1,570만 원",
     "summary": "공유랭 박서 엔진의 고동감과 클래식 디자인이 결합된 BMW 헤리티지 라인업 대표작",
     "description": "BMW 모토라드 90주년을 기념해 탄생한 R nineT(오리지널, 퓨어, 스크램블러, 어반 G/S, 신형 R12 nineT)는 공유랭 1,170cc 박서 엔진 특유의 좌우 흔들림과 감성으로 중고 감가 방어율이 매우 뛰어납니다. 옵션 719 빌렛 파츠 가치를 100% 인정해 매입합니다.",
     "checkPoints": [
@@ -2160,7 +2160,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "할리데이비슨 스포스터 S / 나이트스터 975",
     "category": "수랭 스포츠 크루저",
     "displacement": "975cc ~ 1,252cc",
-    "priceRange": "1,350만 ~ 2,150만 원",
+    "priceRange": "1,080만 ~ 1,830만 원",
     "summary": "레볼루션 맥스 수랭 V트윈 엔진(121마력)과 광폭 프론트 타이어의 차세대 퍼포먼스 할리",
     "description": "전통 공랭 스포스터의 세대교체를 이룬 수랭 레볼루션 맥스(Revolution Max) 1250T/975T 엔진 탑재 스포스터 S 및 나이트스터입니다. 6축 IMU 코너링 안전장비와 원형 TFT 계기판, 미드 컨트롤/포워드 컨트롤 튜닝 여부를 확인하여 최고가로 매입합니다.",
     "checkPoints": [
@@ -2180,7 +2180,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "할리데이비슨 로드킹 / 헤리티지 클래식 114",
     "category": "정통 아메리칸 투어러",
     "displacement": "1,745cc ~ 1,868cc",
-    "priceRange": "1,750만 ~ 3,100만 원",
+    "priceRange": "1,400만 ~ 2,640만 원",
     "summary": "탈착식 대형 윈드실드와 하드/가죽 새들백이 어우러진 할리데이비슨 노스텔지어 투어러의 정수",
     "description": "할리데이비슨 투어링 라인업의 황제 로드킹(Road King / 로드킹 스페셜)과 소프테일 투어러 헤리티지 클래식 114입니다. 밀워키에잇 107/114 엔진 컨디션과 배거 스타일 커스텀 파츠를 정밀 감정하여 상차 전 100% 즉시 송금 매입합니다.",
     "checkPoints": [
@@ -2200,7 +2200,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "두카티 몬스터 937 / 멀티스트라다 V4",
     "category": "이탈리안 네이키드 · 투어러",
     "displacement": "937cc ~ 1,158cc",
-    "priceRange": "850만 ~ 2,750만 원",
+    "priceRange": "680만 ~ 2,340만 원",
     "summary": "알루미늄 프론트 프레임으로 경량화를 이룬 신형 몬스터 937과 V4 그란투리스모 투어러 멀티스트라다",
     "description": "건조중량 166kg의 경쾌한 핸들링과 테스타스트레타 11° L트윈 엔진을 얹은 두카티 몬스터(937/821/797) 및 전후방 레이더와 스카이훅 전자 서스펜션을 갖춘 멀티스트라다 V4 S입니다. 데스모 서비스 이력과 정품 파츠를 우대하여 매입합니다.",
     "checkPoints": [
@@ -2220,7 +2220,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "트라이엄프 스피드 400 / 스크램블러 400X",
     "category": "쿼터급 모던 클래식",
     "displacement": "398cc",
-    "priceRange": "460만 ~ 650만 원",
+    "priceRange": "370만 ~ 555만 원",
     "summary": "영국 트라이엄프의 조형미와 40마력 TR-시리즈 수랭 단기통 엔진으로 쿼터급 시장을 평정한 인기작",
     "description": "스피드 트윈과 스크램블러 900의 유려한 디자인과 골드 아노다이징 43mm 도립식 포크를 그대로 축소한 트라이엄프 스피드 400 및 스크램블러 400X입니다. 입문자와 여성 라이더들의 수요가 폭발적이어서 신차급 시세로 당일 매입합니다.",
     "checkPoints": [
@@ -2240,7 +2240,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "로얄엔필드 메테오 350 / 히말라얀 450",
     "category": "클래식 크루저 · 어드벤처",
     "displacement": "349cc ~ 452cc",
-    "priceRange": "280만 ~ 580만 원",
+    "priceRange": "225만 ~ 495만 원",
     "summary": "고동감 넘치는 이지 크루저 메테오 350과 수랭 40마력 셰르파 엔진으로 거듭난 신형 히말라얀 450",
     "description": "낮은 시트고와 시소 기어페달로 편안한 크루징을 선사하는 메테오 350(파이어볼/스텔라/슈퍼노바)과 원형 구글맵 연동 TFT 계기판 및 수랭 452cc 엔진을 탑재한 신형 히말라얀 450입니다. 투어링 파츠 장착 매물을 우대하여 당일 매입합니다.",
     "checkPoints": [
@@ -2260,7 +2260,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "푸조 장고 125 (Django) / 이탈젯 드래그스터",
     "category": "유러피언 클래식 · 하이엔드 스쿠터",
     "displacement": "125cc ~ 200cc",
-    "priceRange": "150만 ~ 580만 원",
+    "priceRange": "120만 ~ 495만 원",
     "summary": "프랑스 레트로 투톤 감성의 푸조 장고 125와 트렐리스 프레임·ISS 조향계의 이탈젯 드래그스터",
     "description": "1950년대 S55 스쿠터를 오마주한 감각적인 투톤 컬러의 푸조 장고 125(에바종/스포츠)와 독보적인 허브 센터 스티어링(ISS) 및 노출형 트렐리스 프레임의 이탈젯 드래그스터 125/200입니다. 유럽 브랜드 스쿠터도 전문 감정팀이 당일 최고가로 매입합니다.",
     "checkPoints": [
@@ -2280,7 +2280,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "할리데이비슨 팻보이 114 / 117 (Fat Boy)",
     "category": "아메리칸 크루저",
     "displacement": "1,868cc ~ 1,923cc",
-    "priceRange": "2,100만 ~ 3,500만 원",
+    "priceRange": "1,680만 ~ 2,980만 원",
     "summary": "솔리드 디스크 휠과 묵직한 크롬 존재감의 할리데이비슨 대표 아이콘 팻보이",
     "description": "압도적인 전면부 나셀과 레이크스터 솔리드 휠, 240mm 광폭 리어 타이어로 할리 크루저 중 독보적인 팬층을 보유한 팻보이(FLFBS) 114 및 신형 117입니다. 정식 코리아 출고 차량부터 커스텀 매물까지 당일 즉시 최고가 선입금 매입합니다.",
     "checkPoints": [
@@ -2300,7 +2300,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "할리데이비슨 팻밥 114 (Fat Bob 114)",
     "category": "퍼포먼스 크루저",
     "displacement": "1,868cc",
-    "priceRange": "1,800만 ~ 2,750만 원",
+    "priceRange": "1,440만 ~ 2,340만 원",
     "summary": "도립식 프론트 포크, 듀얼 디스크 브레이크, 스퀘어 LED 헤드램프의 역동적 머슬 크루저",
     "description": "공격적인 스트리트 머슬 스타일과 탄탄한 코너링 성능으로 젊은 라이더층에서도 인기가 높은 소프테일 팻밥 114(FXFBS)입니다. 순정 및 클럽/머슬 커스텀 파츠 가치를 정확히 반영하여 현장 감가 없이 당일 매입합니다.",
     "checkPoints": [
@@ -2320,7 +2320,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "할리데이비슨 헤리티지 클래식 114 / 117 (Heritage Classic)",
     "category": "클래식 투어링 크루저",
     "displacement": "1,868cc ~ 1,923cc",
-    "priceRange": "2,000만 ~ 3,400만 원",
+    "priceRange": "1,600만 ~ 2,890만 원",
     "summary": "스터드 장식 가죽 새들백과 디테처블 윈드실드를 기본 갖춘 정통 클래식 크루저",
     "description": "투어링의 편안함과 소프테일의 경쾌한 핸들링을 겸비해 중장년층과 장거리 라이더에게 사랑받는 헤리티지 클래식 114/117(FLHCS)입니다. 크롬 트림·블랙 트림 구분 없이 실내 보관 매물은 전국 최고가로 매입합니다.",
     "checkPoints": [
@@ -2340,7 +2340,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "할리데이비슨 로우라이더 ST (FXLRST)",
     "category": "스포츠 투어링 크루저",
     "displacement": "1,923cc",
-    "priceRange": "2,500만 ~ 3,600만 원",
+    "priceRange": "2,000만 ~ 3,060만 원",
     "summary": "FXRT 스타일 프레임 마운트 페어링과 밀워키에이트 117 엔진을 결합한 인기 스포츠 투어러",
     "description": "국내외 할리 시장에서 가장 높은 프리미엄과 리세일 밸류를 형성하고 있는 로우라이더 ST(FXLRST)입니다. 전용 하드 새들백, 하이 라이저, 로크포드 오디오, 구변 머플러 등 고가 튜닝 가치를 전액 인정해 최고가로 매입합니다.",
     "checkPoints": [
@@ -2360,7 +2360,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "할리데이비슨 소프테일 스탠다드 / 슬림 (Softail Standard)",
     "category": "엔트리 소프테일 크루저",
     "displacement": "1,746cc",
-    "priceRange": "1,400만 ~ 2,150만 원",
+    "priceRange": "1,120만 ~ 1,830만 원",
     "summary": "순수한 크롬 바버 실루엣으로 커스텀 자유도가 높은 밀워키에이트 107 소프테일",
     "description": "불필요한 장식을 덜어낸 미니멀한 차체와 합리적인 포지션으로 빅트윈 입문 및 바버 커스텀 베이스로 인기가 높은 소프테일 스탠다드(FXST) 및 슬림(FLSL)입니다. 커스텀 진행 여부와 관계없이 현장에서 당일 100% 선입금 매입합니다.",
     "checkPoints": [
@@ -2380,7 +2380,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "할리데이비슨 스포츠 글라이드 (FLSB)",
     "category": "컨버터블 투어링 크루저",
     "displacement": "1,746cc",
-    "priceRange": "1,650만 ~ 2,400만 원",
+    "priceRange": "1,320만 ~ 2,040만 원",
     "summary": "탈부착 가능한 미니 배트윙 페어링과 하드 새들백으로 도심·투어를 넘나드는 만능 크루저",
     "description": "도립식 포크와 프리로드 조절 리어 서스펜션, 도구 없이 탈착 가능한 미니 페어링·하드 새들백으로 실용성이 뛰어난 스포츠 글라이드(FLSB)입니다. 도심 크루저와 투어러 두 가지 매력을 지닌 매물로 최고가 매입합니다.",
     "checkPoints": [
@@ -2400,7 +2400,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "할리데이비슨 로드 글라이드 / 스페셜 · ST (Road Glide)",
     "category": "그랜드 아메리칸 투어링",
     "displacement": "1,868cc ~ 1,977cc",
-    "priceRange": "2,400만 ~ 4,800만 원",
+    "priceRange": "1,920만 ~ 4,080만 원",
     "summary": "프레임 마운트 샤크노즈 페어링으로 고속 직진 안정성이 탁월한 할리 대표 투어러",
     "description": "고속 주행에서도 핸들에 바람 저항이 전달되지 않는 샤크노즈 페어링의 로드 글라이드(FLTRX/FLTRXS/ST) 및 2024년 이후 스카이라인 OS 올 뉴 로드 글라이드까지 전 연식을 취급합니다. 정품 튜닝 및 투어팩 세팅 가치를 모두 인정해 매입합니다.",
     "checkPoints": [
@@ -2420,7 +2420,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "할리데이비슨 스트리트 글라이드 / 스페셜 · 울트라 (Street Glide)",
     "category": "그랜드 아메리칸 투어링",
     "displacement": "1,868cc ~ 1,923cc",
-    "priceRange": "2,300만 ~ 4,700만 원",
+    "priceRange": "1,840만 ~ 4,000만 원",
     "summary": "아이코닉 배트윙 페어링과 세련된 배거 스타일로 전 세계에서 가장 사랑받는 투어러",
     "description": "할리데이비슨 투어링의 상징인 배트윙 페어링의 스트리트 글라이드(FLHX/FLHXS)와 스카이라인 OS 적용 신형 모델, 스트리트 글라이드 울트라까지 전 라인업을 매입합니다. 대형 투어링 전담 차량으로 안전하게 직매입합니다.",
     "checkPoints": [
@@ -2440,7 +2440,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "할리데이비슨 울트라 리미티드 / 로드 글라이드 리미티드",
     "category": "풀드레서 럭셔리 투어링",
     "displacement": "1,868cc ~ 1,923cc",
-    "priceRange": "2,500만 ~ 4,900만 원",
+    "priceRange": "2,000만 ~ 4,170만 원",
     "summary": "트윈 쿨드 엔진과 기본 투어팩·로어 페어링을 갖춘 2인 럭셔리 대륙 횡단 플래그십",
     "description": "114/VVT 117 트윈 쿨드 엔진과 넉넉한 투어팩, 2인 승차 열선 시트, 인터컴을 기본 장착한 울트라 리미티드(FLHTK) 및 로드 글라이드 리미티드(FLTRK)입니다. 무거운 차체 이동 걱정 없이 전문 윙바디 차량이 방문해 상차 전 선입금 매입합니다.",
     "checkPoints": [
@@ -2460,7 +2460,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "할리데이비슨 로드킹 스페셜 (Road King Special)",
     "category": "정통 투어링 배거",
     "displacement": "1,868cc",
-    "priceRange": "2,100만 ~ 3,200만 원",
+    "priceRange": "1,680만 ~ 2,720만 원",
     "summary": "블랙아웃 마감과 미니 에이프 핸들바, 스트레치드 새들백의 클래식 핫로드 배거",
     "description": "페어링을 덜어낸 순수한 헤드램프 나셀과 웅장한 프로디지 휠, 블랙아웃 114 밀워키에이트 엔진으로 시대를 초월한 인기를 누리는 로드킹 스페셜(FLHRXS)입니다. 일반 로드킹 클래식과 함께 연식 불문 최고가로 매입합니다.",
     "checkPoints": [
@@ -2480,7 +2480,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "할리데이비슨 팬 아메리카 1250 / 스페셜 · ST",
     "category": "어드벤처 투어링",
     "displacement": "1,252cc",
-    "priceRange": "1,500만 ~ 2,750만 원",
+    "priceRange": "1,200만 ~ 2,340만 원",
     "summary": "레볼루션 맥스 1250 수랭 엔진과 어댑티브 라이드 하이트(ARH)의 할리 첫 어드벤처",
     "description": "150마력의 강력한 레볼루션 맥스 수랭 엔진과 정차 시 차고가 자동으로 낮아지는 ARH 전자식 서스펜션을 탑재한 팬 아메리카 1250 스페셜(RA1250S) 및 온로드 스포츠 성향의 팬 아메리카 1250 ST입니다. 어드벤처 파츠 포함 최고가로 매입합니다.",
     "checkPoints": [
@@ -2500,7 +2500,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "할리데이비슨 나이트스터 / 나이트스터 스페셜 (Nightster 975)",
     "category": "수랭 스포츠 크루저",
     "displacement": "975cc",
-    "priceRange": "1,100만 ~ 1,750만 원",
+    "priceRange": "880만 ~ 1,490만 원",
     "summary": "레볼루션 맥스 975T 엔진과 경량 섀시로 입문자와 여성 라이더에게도 호평받는 스포스터",
     "description": "시트 아래에 연료 탱크를 배치한 저중심 설계와 221kg의 가벼운 차체, 3가지 라이딩 모드를 갖춘 나이트스터(RH975) 및 TFT 계기판·2인승 시트가 기본 적용된 나이트스터 스페셜(RH975S)입니다. 빠른 회전율을 반영해 깔끔한 조건으로 당일 매입합니다.",
     "checkPoints": [
@@ -2520,7 +2520,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "할리데이비슨 스포스터 1200 커스텀 / 로드스터 · 슈퍼로우",
     "category": "에볼루션 스포스터 크루저",
     "displacement": "883cc ~ 1,202cc",
-    "priceRange": "850만 ~ 1,650만 원",
+    "priceRange": "680만 ~ 1,400만 원",
     "summary": "단종 이후 오히려 클래식 공랭 감성으로 희소가치가 높아진 스포스터 1200/883 시리즈",
     "description": "에볼루션 V트윈 공랭 엔진 특유의 3박자 고동감으로 단종 후에도 매물이 귀한 1200 커스텀(XL1200C), 카페 스타일 로드스터(XL1200CX), 슈퍼로우(XL883L/1200T), 세븐티투(XL1200V)까지 연식 무관 전 모델을 당일 최고가로 매입합니다.",
     "checkPoints": [
@@ -2540,7 +2540,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "할리데이비슨 CVO 로드 글라이드 / 스트리트 글라이드",
     "category": "하이엔드 커스텀 투어링",
     "displacement": "1,923cc ~ 1,977cc",
-    "priceRange": "3,800만 ~ 6,800만 원",
+    "priceRange": "3,040만 ~ 5,780만 원",
     "summary": "핸드 페인팅과 117/VVT 121 엔진, 최고급 오디오가 집약된 할리데이비슨 최상위 한정판",
     "description": "할리데이비슨 팩토리 커스텀(Custom Vehicle Operations) 장인이 제작한 CVO 로드 글라이드(FLTRXSE/ST), CVO 스트리트 글라이드(FLHXSE), CVO 리미티드, CVO 브레이크아웃까지 고가 매물도 금융 리스 잔존 여부 확인 후 정식 절차에 따라 안전하게 당일 고액 매입합니다.",
     "checkPoints": [
@@ -2560,7 +2560,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "할리데이비슨 트라이 글라이드 울트라 / 로드 글라이드 3",
     "category": "3륜 투어링 트라이크",
     "displacement": "1,868cc ~ 1,923cc",
-    "priceRange": "3,500만 ~ 6,200만 원",
+    "priceRange": "2,800만 ~ 5,270만 원",
     "summary": "정차 시 발을 내릴 필요 없는 궁극의 안정감과 대용량 트렁크를 갖춘 정통 3륜 트라이크",
     "description": "2종 소형 면허 또는 원동기/자동차 조건(국내 등록 기준 확인)으로 웅장한 크루징을 즐길 수 있는 트라이 글라이드 울트라(FLHTCUTG), 프리휠러(FLRT), 로드 글라이드 3(FLTRT)까지 특장 리프트 트럭으로 안전하게 방문 매입합니다.",
     "checkPoints": [
@@ -2580,7 +2580,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 CBR600RR",
     "category": "미들급 4기통 슈퍼스포츠",
     "displacement": "599cc",
-    "priceRange": "950만 ~ 1,850만 원",
+    "priceRange": "760만 ~ 1,570만 원",
     "summary": "센터업 머플러와 윙렛, 6축 IMU를 탑재해 정통 미들급 R차의 계보를 잇는 CBR600RR",
     "description": "고회전 직렬 4기통 사운드와 날카로운 트랙 핸들링으로 2024년 재출시 이후 폭발적인 인기를 끄는 혼다 코리아 정식 CBR600RR(PC40/PC69)입니다. 구형 07~16년식부터 6축 IMU 탑재 신형까지 상태 확인 후 최고가로 당일 매입합니다.",
     "checkPoints": [
@@ -2600,7 +2600,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 CB750 호넷 (Hornet / E-클러치)",
     "category": "미들급 스포츠 네이키드",
     "displacement": "755cc",
-    "priceRange": "720만 ~ 1,050만 원",
+    "priceRange": "575만 ~ 895만 원",
     "summary": "270도 크랭크 병렬 2기통 91마력 엔진과 경량 차체로 압도적 가성비를 자랑하는 스트리트 파이터",
     "description": "190kg의 가벼운 공차중량과 경쾌한 가속력, 합리적인 신차 가격으로 미들급 네이키드 시장의 판도를 바꾼 혼다 CB750 호넷(E-클러치 포함)입니다. 혼다 정식 매물은 수요가 많아 감가 없이 빠르게 당일 매입합니다.",
     "checkPoints": [
@@ -2620,7 +2620,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 CB1000 호넷 SP (Hornet SP)",
     "category": "리터급 4기통 슈퍼네이키드",
     "displacement": "999cc",
-    "priceRange": "1,250만 ~ 1,680만 원",
+    "priceRange": "1,000만 ~ 1,430만 원",
     "summary": "CBR1000RR 직렬 4기통 엔진, 올린즈 TTX36 리어쇼바, 브렘보 캘리퍼의 리터급 스트리트 파이터",
     "description": "리터급 슈퍼스포츠의 심장과 올린즈·브렘보·퀵시프터를 기본 품고도 놀라운 가성비로 출시 직후 완판 행렬을 기록한 혼다 CB1000 호넷 및 SP입니다. 희소성과 높은 시장 선호도를 반영해 최고가로 매입합니다.",
     "checkPoints": [
@@ -2640,7 +2640,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 XL750 트랜잘프 (Transalp / E-클러치)",
     "category": "미들급 어드벤처",
     "displacement": "755cc",
-    "priceRange": "920만 ~ 1,380만 원",
+    "priceRange": "735만 ~ 1,170만 원",
     "summary": "21인치 프론트 휠과 부드러운 755cc 2기통 엔진의 경량 만능 미들급 어드벤처",
     "description": "부담 없는 차체 크기와 뛰어난 온·오프로드 주행 밸런스로 아프리칸 트윈의 동생 격인 혼다 XL750 트랜잘프입니다. 탑박스·사이드 패니어·엔진가드 등 어드벤처 튜닝 풀세트 매물은 더 높은 금액으로 당일 매입합니다.",
     "checkPoints": [
@@ -2660,7 +2660,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 NT1100 DCT",
     "category": "대형 크로스오버 투어러",
     "displacement": "1,084cc",
-    "priceRange": "1,400만 ~ 1,980만 원",
+    "priceRange": "1,120만 ~ 1,680만 원",
     "summary": "아프리카 트윈 1100cc 엔진과 DCT 자동변속, 순정 사이드 케이스를 기본 갖춘 편안한 온로드 투어러",
     "description": "클러치 조작 피로도가 없는 혼다 6단 DCT와 17인치 온로드 휠, 애플 카플레이가 기본 적용된 장거리 스포츠 투어러 NT1100입니다. 전자식 서스펜션 적용 신형과 일반형 모두 전국 어디서나 당일 출장 매입합니다.",
     "checkPoints": [
@@ -2680,7 +2680,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 CRF300L / CRF300 랠리",
     "category": "경량 듀얼 퍼퍼스",
     "displacement": "286cc",
-    "priceRange": "450만 ~ 750만 원",
+    "priceRange": "360만 ~ 640만 원",
     "summary": "임도 투어링과 모타드 입문의 표준으로 불리는 가볍고 튼튼한 혼다 대표 듀얼 퍼퍼스",
     "description": "이전 CRF250L에서 배기량과 기어비를 개선해 임도와 도심 모두에서 사랑받는 CRF300L 및 대용량 탱크·윈드스크린을 갖춘 CRF300 Rally(랠리)입니다. 임도 주행 차량부터 깔끔한 도심/모타드 세팅까지 상태 확인 후 당일 매입합니다.",
     "checkPoints": [
@@ -2700,7 +2700,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "혼다 리드 125 (Lead 125) / 디오 110",
     "category": "실용 도심형 스쿠터",
     "displacement": "109cc ~ 124cc",
-    "priceRange": "130만 ~ 290만 원",
+    "priceRange": "105만 ~ 245만 원",
     "summary": "37L 초대형 시트 밑 수납공간과 eSP+ 수랭 엔진의 실속형 프리미엄 출퇴근 스쿠터",
     "description": "평평한 플로어 패널과 동급 최대 트렁크 공간, 스마트키를 탑재한 혼다 리드 125(Lead 125) 및 초경량 경제형 스쿠터 디오 110(Dio 110)입니다. 출퇴근·근거리 마실용 차량 수요가 탄탄해 당일 최고가로 빠르게 매입합니다.",
     "checkPoints": [
@@ -2720,7 +2720,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "야마하 YZF-R9",
     "category": "차세대 3기통 슈퍼스포츠",
     "displacement": "890cc",
-    "priceRange": "1,450만 ~ 1,950만 원",
+    "priceRange": "1,160만 ~ 1,660만 원",
     "summary": "CP3 3기통 엔진과 브렘보 스타일레마 캘리퍼·윙렛을 품은 야마하 신세대 플래그십 R",
     "description": "R6의 빈자리를 채우며 공도와 트랙을 아우르는 델타박스 알루미늄 프레임과 CP3 3기통 엔진, 최신 6축 전자장비를 탑재한 야마하 YZF-R9입니다. 국내 입고 직후 높은 관심을 받는 신모델로 최우선 최고가로 매입합니다.",
     "checkPoints": [
@@ -2740,7 +2740,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "야마하 YZF-R6",
     "category": "미들급 4기통 슈퍼스포츠",
     "displacement": "599cc",
-    "priceRange": "1,100만 ~ 2,100만 원",
+    "priceRange": "880만 ~ 1,790만 원",
     "summary": "16,500rpm 초고회전 스크리머 엔진과 날카로운 트랙 퍼포먼스의 미들급 레전드",
     "description": "공도용 모델 단종 이후 오히려 소장 가치와 매물 희소성이 치솟은 야마하 YZF-R6(BN6 후기형 및 13S 전기형)입니다. 서류 발급이 정상적인 공도 번호판 등록 가능 매물을 특히 최고가로 매입합니다.",
     "checkPoints": [
@@ -2760,7 +2760,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "야마하 XSR700",
     "category": "미들급 네오 레트로",
     "displacement": "689cc",
-    "priceRange": "650만 ~ 1,020만 원",
+    "priceRange": "520만 ~ 865만 원",
     "summary": "270도 크랭크 CP2 2기통 토크와 클래식 원형 램프가 어우러진 감성 로드스터",
     "description": "MT-07의 경쾌한 CP2 엔진을 클래식한 알루미늄 바디워크로 감싼 야마하 XSR700입니다. 다루기 쉬운 출력 특성과 다양한 레트로 커스텀 파츠 호환성 덕분에 스테디셀러로 인기가 높으며 당일 즉시 현금 매입합니다.",
     "checkPoints": [
@@ -2780,7 +2780,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "야마하 XSR900 GP",
     "category": "헤리티지 GP 레이서",
     "displacement": "890cc",
-    "priceRange": "1,400만 ~ 1,880만 원",
+    "priceRange": "1,120만 ~ 1,600만 원",
     "summary": "1980년대 WGP500 YZR500 하프카울을 현대 기술로 재현한 리미티드 감성 카페레이서",
     "description": "말보로 레드&화이트(실키 화이트) 또는 레전드 옐로우 컬러와 하프 페어링, 클립온 핸들, 세미액티브 전자장비를 탑재한 XSR900 GP입니다. 출시와 동시에 마니아층의 소장 1순위로 꼽히며 시세 이상으로 최고가 매입합니다.",
     "checkPoints": [
@@ -2800,7 +2800,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "야마하 볼트 R-Spec (BOLT XV950R)",
     "category": "V트윈 바버 크루저",
     "displacement": "942cc",
-    "priceRange": "620만 ~ 1,050만 원",
+    "priceRange": "495만 ~ 895만 원",
     "summary": "공랭 V트윈의 묵직한 고동감과 일본차 특유의 무결점 내구성을 겸비한 바버 크루저",
     "description": "별도 리저버 탱크가 달린 리어 쇼바와 슬림한 물방울 탱크, 벨트 드라이브로 클래식 바버 감성과 유지보수 편의성을 동시에 갖춘 야마하 볼트 R-Spec(XV950R)입니다. 할리 스타일의 대안으로 꾸준한 수요가 있어 최고가로 매입합니다.",
     "checkPoints": [
@@ -2820,7 +2820,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "야마하 나이켄 GT (NIKEN GT)",
     "category": "3륜 LMW 스포츠 투어러",
     "displacement": "847cc ~ 890cc",
-    "priceRange": "1,150만 ~ 1,950만 원",
+    "priceRange": "920만 ~ 1,660만 원",
     "summary": "앞바퀴 2개 리닝 멀티 휠(LMW) 구조로 빗길·요철에서도 압도적인 프론트 접지력을 자랑하는 투어러",
     "description": "트윈 도립식 포크 4가닥의 위용과 CP3 3기통 엔진의 퍼포먼스가 결합된 야마하 나이켄 및 나이켄 GT입니다. 특수한 LMW 구조 특성상 일반 매매상에서 꺼리는 경우가 많지만 넥스트바이크는 전문 노하우로 당일 즉시 매입합니다.",
     "checkPoints": [
@@ -2840,7 +2840,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "야마하 FJR1300A / AS",
     "category": "플래그십 스포츠 투어러",
     "displacement": "1,298cc",
-    "priceRange": "750만 ~ 1,650만 원",
+    "priceRange": "600만 ~ 1,400만 원",
     "summary": "직렬 4기통 샤프트 드라이브와 전동 윈드스크린, 클러치리스 AS 모델로 정평 난 대륙 투어러",
     "description": "고속 순항 안정성과 반영구적인 샤프트 드라이브, YCC-S 자동 클러치(AS) 및 전자 서스펜션으로 장거리 투어러들의 워너비였던 야마하 FJR1300A / AS / ES입니다. 10만km 미만 관리 양호 차량부터 구형까지 모두 당일 매입합니다.",
     "checkPoints": [
@@ -2860,7 +2860,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "야마하 WR250R / WR250X · YZ 오프로드",
     "category": "정통 오프로드 · 모타드",
     "displacement": "125cc ~ 450cc",
-    "priceRange": "320만 ~ 890만 원",
+    "priceRange": "255만 ~ 755만 원",
     "summary": "공도 등록 가능한 명품 듀얼퍼퍼스 WR250R/X 및 경기용 YZ125·YZ250F 오프로드 라인업",
     "description": "알루미늄 세미 더블 크래들 프레임과 티타늄 밸브 엔진으로 지금도 고가에 거래되는 공도용 명기 WR250R/X(모타드)와 야마하 공식 수입 YZ125·YZ250F·YZ450F 모토크로스·엔듀로 머신까지 서류 확인 후 전국 출장 매입합니다.",
     "checkPoints": [
@@ -2880,7 +2880,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "BMW F900GS / F900GS 어드벤처 · F800GS",
     "category": "미들급 오프로드 어드벤처",
     "displacement": "895cc",
-    "priceRange": "1,450만 ~ 2,150만 원",
+    "priceRange": "1,160만 ~ 1,830만 원",
     "summary": "기존 F850GS 대비 14kg 감량과 아크라포빅 기본 머플러로 무장한 차세대 오프로드 GS",
     "description": "공격적인 랠리 엔듀로 스타일과 대폭 낮아진 무게로 오프로드 주파력을 끌어올린 BMW F900GS, 대용량 연료탱크의 F900GS 어드벤처, 접근성 좋은 엔트리 F800GS까지 전 모델을 취급합니다. 정품 어드벤처 옵션 포함 최고가 매입합니다.",
     "checkPoints": [
@@ -2900,7 +2900,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "BMW F750GS / F850GS · Adventure",
     "category": "미들급 듀얼 퍼퍼스",
     "displacement": "853cc",
-    "priceRange": "950만 ~ 1,680만 원",
+    "priceRange": "760만 ~ 1,430만 원",
     "summary": "박서 GS보다 가벼워 도심·임도를 편하게 넘나드는 직렬 2기통 미들급 베스트셀러 GS",
     "description": "낮은 시트고와 캐스트 휠로 온로드 입문에 좋은 F750GS와 21인치 스포크 휠·23L 탱크의 F850GS / F850GSA 어드벤처입니다. 다양한 연식의 F800GS 구형 모델까지 포함하여 정직한 시세로 당일 매입합니다.",
     "checkPoints": [
@@ -2920,7 +2920,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "BMW S1000R / M1000R",
     "category": "리터급 슈퍼네이키드",
     "displacement": "999cc",
-    "priceRange": "1,400만 ~ 3,100만 원",
+    "priceRange": "1,120만 ~ 2,640만 원",
     "summary": "S1000RR 심장을 네이키드에 이식한 S1000R 및 시프트캠 210마력 최강 하이퍼 네이키드 M1000R",
     "description": "일상적인 업라이트 포지션과 리터급 슈퍼바이크 출력을 결합한 BMW S1000R과 윙렛·시프트캠·M 카본 파츠로 무장한 M1000R입니다. M 패키지 적용 매물은 옵션 가치를 정확히 산정해 당일 최고가 입금합니다.",
     "checkPoints": [
@@ -2940,7 +2940,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "BMW M1000RR / M1000XR",
     "category": "M 퍼포먼스 플래그십",
     "displacement": "999cc",
-    "priceRange": "3,100만 ~ 4,800만 원",
+    "priceRange": "2,480만 ~ 4,080만 원",
     "summary": "BMW M 최초의 바이크 M1000RR과 201마력 하이퍼 크로스오버 M1000XR 하이엔드 머신",
     "description": "WSBK 호몰로게이션을 위해 카본 윙렛, 티타늄 커넥팅 로드, M 카본 휠, M 브레이크를 아낌없이 투입한 M1000RR 및 세계 최강의 장거리 크로스오버 M1000XR입니다. 고가 하이엔드 바이크도 당일 즉시 안전하게 직매입합니다.",
     "checkPoints": [
@@ -2960,7 +2960,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "BMW R1250R / R1250RS · R1300RS",
     "category": "박서 로드스터 · 스포츠 투어러",
     "displacement": "1,254cc ~ 1,300cc",
-    "priceRange": "1,450만 ~ 2,550만 원",
+    "priceRange": "1,160만 ~ 2,170만 원",
     "summary": "시프트캠 박서 엔진의 두터운 토크를 낮은 시트고의 로드스터·스포츠 투어러로 즐기는 R 시리즈",
     "description": "GS의 높은 시트고가 부담스러운 라이더들에게 최고의 대안이 되는 네이키드 R1250R과 하프 페어링 스포츠 투어러 R1250RS(및 신형 R1300RS)입니다. 전작 R1200R/RS 수랭 모델 포함 전국 어디서나 방문 매입합니다.",
     "checkPoints": [
@@ -2980,7 +2980,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "BMW R12 / R12 nineT",
     "category": "뉴 헤리티지 박서 크루저",
     "displacement": "1,170cc",
-    "priceRange": "1,800만 ~ 2,500만 원",
+    "priceRange": "1,440만 ~ 2,130만 원",
     "summary": "공·유랭 박서 엔진을 신규 스페이스 프레임에 얹은 크루저 R12와 차세대 로드스터 R12 nineT",
     "description": "기존 알나인티(R nineT)의 헤리티지를 계승하면서도 힐 어시스트·퀵시프터 등 최신 전자장비와 낮은 시트고의 크루저 스타일을 추가한 BMW R12 및 R12 nineT입니다. 클래식 매니아 수요가 높아 출시 연식 매물을 최고가로 매입합니다.",
     "checkPoints": [
@@ -3000,7 +3000,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "BMW K1600GT / GTL · B · 그랜드 아메리카",
     "category": "직렬 6기통 럭셔리 투어러",
     "displacement": "1,649cc",
-    "priceRange": "1,650만 ~ 3,850만 원",
+    "priceRange": "1,320만 ~ 3,270만 원",
     "summary": "포뮬러 원 사운드를 연상시키는 직렬 6기통 엔진과 어댑티브 헤드라이트의 럭셔리 기함",
     "description": "부드러운 1,649cc 직렬 6기통 엔진과 전동 후진기어, 10.25인치 파노라마 TFT 계기판(신형 기준)을 갖춘 K1600GT, K1600GTL, 배거(K1600B), 그랜드 아메리카까지 전 파생 모델을 당일 출장 매입합니다.",
     "checkPoints": [
@@ -3020,7 +3020,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "BMW C650GT / C650 스포츠",
     "category": "대배기량 맥시 스쿠터",
     "displacement": "647cc",
-    "priceRange": "450만 ~ 920만 원",
+    "priceRange": "360만 ~ 780만 원",
     "summary": "전동 윈드스크린, 사각지대 경고(SVA), 60마력 2기통 엔진의 유럽형 프리미엄 빅스쿠터",
     "description": "열선 시트·열선 그립과 전동 윈드스크린을 기본 탑재해 사계절 투어링 스쿠터로 사랑받은 C650GT 및 날렵한 C650 스포츠(Sport)입니다. 후기형 페이스리프트 모델과 구형 모두 작동 상태 점검 후 당일 현금 매입합니다.",
     "checkPoints": [
@@ -3040,7 +3040,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "스즈키 GSX-8R / GSX-8S",
     "category": "미들급 병렬 2기통 스포츠 · 네이키드",
     "displacement": "776cc",
-    "priceRange": "820만 ~ 1,220만 원",
+    "priceRange": "655만 ~ 1,040만 원",
     "summary": "크로스 밸런서 776cc 엔진과 양방향 퀵시프터를 기본 탑재한 스즈키 차세대 미들급 주력",
     "description": "부드러운 저중속 토크와 날렵한 섀시, 기본 퀵시프터, 5인치 컬러 TFT 계기판으로 호평받는 스즈키 GSX-8S(네이키드) 및 풀페어링 스포츠 투어러 GSX-8R입니다. 신형 800cc 플랫폼 매물은 회전율이 매우 빨라 최고가로 매입합니다.",
     "checkPoints": [
@@ -3060,7 +3060,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "스즈키 GSX-R1000 / GSX-R1000R",
     "category": "리터급 슈퍼스포츠",
     "displacement": "999cc",
-    "priceRange": "1,250만 ~ 2,450만 원",
+    "priceRange": "1,000만 ~ 2,080만 원",
     "summary": "SR-VVT 가변 밸브 타이밍과 쇼와 BFF 서스펜션으로 서킷과 공도를 제패한 천알알",
     "description": "수랭 직렬 4기통 엔진의 폭발적 출력과 뛰어난 내구성을 지녀 '천알알'이라는 애칭으로 불리는 GSX-R1000 및 상위 트림 R1000R(BFRC-lite 리어쇼바)입니다. 구형 K5~L6부터 최신 L7~유로5+ 모델까지 상태 불문 당일 최고가로 매입합니다.",
     "checkPoints": [
@@ -3080,7 +3080,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "스즈키 브이스트롬 800DE / 800",
     "category": "미들급 랠리 어드벤처",
     "displacement": "776cc",
-    "priceRange": "1,080만 ~ 1,550만 원",
+    "priceRange": "865만 ~ 1,320만 원",
     "summary": "21인치 스포크 휠과 그래블 모드(G모드)를 갖춘 오프로드 특화 어드벤처 브이스트롬 800DE",
     "description": "본격적인 비포장 임도 주행이 가능한 브이스트롬 800DE와 19인치 캐스트 휠로 온로드 투어링에 최적화한 브이스트롬 800입니다. 3박스 투어링 세팅과 어드벤처 가드 장착 차량은 별도 가산하여 당일 현금 매입합니다.",
     "checkPoints": [
@@ -3100,7 +3100,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "스즈키 브이스트롬 250SX (V-Strom 250SX)",
     "category": "쿼터급 어드벤처 투어러",
     "displacement": "249cc",
-    "priceRange": "330만 ~ 480만 원",
+    "priceRange": "265만 ~ 410만 원",
     "summary": "가벼운 유랭 250cc 엔진과 19인치 프론트 휠로 입문 캠핑·투어링에 최적인 쿼터 어드벤처",
     "description": "부담 없는 167kg 중량과 뛰어난 연비, 튼튼한 SOCS 유랭 단기통 엔진으로 쿼터급 투어러 시장에서 꾸준한 인기를 얻고 있는 스즈키 브이스트롬 250SX(및 2기통 브이스트롬 250)입니다. 250cc 입문 매물도 전국 방문 매입합니다.",
     "checkPoints": [
@@ -3120,7 +3120,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "스즈키 GSX-S1000GX / GSX-S1000GT",
     "category": "4기통 크로스오버 · 그랜드 투어러",
     "displacement": "999cc",
-    "priceRange": "1,450만 ~ 2,150만 원",
+    "priceRange": "1,160만 ~ 1,830만 원",
     "summary": "스즈키 최초의 전자 제어 서스펜션(SAES) 탑재 크로스오버 GX와 초고속 그랜드 투어러 GT",
     "description": "K5 명기 직렬 4기통 엔진에 6.5인치 풀컬러 TFT·양방향 퀵시프터·전자식 서스펜션을 결합한 플래그십 크로스오버 GSX-S1000GX와 유려한 스포츠 투어러 GSX-S1000GT입니다. 고사양 스즈키 정식 매물은 최고가로 매입합니다.",
     "checkPoints": [
@@ -3140,7 +3140,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "스즈키 DR-Z400SM / 신형 DR-Z4S · 4SM",
     "category": "정통 슈퍼모타드 · 듀얼스포츠",
     "displacement": "398cc",
-    "priceRange": "480만 ~ 980만 원",
+    "priceRange": "385만 ~ 835만 원",
     "summary": "20여 년간 슈퍼모타드 레전드로 군림한 DR-Z400SM과 유로5+ 인젝션 신형 DR-Z4S·4SM",
     "description": "튼튼한 내구성과 재미로 마니아층이 두터운 DR-Z400SM 구형·북미 사양부터, 트랙션 컨트롤·라이딩 모드·연료 분사 시스템을 탑재해 새롭게 부활한 스즈키 DR-Z4S 및 DR-Z4SM까지 전 연식을 당일 현금 매입합니다.",
     "checkPoints": [
@@ -3160,7 +3160,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "스즈키 지서 SF 250 / 지서 250 (GIXXER)",
     "category": "쿼터급 유랭 스포츠",
     "displacement": "249cc",
-    "priceRange": "240만 ~ 390만 원",
+    "priceRange": "190만 ~ 330만 원",
     "summary": "고장 없는 심플한 유랭 SOCS 엔진과 합리적 유지비의 스즈키 입문용 쿼터 스포츠",
     "description": "냉각수 누수 걱정 없는 SOCS 유랭 단기통 엔진과 가벼운 차체로 쿼터급 매뉴얼 입문자 및 도심 통근자에게 사랑받는 지서 SF 250(풀카울) 및 지서 250(네이키드)입니다. 깔끔한 입문 매물부터 방치 차량까지 당일 매입합니다.",
     "checkPoints": [
@@ -3180,7 +3180,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "가와사키 닌자 ZX-4RR / ZX-4R",
     "category": "4기통 쿼터 슈퍼스포츠",
     "displacement": "399cc",
-    "priceRange": "1,050만 ~ 1,480만 원",
+    "priceRange": "840만 ~ 1,260만 원",
     "summary": "16,000rpm까지 치솟는 400cc 4기통 스크리머 사운드의 압도적 희소 슈퍼스포츠",
     "description": "국내외에서 유일한 400cc 직렬 4기통 양산 슈퍼스포츠로 폭발적인 리세일 밸류를 형성하고 있는 닌자 ZX-4RR(KRT 에디션) 및 ZX-4R SE입니다. 양방향 퀵시프터와 쇼와 BFRC-lite가 적용된 RR 모델은 특히 최고 시세로 당일 매입합니다.",
     "checkPoints": [
@@ -3200,7 +3200,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "가와사키 닌자 500 / Z500",
     "category": "엔트리 스포츠 · 네이키드",
     "displacement": "451cc",
-    "priceRange": "580만 ~ 860만 원",
+    "priceRange": "465만 ~ 730만 원",
     "summary": "닌자 400의 뒤를 잇는 배기량 451cc 업그레이드 신형 엔진과 KIPASS 스마트키 적용 모델",
     "description": "저중속 토크를 대폭 강화한 451cc 병렬 2기통 엔진과 날카로운 차세대 닌자 패밀리 룩을 갖춘 닌자 500(SE KRT 포함) 및 네이키드 Z500입니다. 닌자 400·Z400 후속으로 수요가 높아 대전기계공업 정식 매물을 최고가 매입합니다.",
     "checkPoints": [
@@ -3220,7 +3220,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "가와사키 닌자 650 / Z650",
     "category": "미들급 병렬 2기통 스포츠",
     "displacement": "649cc",
-    "priceRange": "580만 ~ 960만 원",
+    "priceRange": "465만 ~ 815만 원",
     "summary": "편안한 업라이트 포지션과 트랙션 컨트롤(KTRC)을 갖춘 만능 미들급 닌자 650",
     "description": "슈퍼스포츠 스타일의 스포티한 외관에 편안한 라이딩 포지션과 790mm의 낮은 시트고를 결합해 입문자부터 여성 라이더까지 폭넓게 사랑받는 닌자 650 및 네이키드 Z650입니다. 연식별 시세 정확히 평가해 당일 매입합니다.",
     "checkPoints": [
@@ -3240,7 +3240,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "가와사키 닌자 1000SX / 1100SX",
     "category": "리터급 스포츠 투어러",
     "displacement": "1,043cc ~ 1,099cc",
-    "priceRange": "1,150만 ~ 1,950만 원",
+    "priceRange": "920만 ~ 1,660만 원",
     "summary": "4기통 리터급의 강력한 가속력과 순정 원터치 패니어·크루즈 컨트롤의 스포츠 투어러",
     "description": "직렬 4기통 엔진의 부드러운 파워와 크루즈 컨트롤·양방향 퀵시프터·코너링 관리를 모두 갖춘 닌자 1000SX(및 신형 1100SX SE)입니다. 순정 패니어 케이스를 깔끔하게 장착한 투어링 세팅 매물을 최고가로 매입합니다.",
     "checkPoints": [
@@ -3260,7 +3260,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "가와사키 버시스 650 / 버시스 1000 SE (Versys)",
     "category": "온로드 어드벤처 투어러",
     "displacement": "649cc ~ 1,043cc",
-    "priceRange": "650만 ~ 1,780만 원",
+    "priceRange": "520만 ~ 1,510만 원",
     "summary": "롱 트래블 서스펜션과 17인치 온로드 휠의 조합으로 장거리 투어링이 편안한 버시스 시리즈",
     "description": "국내 도로 환경에 최적화된 전후 17인치 온로드 어드벤처 투어러 버시스 650과 직렬 4기통 전자식 서스펜션의 버시스 1000 SE(및 1100 SE)입니다. 순정 투어링 풀박스 장착 매물은 당일 현장에서 최고가로 매입합니다.",
     "checkPoints": [
@@ -3280,7 +3280,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "가와사키 Z650RS / W230 · 메구로 S1",
     "category": "모던 레트로 클래식",
     "displacement": "233cc ~ 649cc",
-    "priceRange": "520만 ~ 1,020만 원",
+    "priceRange": "415만 ~ 865만 원",
     "summary": "Z900RS의 아이코닉 디자인을 미들급으로 옮긴 Z650RS와 경량 공랭 레트로 W230·메구로",
     "description": "골드 휠과 포탄형 2구 계기판이 돋보이는 네오 레트로 Z650RS와 가볍고 낮은 시트고로 클래식 입문 열풍을 이끄는 W230 · 메구로(MEGURO) S1까지 가와사키 클래식 라인업 전 모델을 당일 방문 매입합니다.",
     "checkPoints": [
@@ -3300,7 +3300,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "가와사키 발칸 S 650 (Vulcan S)",
     "category": "미들급 스포츠 크루저",
     "displacement": "649cc",
-    "priceRange": "550만 ~ 920만 원",
+    "priceRange": "440만 ~ 780만 원",
     "summary": "닌자 650의 경쾌한 병렬 2기통 엔진과 에르고 핏 조절 포지션의 미들급 어반 크루저",
     "description": "705mm의 낮은 시트고와 스포티한 가속 성능, 풋페그·핸들·시트 위치를 체형에 맞게 조정할 수 있는 에르고 핏(ERGO-FIT) 시스템으로 2종 소형 크루저 입문 베스트셀러인 가와사키 발칸 S 650입니다. 전 연식 깔끔하게 당일 매입합니다.",
     "checkPoints": [
@@ -3320,7 +3320,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "가와사키 Z H2 / 닌자 H2 SX SE",
     "category": "슈퍼차저 하이퍼 바이크",
     "displacement": "998cc",
-    "priceRange": "1,750만 ~ 3,200만 원",
+    "priceRange": "1,400만 ~ 2,720만 원",
     "summary": "가와사키 독자 개발 밸런스 슈퍼차저가 200마력의 압도적 가속을 선사하는 하이퍼 머신",
     "description": "리터급에서도 독보적인 슈퍼차저 블로우오프 사운드와 전자식 스카이훅 서스펜션(SE)을 품은 하이퍼 네이키드 Z H2(SE) 및 레이더 크루즈 컨트롤을 탑재한 하이퍼 투어러 닌자 H2 SX SE입니다. 고성능 특수 모델도 당일 현금으로 즉시 매입합니다.",
     "checkPoints": [
@@ -3340,7 +3340,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "로얄엔필드 슈퍼 메테오 650 (Super Meteor 650)",
     "category": "플래그십 2기통 크루저",
     "displacement": "648cc",
-    "priceRange": "650만 ~ 950만 원",
+    "priceRange": "520만 ~ 810만 원",
     "summary": "648cc 병렬 2기통 엔진, 쇼와 도립식 포크, 포워드 스텝의 정통 아메리칸 스타일 크루저",
     "description": "낮고 긴 차체 비율과 크롬 디테일, 트리퍼 내비게이션 포드를 갖춘 로얄엔필드 플래그십 크루저 슈퍼 메테오 650(아스트랄/인터스텔라/투어러 셀레스티얼)입니다. 클래식 크루저 시장에서 폭발적 인기를 끌어 최고가 매입합니다.",
     "checkPoints": [
@@ -3360,7 +3360,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "로얄엔필드 샷건 650 (Shotgun 650)",
     "category": "커스텀 바버 크루저",
     "displacement": "648cc",
-    "priceRange": "680만 ~ 940만 원",
+    "priceRange": "545만 ~ 800만 원",
     "summary": "탈착식 리어 시트 모듈러 구조와 플로팅 솔로 시트가 매력적인 팩토리 커스텀 바버",
     "description": "솔로 바버와 2인승 크루저를 공구 몇 개로 손쉽게 오가는 모듈러 설계와 블랙아웃 마감, 쇼와 도립식 포크로 개성이 넘치는 로얄엔필드 샷건 650입니다. 커스텀 친화적인 신형 650 트윈 매물로 최고 시세에 매입합니다.",
     "checkPoints": [
@@ -3380,7 +3380,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "로얄엔필드 베어 650 / 클래식 650 (Bear 650)",
     "category": "2기통 스크램블러 · 클래식",
     "displacement": "648cc",
-    "priceRange": "690만 ~ 980만 원",
+    "priceRange": "550만 ~ 835만 원",
     "summary": "2-into-1 싱글 업스웹트 배기와 전륜 19인치 휠의 스크램블러 베어 650 및 대배기량 클래식 650",
     "description": "1960년 빅 베어 런 레이스에서 영감을 받은 스트리트 스크램블러 베어 650(원형 TFT 계기판 탑재)과 클래식 350의 우아함을 650 트윈으로 확장한 클래식 650입니다. 로얄엔필드 신형 650 라인업 모두 당일 현금 매입합니다.",
     "checkPoints": [
@@ -3400,7 +3400,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "로얄엔필드 히말라얀 450 / 411 (Himalayan)",
     "category": "정통 어드벤처 듀얼퍼퍼스",
     "displacement": "411cc ~ 452cc",
-    "priceRange": "340만 ~ 680만 원",
+    "priceRange": "270만 ~ 580만 원",
     "summary": "40마력 수랭 쉐르파 450 엔진과 구글 맵 연동 원형 TFT를 탑재한 차세대 멀티퍼퍼스",
     "description": "공랭 411cc의 신뢰성을 잇고 완전히 새로워진 452cc 수랭 단기통 엔진과 도립식 포크, 라이드 바이 와이어, 풀 컬러 원형 TFT 계기판을 적용한 신형 히말라얀 450 및 구형 히말라얀 411입니다. 임도 투어링 세팅 매물까지 최고가 매입합니다.",
     "checkPoints": [
@@ -3420,7 +3420,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "로얄엔필드 게릴라 450 (Guerrilla 450)",
     "category": "수랭 스트리트 로드스터",
     "displacement": "452cc",
-    "priceRange": "510만 ~ 710만 원",
+    "priceRange": "410만 ~ 605만 원",
     "summary": "쉐르파 450 수랭 엔진과 17인치 로드 타이어로 경쾌한 펀 라이딩에 집중한 로드스터",
     "description": "히말라얀 450의 40마력 수랭 엔진을 콤팩트한 로드스터 차체에 담아 780mm의 낮은 시트고와 날렵한 코너링을 발휘하는 로얄엔필드 게릴라 450입니다. 대시·플래시·아날로그 전 트림을 신속하게 매입합니다.",
     "checkPoints": [
@@ -3440,7 +3440,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "로얄엔필드 불렛 350 / 고안 클래식 350 (Bullet 350)",
     "category": "헤리티지 단기통 클래식",
     "displacement": "349cc",
-    "priceRange": "360만 ~ 540만 원",
+    "priceRange": "290만 ~ 460만 원",
     "summary": "핸드 페인팅 마드라스 핀스트라이프와 일체형 롱 시트로 90년 역사를 계승한 불렛 350",
     "description": "J-시리즈 349cc 엔진으로 진동을 잡으면서도 고풍스러운 핀스트라이프 연료탱크와 평탄한 시트를 유지한 불렛 350 및 바버 파생 모델 고안 클래식 350(Goan Classic 350)입니다. 감성 클래식 매물을 깔끔한 조건으로 당일 매입합니다.",
     "checkPoints": [
@@ -3460,7 +3460,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "트라이엄프 타이거 900 / 1200 (Tiger GT · Rally)",
     "category": "3기통 어드벤처 투어러",
     "displacement": "888cc ~ 1,160cc",
-    "priceRange": "1,350만 ~ 2,750만 원",
+    "priceRange": "1,080만 ~ 2,340만 원",
     "summary": "T-플레인 크랭크 3기통 엔진의 독보적 배기음과 랠리 프로 스펙의 정통 브리티시 어드벤처",
     "description": "온로드 중심의 GT Pro부터 21인치 휠과 롱 서스펜션의 Rally Pro, 대형 샤프트 드라이브 기함 타이거 1200 GT Explorer / Rally까지 트라이엄프 코리아 정식 출고 타이거 라인업 전 모델을 당일 현금 매입합니다.",
     "checkPoints": [
@@ -3480,7 +3480,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "트라이엄프 스트리트 트리플 765 R · RS",
     "category": "3기통 하이퍼 네이키드",
     "displacement": "765cc",
-    "priceRange": "1,150만 ~ 1,850만 원",
+    "priceRange": "920만 ~ 1,570만 원",
     "summary": "모토2 엔진 기반의 130마력(RS) 3기통 엔진과 올린즈·브렘보 스타일레마의 미들급 제왕",
     "description": "가벼운 알루미늄 프레임과 날카로운 코너링으로 미들급 네이키드 끝판왕으로 꼽히는 스트리트 트리플 765 R / RS(및 1200 RS 스피드 트리플)입니다. 트랙 데이 차량부터 깔끔한 공도 무사고 매물까지 최고가로 매입합니다.",
     "checkPoints": [
@@ -3500,7 +3500,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "트라이엄프 로켓 3 R / GT (Rocket 3)",
     "category": "머슬 크루저 플래그십",
     "displacement": "2,458cc",
-    "priceRange": "2,400만 ~ 3,550만 원",
+    "priceRange": "1,920만 ~ 3,020만 원",
     "summary": "양산 바이크 세계 최대 2,458cc 3기통 엔진과 240mm 리어 타이어의 압도적 머슬 로드스터",
     "description": "세계 최대 배기량 2,458cc에서 뿜어져 나오는 괴력 토크(221Nm)와 정교한 섀시를 갖춘 로켓 3 R, 로켓 3 GT, 스톰(Storm) 에디션입니다. 희소성과 고가 차량 특성을 반영해 당일 현장 즉시 최고가 이체로 매입합니다.",
     "checkPoints": [
@@ -3520,7 +3520,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "두카티 멀티스트라다 V4 / V2 (Multistrada)",
     "category": "이탈리안 어드벤처 투어러",
     "displacement": "937cc ~ 1,158cc",
-    "priceRange": "1,650만 ~ 3,850만 원",
+    "priceRange": "1,320만 ~ 3,270만 원",
     "summary": "전후 레이더 어댑티브 크루즈(V4S)와 170마력 그란투리스모 엔진의 초호화 어드벤처",
     "description": "6만km 밸브 점검 주기를 실현한 V4 그란투리스모 엔진의 멀티스트라다 V4 / V4 S / 파이크스 피크 / 랠리부터 합리적인 멀티스트라다 V2(950)까지 두카티 코리아 정식 출고 매물을 최고가로 매입합니다.",
     "checkPoints": [
@@ -3540,7 +3540,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "두카티 디아벨 V4 / X디아벨 · 1260",
     "category": "이탈리안 파워 머슬 크루저",
     "displacement": "1,158cc ~ 1,262cc",
-    "priceRange": "1,850만 ~ 3,750만 원",
+    "priceRange": "1,480만 ~ 3,190만 원",
     "summary": "4연발 리볼버 스타일 머플러와 240mm 리어 타이어의 예술적인 파워 크루저",
     "description": "4연발 샷건 배기구가 시선을 사로잡는 V4 그란투리스모 엔진의 디아벨 V4부터 1260 S, 벨트 드라이브 X디아벨까지 두카티 크루저 라인업 전 모델을 취급합니다. 고가 매물도 현장에서 감가 없이 최고가로 매입합니다.",
     "checkPoints": [
@@ -3560,7 +3560,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "두카티 스트리트파이터 V2 / V4",
     "category": "리터급 하이퍼 네이키드",
     "displacement": "955cc ~ 1,103cc",
-    "priceRange": "1,750만 ~ 3,600만 원",
+    "priceRange": "1,400만 ~ 3,060만 원",
     "summary": "파니갈레의 심장과 바이플레인 윙렛을 네이키드에 그대로 이식한 두카티 최고의 스트리트 파이터",
     "description": "데스모세디치 스트라달레 208마력 V4 엔진의 스트리트파이터 V4 / V4 S / SP2와 다루기 쉬운 미들 하이퍼 네이키드 스트리트파이터 V2까지 두카티 코리아 정식 출고 차량을 전국 방문 최고가로 매입합니다.",
     "checkPoints": [
@@ -3580,7 +3580,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "두카티 하이퍼모타드 950 / 698 모노",
     "category": "프리미엄 슈퍼모타드",
     "displacement": "659cc ~ 937cc",
-    "priceRange": "1,250만 ~ 2,350만 원",
+    "priceRange": "1,000만 ~ 2,000만 원",
     "summary": "경량 트렐리스 프레임과 공격적인 모타드 포지션의 두카티 펀 라이딩 머신",
     "description": "트윈 언더시트 머플러의 하이퍼모타드 950 RVE / SP부터 단기통 끝판왕 슈퍼콰드로 모노 엔진의 하이퍼모타드 698 모노(RVE)까지, 코너링과 도심 주행의 즐거움을 극대화한 두카티 모타드 전 모델을 당일 매입합니다.",
     "checkPoints": [
@@ -3600,7 +3600,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "KTM 790 / 890 / 1390 듀크 R (Duke)",
     "category": "미들·리터급 하이퍼 네이키드",
     "displacement": "799cc ~ 1,350cc",
-    "priceRange": "720만 ~ 2,650만 원",
+    "priceRange": "575만 ~ 2,250만 원",
     "summary": "정밀한 코너링 '스칼펠(Scalpel)' 790·890 듀크와 190마력 '야수' 1290·1390 슈퍼듀크 R",
     "description": "가벼운 차체와 폭발적인 중속 토크로 와인딩을 장악하는 KTM 790 듀크, 890 듀크 R·GP, 그리고 최강 하이퍼 네이키드 1290·1390 슈퍼듀크 R(EVO)까지 정식 수입 매물을 상태 확인 후 당일 최고가로 매입합니다.",
     "checkPoints": [
@@ -3620,7 +3620,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "허스크바나 비트필렌 401 / 스바르트필렌 801",
     "category": "모던 카페레이서 · 로드스터",
     "displacement": "398cc ~ 799cc",
-    "priceRange": "390만 ~ 1,380만 원",
+    "priceRange": "310만 ~ 1,170만 원",
     "summary": "미래지향적 미니멀 디자인의 카페레이서 비트필렌 401과 2기통 업그레이드 스바르트필렌 801",
     "description": "세퍼레이트 핸들의 세련된 카페레이서 비트필렌 401(및 125/701)과 799cc 병렬 2기통 엔진을 얹어 강력한 퍼포먼스를 발휘하는 신형 스바르트필렌 801까지 허스크바나 온로드 라인업을 당일 즉시 매입합니다.",
     "checkPoints": [
@@ -3640,7 +3640,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "인디언 치프 / 치프 다크호스 · 스카우트 101",
     "category": "아메리칸 헤비 크루저",
     "displacement": "1,133cc ~ 1,890cc",
-    "priceRange": "1,650만 ~ 3,800만 원",
+    "priceRange": "1,320만 ~ 3,230만 원",
     "summary": "썬더스트로크 116 공랭 엔진과 터치스크린 원형 계기판의 치프 다크호스 · 신형 스카우트 101",
     "description": "116 큐빅 인치 썬더스트로크 엔진과 스틸 튜브 프레임의 인디언 치프 다크호스·슈퍼 치프·스포츠 치프부터 1250cc 수랭 스피드플러스 엔진으로 진화한 신형 스카우트 101·챌린저·치프테인 투어러까지 인디언 코리아 정식 차량을 최고가 매입합니다.",
     "checkPoints": [
@@ -3660,7 +3660,7 @@ export const BIKE_MODELS: BikeModel[] = [
     "name": "베스파 LX 125 (i-get)",
     "category": "엔트리 클래식 스쿠터",
     "displacement": "124cc",
-    "priceRange": "160만 ~ 310만 원",
+    "priceRange": "130만 ~ 265만 원",
     "summary": "아담한 차체와 낮은 시트고로 여성·입문 라이더에게 압도적 인기를 끄는 스틸 모노코크 베스파",
     "description": "스틸 바디 특유의 묵직한 도장감과 원형 크롬 헤드라이트로 도심 출퇴근과 패션 아이콘으로 사랑받는 베스파 LX 125 i-get입니다. 가벼운 생활 기스나 방치된 차량도 스틸 바디 상태를 정확히 감정해 당일 매입합니다.",
     "checkPoints": [

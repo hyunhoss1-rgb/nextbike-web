@@ -167,7 +167,7 @@ export default async function ModelDetailPage({ params }: Props) {
                 <span className="text-xs text-gray-300 block font-bold">실거래 평균 매입 시세 범위</span>
                 <span className="text-xl sm:text-2xl font-black text-brand-cyan">{model.priceRange}</span>
               </div>
-              <span className="text-xs text-gray-400">※ 무사고·옵션·서류 완비 시 최고 우대</span>
+              <span className="text-xs text-gray-400">※ 연식·주행거리·상태별 참고 범위 (상단은 최신연식·무사고 저주행 기준)</span>
             </div>
 
             {/* 감가/점검 기준 & 가산점 기준 카드 */}

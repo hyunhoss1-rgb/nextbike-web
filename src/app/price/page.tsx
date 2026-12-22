@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   },
   title: "중고 오토바이 시세표 · 오토바이 중고 시세 | 2026 전 183종 실거래 매입가 비교",
   description:
-    `2026년 최신 중고 오토바이 시세표! PCX125(160~340만)·NMAX·포르자350·XMAX·슈퍼커브·할리데이비슨·BMW·가와사키·스즈키 등 ${BIKE_MODELS.length}개 전 기종 실거래 매입가와 감가 기준을 비교하고 상차 전 100% 선입금 당일 견적을 확인하세요.`,
+    `2026년 최신 중고 오토바이 시세표! PCX125(130~290만)·NMAX·포르자350·XMAX·슈퍼커브·할리데이비슨·BMW·가와사키·스즈키 등 ${BIKE_MODELS.length}개 전 기종 실거래 매입가와 감가 기준을 비교하고 상차 전 100% 선입금 당일 견적을 확인하세요.`,
   openGraph: {
     title: "중고 오토바이 시세표 · 오토바이 중고 시세 | 2026 전 183종 실거래 매입가 비교",
     description:
@@ -228,10 +228,15 @@ export default function PricePage() {
 
         {/* 단일 반응형 전 기종 시세표 (모바일 카드형 + 데스크탑 테이블형 단일 DOM — HTML 크기 ~50% 절감) */}
         <section className="space-y-4">
-          <h2 className="text-lg sm:text-xl font-extrabold text-white flex items-center gap-2">
-            <span className="w-1.5 h-5 rounded-full bg-brand-cyan inline-block" />
-            2026 전 {BIKE_MODELS.length}개 기종 실거래 매입 시세표
-          </h2>
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+            <h2 className="text-lg sm:text-xl font-extrabold text-white flex items-center gap-2">
+              <span className="w-1.5 h-5 rounded-full bg-brand-cyan inline-block" />
+              2026 전 {BIKE_MODELS.length}개 기종 실거래 매입 시세표
+            </h2>
+            <p className="text-xs text-gray-400">
+              ※ 연식·주행거리·상태별 참고 범위 (상단은 최신연식·무사고 저주행 특A급 기준)
+            </p>
+          </div>
           <div className="md:overflow-x-auto md:rounded-2xl md:border md:border-border md:bg-surface md:shadow-xl">
             <table className="w-full text-left border-collapse text-xs sm:text-sm block md:table">
               <thead className="hidden md:table-header-group">

@@ -803,6 +803,23 @@ function buildDynamicRegionFaqs(
  * 해당 지역/권역과 연관된 실거래 사례 3건 추출 (고유 콘텐츠 강화)
  */
 export function getLocalCasesForRegion(region: Region, limit = 3): PurchaseCase[] {
+  // 천안·아산 페이지에 한해 관내 및 확인된 인접 시·군 사례만 표시합니다.
+  // 사례 수가 부족해도 전국 무관 사례를 채우지 않습니다.
+  const localCityOrder =
+    region.slug === "cheonan"
+      ? ["충남 천안", "충남 아산", "경기 평택", "경기 안성", "충북 청주"]
+      : region.slug === "asan"
+        ? ["충남 아산", "충남 천안", "경기 평택", "충남 당진"]
+        : null;
+  if (localCityOrder) {
+    return localCityOrder.flatMap((area) =>
+      RAW_PURCHASE_CASES.filter((c) => {
+        const [province, city = ""] = c.region.trim().split(/\s+/);
+        return `${province} ${city.replace(/(시|군)$/, "")}` === area;
+      })
+    ).slice(0, limit);
+  }
+
   const seed = hashString(region.slug);
   const scored = RAW_PURCHASE_CASES.map((c, idx) => {
     let score = 0;

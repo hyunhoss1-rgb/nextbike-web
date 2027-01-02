@@ -12,13 +12,13 @@ export const metadata: Metadata = {
   alternates: {
     canonical: `${BASE_URL}/price`,
   },
-  title: "중고 오토바이 시세표 · 오토바이 중고 시세 | 2026 전 183종 실거래 매입가 비교",
+  title: "중고 오토바이 시세표 · 오토바이 중고 시세 | 2027 전 183종 실거래 매입가 비교",
   description:
-    `2026년 최신 중고 오토바이 시세표! PCX125(130~290만)·NMAX·포르자350·XMAX·슈퍼커브·할리데이비슨·BMW·가와사키·스즈키 등 ${BIKE_MODELS.length}개 전 기종 실거래 매입가와 감가 기준을 비교하고 상차 전 100% 선입금 당일 견적을 확인하세요.`,
+    `2027년 최신 중고 오토바이 시세표! PCX125(130~290만)·NMAX·포르자350·XMAX·슈퍼커브·할리데이비슨·BMW·가와사키·스즈키 등 ${BIKE_MODELS.length}개 전 기종 실거래 매입가와 감가 기준을 비교하고 상차 전 100% 선입금 당일 견적을 확인하세요.`,
   openGraph: {
-    title: "중고 오토바이 시세표 · 오토바이 중고 시세 | 2026 전 183종 실거래 매입가 비교",
+    title: "중고 오토바이 시세표 · 오토바이 중고 시세 | 2027 전 183종 실거래 매입가 비교",
     description:
-      `2026년 최신 중고 오토바이 시세표! PCX125·NMAX·포르자350·할리·BMW 등 ${BIKE_MODELS.length}개 전 기종 실거래 매입가 비교 및 상차 전 100% 선입금 당일 출장매입.`,
+      `2027년 최신 중고 오토바이 시세표! PCX125·NMAX·포르자350·할리·BMW 등 ${BIKE_MODELS.length}개 전 기종 실거래 매입가 비교 및 상차 전 100% 선입금 당일 출장매입.`,
     url: `${BASE_URL}/price`,
     siteName: "전국중고오토바이매입",
     locale: "ko_KR",
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "중고 오토바이 시세표 · 오토바이 중고 시세 | 2026 전 183종 실거래 매입가 비교",
+    title: "중고 오토바이 시세표 · 오토바이 중고 시세 | 2027 전 183종 실거래 매입가 비교",
     description:
       `PCX125·NMAX·포르자350·할리데이비슨·BMW 등 ${BIKE_MODELS.length}개 전 기종 실거래 매입가 비교 및 당일 100% 선입금 출장매입.`,
     images: [`${BASE_URL}/images/og-safe-pay.jpg`],
@@ -136,7 +136,7 @@ export default function PricePage() {
           { name: "중고 오토바이 시세표", item: `${BASE_URL}/price` },
         ]}
         itemList={{
-          name: "2026 제조사별 중고 오토바이 매입 시세 허브",
+          name: "2027 제조사별 중고 오토바이 매입 시세 허브",
           items: BRAND_HUBS.map((b) => ({
             name: `${b.displayName} 매입 시세`,
             url: `${BASE_URL}/models/brand/${b.slug}`,
@@ -231,7 +231,7 @@ export default function PricePage() {
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
             <h2 className="text-lg sm:text-xl font-extrabold text-white flex items-center gap-2">
               <span className="w-1.5 h-5 rounded-full bg-brand-cyan inline-block" />
-              2026 전 {BIKE_MODELS.length}개 기종 실거래 매입 시세표
+              2027 전 {BIKE_MODELS.length}개 기종 실거래 매입 시세표
             </h2>
             <p className="text-xs text-gray-400">
               ※ 연식·주행거리·상태별 참고 범위 (상단은 최신연식·무사고 저주행 특A급 기준)
